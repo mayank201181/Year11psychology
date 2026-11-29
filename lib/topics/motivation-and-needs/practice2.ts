@@ -370,22 +370,22 @@ export const morePapers: Paper[] = [
           "Describe the **sample**, **A-B-A procedure**, and **quantitative results** of **Boniecki & Moore's (2003)** classroom token-economy study. [4 marks]",
         marks: 4,
         modelAnswer:
-          "Boniecki and Moore (2003) studied 63 undergraduate students enrolled in an introductory university psychology course across 24 class sessions (8 weeks) using a single-group A-B-A reversal field design. Each session featured 6 instructor-posed directed questions while observers measured percentage of questions answered and hand-raising response latency: Phase A1 (8 classes) had no rewards; Phase B (8 classes) awarded a wooden token worth 1 point of extra exam credit to the first student who raised a hand and answered; Phase A2 (8 classes) removed tokens. During Phase B, directed participation more than doubled from roughly 48% to 98–100% (with spontaneous questions also rising), and mean response latency dropped sharply from about 4.4 seconds to 1.5 seconds. Once tokens ceased in Phase A2, both participation and latency returned to baseline levels.",
+          "Boniecki and Moore (2003) studied 63 undergraduate students enrolled in an introductory university psychology course across 11 class meetings using a single-group A-B-A reversal field design. A confederate seated at the back recorded how many students raised their hands and how quickly: Phase A1 (meetings 1–4) had no rewards; Phase B (meetings 5–8) awarded a wooden token worth 1 point of extra exam credit to the first student who raised a hand and answered; Phase A2 (meetings 9–11) removed tokens. During Phase B, directed participation more than doubled from roughly 48% to 98–100% (with spontaneous questions also rising), and mean response latency dropped sharply from about 4.4 seconds to 1.5 seconds. Once tokens ceased in Phase A2, participation returned to baseline levels, although the faster response latency persisted.",
         markScheme: [
           {
-            point: "States accurate sample & duration (63 psychology undergraduates across 24 classes / 8 weeks)",
-            keywords: ["63", "undergraduate", "24", "8 weeks", "introductory"],
+            point: "States accurate sample & duration (63 psychology undergraduates across 11 class meetings)",
+            keywords: ["63", "undergraduate", "11", "meetings", "introductory"],
           },
           {
-            point: "Outlines all three A-B-A phases (A1 baseline, B wooden token for 1 extra exam credit on 6 questions/class, A2 withdrawal)",
-            keywords: ["a1", "phase b", "a2", "wooden", "extra", "credit", "6"],
+            point: "Outlines all three A-B-A phases (A1 baseline, B token worth 1 extra exam point for the first correct answer, A2 withdrawal)",
+            keywords: ["a1", "phase b", "a2", "token", "extra", "credit", "first"],
           },
           {
             point: "Reports quantitative Phase B surge (directed answers ~48% to ~98–100% / doubled AND latency ~4.4 s to ~1.5 s)",
             keywords: ["48%", "98", "100%", "doubled", "4.4", "1.5", "latency"],
           },
           {
-            point: "Reports Phase A2 withdrawal finding (participation and latency reverted back to baseline)",
+            point: "Reports Phase A2 withdrawal finding (participation reverted to baseline; faster latency persisted)",
             keywords: ["baseline", "reverted", "returned", "dropped back", "ceased"],
           },
         ],
@@ -393,7 +393,7 @@ export const morePapers: Paper[] = [
         difficulty: "core",
         guideRef: "intrinsic-extrinsic-reinforcement",
         hints: [
-          "Include exact figures: `63` undergraduates, `24` sessions (`8` per phase), `6` directed questions per class, wooden token = `+1` exam credit.",
+          "Include exact figures: `63` undergraduates, `11` class meetings (`4` baseline, `4` token, `3` withdrawal), wooden token = `+1` exam credit.",
           "Report BOTH quantitative DVs (participation % AND response latency in seconds) across Phase B and Phase A2.",
         ],
         strategy: "Sample → A1/B/A2 Procedure → Exact % & Latency → Reversal",
@@ -582,25 +582,25 @@ export const morePapers: Paper[] = [
         kind: "written",
         id: "motivation-and-needs-p4-q07",
         question:
-          "Evaluate **Merchant, LaTour, Ford & LaTour's (2013, Study 3)** experiment on nostalgic charity print advertising by explaining **one methodological strength** and **one limitation**. [4 marks]",
+          "Evaluate **Merchant, LaTour, Ford & LaTour's (2013, Study 3)** study of nostalgic print advertising by explaining **one methodological strength** and **one limitation**. [4 marks]",
         marks: 4,
         modelAnswer:
-          "One major methodological strength is high experimental control alongside realistic population validity: the researchers randomly assigned ~200+ non-student adult US consumers in an independent-measures experiment to view either a nostalgic or non-nostalgic print advert for the exact same charity, minimising participant variables and order effects while studying adults who actually have disposable income and decades of childhood memories. However, a key limitation is the intention-behaviour gap: Merchant et al. measured self-reported donation intentions immediately after viewing the advert rather than real money donated. Because ticking a high rating costs nothing financially, stated intentions may overestimate real-world charitable giving (reducing predictive validity).",
+          "One major methodological strength is realistic population validity with a standardised procedure: the researchers used 145 non-student adults from an online consumer panel, each viewing only one nostalgic print advert (an amusement park, a food item or a television channel), which avoided order effects while studying real consumers who actually have purchasing power and decades of childhood memories. However, a key limitation is the intention-behaviour gap: Merchant et al. measured self-reported behavioural (purchase) intentions immediately after viewing the advert rather than real purchases. Because ticking a high rating costs nothing financially, stated intentions may overestimate real-world buying (reducing predictive validity).",
         markScheme: [
           {
-            point: "Names a valid methodological strength (random assignment controlling participant variables, same-charity control, independent-measures avoiding order effects, OR non-student adult consumer sample)",
-            keywords: ["random", "non-student", "adult", "same charity", "independent-measures", "independent measures", "order effects", "200"],
+            point: "Names a valid methodological strength (each participant saw only one advert so no order effects, standardised scales, OR non-student adult consumer sample)",
+            keywords: ["145", "online panel", "one advert", "non-student", "adult", "independent-measures", "independent measures", "order effects"],
           },
           {
-            point: "Explains why this strength improves internal or population validity (disposable income/life memories OR isolating nostalgia cleanly)",
+            point: "Explains why this strength improves internal or population validity (purchasing power/life memories OR avoiding order effects)",
             keywords: ["internal validity", "population", "disposable income", "generalis", "participant variables", "isolat"],
           },
           {
-            point: "Names a valid limitation (measuring donation intentions rather than actual cash given / intention-behaviour gap OR difficulty falsifying unconscious psychodynamic motives)",
-            keywords: ["intention", "actual", "real money", "real cash", "gap", "falsif", "unconscious"],
+            point: "Names a valid limitation (measuring purchase intentions rather than actual buying / intention-behaviour gap OR difficulty falsifying unconscious psychodynamic motives)",
+            keywords: ["intention", "actual", "real money", "real purchases", "gap", "falsif", "unconscious"],
           },
           {
-            point: "Explains evaluative impact (ticking a scale is free so real giving may be overstated / lower predictive or ecological validity)",
+            point: "Explains evaluative impact (ticking a scale is free so real buying may be overstated / lower predictive or ecological validity)",
             keywords: ["costs nothing", "overestimate", "predictive", "wallet", "financial", "observe directly"],
           },
         ],
@@ -608,8 +608,8 @@ export const morePapers: Paper[] = [
         difficulty: "core",
         guideRef: "drive-incentive-psychodynamic",
         hints: [
-          "Strength: highlight either the non-student adult US consumer sample (~200+) or tight experimental controls (random assignment + same charity control).",
-          "Limitation: explain the gap between rating *donation intentions* on a scale versus actually opening one's wallet.",
+          "Strength: highlight the non-student adult consumer sample (145 online panel adults) or the design in which each person saw only one advert.",
+          "Limitation: explain the gap between rating *purchase intentions* on a scale versus actually opening one's wallet.",
         ],
         strategy: "1 Developed Strength (Design/Sample) + 1 Developed DV Limit",
       },
@@ -620,31 +620,31 @@ export const morePapers: Paper[] = [
           "A charity's fundraising team debates whether to publish a **statistical budget fact-sheet** or a **warm childhood-memory nostalgic advert** for its winter appeal. Using **Merchant et al. (2013, Study 3)** and the **psychodynamic approach**, explain **why** the nostalgic advert is predicted to generate stronger fundraising responses and identify **one** group of viewers for whom it may be less effective. [4 marks]",
         marks: 4,
         modelAnswer:
-          "From a psychodynamic perspective, human spending is strongly shaped by partly unconscious emotional bonds and anxiety-buffering memories rather than cold rational calculation alone. In Merchant et al. (2013, Study 3), charity print adverts evoking personal childhood nostalgia elicited warm positive emotions and buffered negative thoughts compared with non-nostalgic control adverts. This heightened emotional engagement and empathy with the charity's cause, producing significantly stronger intentions both to donate money and to volunteer—outperforming purely statistical budget sheets. However, Merchant et al. noted that buffering negative thoughts worked most powerfully when viewers scored high in nostalgia proneness; therefore, viewers with low nostalgia proneness—or individuals whose personal childhood memories are painful rather than warm—may respond far less positively.",
+          "From a psychodynamic perspective, human spending is strongly shaped by partly unconscious emotional bonds and anxiety-buffering memories rather than cold rational calculation alone. In Merchant et al. (2013, Study 3), print adverts that evoked stronger past imagery and positive emotions produced more favourable attitudes towards the advert and brand. These attitudes in turn predicted stronger behavioural intentions, so a warm nostalgic appeal is predicted to raise donation intentions more than a purely statistical budget sheet. However, Merchant et al. found that negative emotions evoked by an advert (such as sadness) reduced attitudes towards it; therefore, viewers whose childhood memories are painful rather than warm, or who feel sadness at the loss of the past, may respond far less positively.",
         markScheme: [
           {
             point: "Links nostalgic appeal to psychodynamic unconscious emotion / anxiety buffering beyond cold rational calculation",
             keywords: ["unconscious", "anxiety", "emotional", "rational", "cost-benefit", "buffering"],
           },
           {
-            point: "Traces Merchant et al.'s mediation pathway: warm childhood memories & reduced negative thoughts → higher empathy/emotional engagement",
+            point: "Traces Merchant et al.'s pathway: past imagery & positive emotions → more favourable attitude towards the advert",
             keywords: ["warm", "negative thoughts", "empathy", "engagement", "memories"],
           },
           {
-            point: "States Merchant et al.'s fundraising outcomes: significantly stronger intentions to donate money and/or volunteer",
-            keywords: ["donate", "donation", "volunteer", "stronger", "higher"],
+            point: "States the outcome: stronger behavioural intentions, applied here as stronger donation intentions",
+            keywords: ["donate", "donation", "behavioural intentions", "stronger", "higher"],
           },
           {
-            point: "Identifies a valid less-responsive viewer group (low nostalgia proneness OR painful/unhappy childhood memories)",
-            keywords: ["low nostalgia", "proneness", "painful", "unhappy", "traumatic", "negative childhood"],
+            point: "Identifies a valid less-responsive viewer group (adverts evoking negative emotions such as sadness OR painful/unhappy childhood memories)",
+            keywords: ["sadness", "negative emotions", "painful", "unhappy", "traumatic", "negative childhood"],
           },
         ],
         commonError: "Describing Merchant et al. as flashing hidden subliminal text or forgetting to name a specific subgroup where nostalgia proneness/memories weaken the effect.",
         difficulty: "core",
         guideRef: "drive-incentive-psychodynamic",
         hints: [
-          "Trace the exact causal chain from Merchant et al. (2013): warm past memories → reduced negative thoughts → empathy → money + volunteer intentions.",
-          "Think about individual differences: what if a viewer has *low nostalgia proneness* or unhappy childhood memories?",
+          "Trace the chain from Merchant et al. (2013): past imagery and positive emotions → attitude towards the advert → behavioural intentions.",
+          "Think about individual differences: what if the advert evokes sadness or unhappy childhood memories?",
         ],
         strategy: "Psychodynamic mechanism → Merchant chain → Individual-difference limit",
       },

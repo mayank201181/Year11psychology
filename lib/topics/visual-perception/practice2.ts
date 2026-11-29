@@ -429,26 +429,26 @@ export const morePapers: Paper[] = [
         kind: "written",
         id: "visual-perception-p4-q03",
         question:
-          "Describe **Gilchrist & Nesberg's (1952)** experiment on **physiological motivation (hunger)**, and explain carefully why hungry participants turning the projector dial **dimmer** proved food images looked **brighter** to them. [4 marks]",
+          "Describe **Gilchrist & Nesberg's (1952)** experiment on **physiological motivation (hunger)**, and explain carefully why hungry participants turning the projector dial **brighter** showed food images looked **brighter** to them. [4 marks]",
         marks: 4,
         modelAnswer:
-          "Gilchrist & Nesberg tested 26 university student volunteers who fasted without food (drinking water only) for 20 hours against 20 normally fed control students eating regular meals. At intervals across the day (0 h, ~4 h, 6 h, and 20 h), both groups viewed four colour slides of meals (steak, fried chicken, hamburgers, spaghetti) for 15 seconds; the projector illumination was then lowered, and participants turned a brightness dial to restore each slide to its original perceived brightness. Whereas the 20 satiated controls stayed accurate all day, the 26 food-deprived participants adjusted the slides progressively dimmer as fasting reached 20 hours. Setting the physical projector dimmer proved food looked brighter because physiological hunger heightened perceptual salience: the test slide already appeared extra vivid in their visual cortex, so less physical projector light was needed until it matched their baseline standard.",
+          "Gilchrist & Nesberg tested 26 university student volunteers who fasted without food (drinking water only) for 20 hours against 20 normally fed control students eating regular meals. At 0 h, 6 h and 20 h, both groups viewed four colour slides of meals (steak, fried chicken, hamburgers, spaghetti) for 15 seconds; the projector illumination was then lowered, and participants turned a brightness dial to restore each slide to its original perceived brightness. Whereas the 20 satiated controls stayed accurate all day, the 26 food-deprived participants adjusted the slides progressively brighter as fasting reached 20 hours. Setting the physical projector brighter showed food looked brighter because physiological hunger heightened perceptual salience: the original food slide was perceived and remembered as extra vivid, so more physical projector light was needed to match that remembered standard.",
         markScheme: [
           {
             point: "Sample & IV: 26 volunteering students fasting without food (water only) for 20 hours vs 20 normally fed/satiated controls",
             keywords: ["26", "20 hours", "water", "20", "control", "satiated"],
           },
           {
-            point: "Procedure: across 0, ~4, 6, 20 h viewed 4 meal slides (e.g. steak, chicken) for 15 s, projector dimmed, turned dial to match original brightness",
+            point: "Procedure: across 0, 6, 20 h viewed 4 meal slides (e.g. steak, chicken) for 15 s, projector dimmed, turned dial to match original brightness",
             keywords: ["slides", "steak", "15", "dial", "restore", "match"],
           },
           {
-            point: "Results: fed controls remained accurate while hungry group adjusted slides progressively dimmer toward 20 h",
-            keywords: ["accurate", "progressively", "dimmer", "fed"],
+            point: "Results: fed controls remained accurate while hungry group adjusted slides progressively brighter toward 20 h",
+            keywords: ["accurate", "progressively", "brighter", "fed"],
           },
           {
-            point: "Psychophysical logic: hunger amplified perceived vividness/brightness in visual cortex, so less physical light was required to look equally bright",
-            keywords: ["salience", "vivid", "extra", "less physical", "already"],
+            point: "Psychophysical logic: hunger amplified the perceived/remembered brightness of the food slide, so more physical light was required to match it",
+            keywords: ["salience", "vivid", "extra", "more physical", "already"],
           },
         ],
         commonError:
@@ -457,7 +457,7 @@ export const morePapers: Paper[] = [
         guideRef: "perceptual-set-culture",
         hints: [
           "Quote exact numbers: **26 fasting (20 h, water only)** vs **20 fed controls**, **4 meal slides for 15 seconds**, tested up to **20 h**.",
-          "Think of wearing 'food-brightening glasses': you have to turn the real lamp *down* so it looks equally bright!",
+          "The original food slide looked extra bright to hungry viewers, so they turned the real lamp *up* to match it!",
         ],
         strategy: "Sample → Slide-dial task → Dimmer trend → Psychophysical explanation",
       },
@@ -537,10 +537,10 @@ export const morePapers: Paper[] = [
         kind: "written",
         id: "visual-perception-p4-q06",
         question:
-          "Explain why **Bremner et al. (2016)** included **both 3–4-year-old children** in London and rural Namibia **and urbanised Himba adults living in Opuwo**, rather than simply comparing British adults against rural Himba adults. [4 marks]",
+          "Explain why **Bremner et al. (2016)** included **both 3–4-year-old children** in London and rural Namibia **and urban Namibians living in Opuwo**, rather than simply comparing British adults against rural Himba adults. [4 marks]",
         marks: 4,
         modelAnswer:
-          "Comparing only British adults against rural Himba adults would leave a major confound: critics could claim any gap in Ebbinghaus illusion susceptibility resulted from inherited genetic eye differences between ethnic groups rather than environment. Testing 3–4-year-olds in both London and rural Namibia established a developmental baseline: toddlers in both cultures showed equally low illusion error (local processing), proving Western global susceptibility is not innate at birth but emerges across ages 5–10. Adding urbanised Himba adults living in the regional town of Opuwo provided a crucial ethnic control: sharing the same genetic heritage as rural Himba yet living amid cluttered urban scenery, Opuwo Himba shifted significantly to an intermediate susceptibility toward UK levels. Together, these two groups decisively ruled out a purely genetic explanation and demonstrated that childhood cultural habits and urban visual environments sculpt global versus local perception.",
+          "Comparing only British adults against rural Himba adults would leave a major confound: critics could claim any gap in Ebbinghaus illusion susceptibility resulted from inherited genetic eye differences between ethnic groups rather than environment. Testing 3–4-year-olds in both London and rural Namibia established a developmental baseline: toddlers in both cultures showed equally low illusion error (local processing), proving Western global susceptibility is not innate at birth but emerges across ages 5–10. Adding urban Namibians from Opuwo, the nearest town to the Himba villages, provided a same-region comparison: sharing a northern Namibian background yet living amid cluttered urban scenery (with formal schooling), they showed significantly more illusion than rural Himba, shifting toward UK levels. Together, these two groups decisively ruled out a purely genetic explanation and demonstrated that childhood cultural habits and urban visual environments sculpt global versus local perception.",
         markScheme: [
           {
             point: "Identifies the confound of an adult-only UK vs rural Himba comparison (could be misattributed to genetics/ethnicity)",
@@ -551,7 +551,7 @@ export const morePapers: Paper[] = [
             keywords: ["baseline", "equally low", "low", "5–10", "5 to 10", "emerges"],
           },
           {
-            point: "Explains urbanised Opuwo control: genetically matched Himba in town shifted intermediate toward UK susceptibility",
+            point: "Explains urban Opuwo comparison: same-region urban Namibians showed more illusion than rural Himba, shifting toward UK susceptibility",
             keywords: ["matched", "heritage", "intermediate", "shifted", "cluttered"],
           },
           {
@@ -565,7 +565,7 @@ export const morePapers: Paper[] = [
         guideRef: "perceptual-set-culture",
         hints: [
           "Ask: if Bremner had tested *only* UK adults vs rural Himba adults, what biological claim could critics make?",
-          "Show how **age 3–4** checks *innateness at birth*, while **Opuwo Himba** separates *ethnicity* from *urban visual environment*!",
+          "Show how **age 3–4** checks *innateness at birth*, while the **Opuwo town group** separates *Namibian origin* from *urban visual environment*!",
         ],
         strategy: "Genetic confound → Age 3–4 baseline → Opuwo ethnic control → Synthesis",
       },
@@ -684,10 +684,10 @@ export const morePapers: Paper[] = [
           "'Visual perception is shaped far more by **culture and personal experience** than by **innate biology**.' Discuss this statement using empirical evidence from Visual Perception. [6 marks]",
         marks: 6,
         modelAnswer:
-          "Substantial evidence supports the nurture side of this statement, showing how cultural environments and learned experience sculpt perception. Cross-culturally, Bremner et al. (2016) demonstrated that while 3–4-year-olds in both London and rural Namibia start with low Ebbinghaus illusion error, British participants grow strongly susceptible (global processing), rural Himba remain locally accurate, and genetically matched urbanised Himba in Opuwo shift intermediate toward UK error — proving urban culture tunes contextual perception. Similarly, Segall et al. (1966) showed across 15 societies that rectangular carpentered architecture heightens Müller-Lyer illusions compared with circular Zulu huts, while Haber & Levin (2001) proved stored familiarity with invariant-sized objects sharpens outdoor distance estimates up to 100 m, and perceptual set studies (Bruner & Minturn, 1955; Gilchrist & Nesberg, 1952) confirm expectation and hunger bias interpretation. However, claiming culture matters 'far more' than biology understates powerful innate foundations. In Gibson & Walk (1960), 89% of crawling infants (24/27) and 100% of newborn precocial chicks and goat kids (<24 hours old, 0% deep crossings) avoided the deep Visual Cliff before trial-and-error falling experience, while Campos et al. (1970) recorded heart-rate deceleration showing depth detection by just 2 months. Furthermore, even Bremner et al.'s shared age 3–4 local accuracy and universal Gestalt grouping / binocular stereopsis depend on evolved visual biology. In conclusion, rather than culture outweighing biology, visual perception reflects an interactionist partnership: innate biological mechanisms supply rapid foundational depth and grouping early in life, atop which cultural upbringing and personal schemas progressively tune contextual interpretation.",
+          "Substantial evidence supports the nurture side of this statement, showing how cultural environments and learned experience sculpt perception. Cross-culturally, Bremner et al. (2016) demonstrated that while 3–4-year-olds in both London and rural Namibia start with low Ebbinghaus illusion error, British participants grow strongly susceptible (global processing), rural Himba remain locally accurate, and urban Namibians in nearby Opuwo show more illusion than rural Himba — proving urban culture tunes contextual perception. Similarly, Segall et al. (1966) showed across 15 societies that rectangular carpentered architecture heightens Müller-Lyer illusions compared with circular Zulu huts, while Haber & Levin (2001) proved stored familiarity with invariant-sized objects sharpens outdoor distance estimates up to 100 m, and perceptual set studies (Bruner & Minturn, 1955; Gilchrist & Nesberg, 1952) confirm expectation and hunger bias interpretation. However, claiming culture matters 'far more' than biology understates powerful innate foundations. In Gibson & Walk (1960), 89% of crawling infants (24/27) and 100% of newborn precocial chicks and goat kids (<24 hours old, 0% deep crossings) avoided the deep Visual Cliff before trial-and-error falling experience, while Campos et al. (1970) recorded heart-rate deceleration showing depth detection by just 2 months. Furthermore, even Bremner et al.'s shared age 3–4 local accuracy and universal Gestalt grouping / binocular stereopsis depend on evolved visual biology. In conclusion, rather than culture outweighing biology, visual perception reflects an interactionist partnership: innate biological mechanisms supply rapid foundational depth and grouping early in life, atop which cultural upbringing and personal schemas progressively tune contextual interpretation.",
         markScheme: [
           {
-            point: "Culture/nurture evidence 1: Bremner et al. (2016) UK vs rural Himba vs urbanised Opuwo Himba Ebbinghaus divergence",
+            point: "Culture/nurture evidence 1: Bremner et al. (2016) UK vs rural Himba vs urban Opuwo Namibians Ebbinghaus divergence",
             keywords: ["bremner", "himba", "opuwo", "ebbinghaus", "global", "local"],
           },
           {

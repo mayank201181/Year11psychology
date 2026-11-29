@@ -94,7 +94,7 @@ export const practice: TopicPractice = {
       guideRef: "explanations-forgetting",
       hints: [
         "Which language is being tested on Friday: Monday's old Spanish or Wednesday's new Italian?",
-        "When NEW learning disrupts OLD recall, use P.O.R.N.",
+        "When NEW learning disrupts OLD recall, remember: Retroactive = New blocks old.",
       ],
     },
     {
@@ -329,7 +329,7 @@ export const practice: TopicPractice = {
             "Ananya revises History by listening to a History podcast while simultaneously reading her History textbook chapter silently. Meanwhile, her brother Kabir revises Biology by studying a colour-coded brain anatomy diagram while listening to an instrumental piano track (no lyrics). Using **Baddeley & Hitch's Working Memory Model**, explain why Kabir revises far more effectively than Ananya. [4 marks]",
           marks: 4,
           modelAnswer:
-            "Ananya's podcast (spoken speech entering her phonological store) and textbook reading (converted into inner speech by her articulatory control process) are both verbal tasks that compete for her limited-capacity phonological loop, causing severe dual-task interference. By contrast, Kabir's contour map uses his visuo-spatial sketchpad while the lyric-free instrumental track does not demand verbal articulatory coding, so his slave systems do not compete and he avoids overloading one channel.",
+            "Ananya's podcast (spoken speech entering her phonological store) and textbook reading (converted into inner speech by her articulatory control process) are both verbal tasks that compete for her limited-capacity phonological loop, causing severe dual-task interference. By contrast, Kabir's colour-coded brain diagram uses his visuo-spatial sketchpad while the lyric-free instrumental track does not demand verbal articulatory coding, so his slave systems do not compete and he avoids overloading one channel.",
           markScheme: [
             {
               point: "Identifies that both of Ananya's tasks are verbal/acoustic and compete for the phonological loop",
@@ -340,7 +340,7 @@ export const practice: TopicPractice = {
               keywords: ["overload", "compete", "interfer", "limited capacity"],
             },
             {
-              point: "Identifies that Kabir's contour map uses the visuo-spatial sketchpad",
+              point: "Identifies that Kabir's colour-coded brain diagram uses the visuo-spatial sketchpad",
               keywords: ["visuo-spatial", "visuospatial", "sketchpad"],
             },
             {
@@ -353,7 +353,7 @@ export const practice: TopicPractice = {
           guideRef: "working-memory-levels",
           hints: [
             "Which slave system handles spoken words AND silently read text?",
-            "Which slave system handles Kabir's visual contour map, and why does instrumental piano avoid clashing with it?",
+            "Which slave system handles Kabir's colour-coded brain diagram, and why does instrumental piano avoid clashing with it?",
           ],
         },
         {
@@ -453,7 +453,7 @@ export const practice: TopicPractice = {
           solution: ["**Proactive interference**: the well-learned **old** year (`2026`) intrudes forward to disrupt recall of the **new** year (`2027`)."],
           difficulty: "core",
           guideRef: "explanations-forgetting",
-          hints: ["Is the OLD date (`2026`) blocking the NEW date (`2027`), or the reverse?", "Use P.O.R.N.: Proactive = Old blocks new."],
+          hints: ["Is the OLD date (`2026`) blocking the NEW date (`2027`), or the reverse?", "Remember: Proactive = Old blocks new."],
         },
         {
           kind: "short",
@@ -667,7 +667,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "memory-and-forgetting-p2-q09",
           question:
-            "Across 3 days of **Corkin's (1968) mirror-drawing task**, suppose an amnesia patient made `32` boundary errors on Day 1 and `8` boundary errors on Day 3. Calculate the **percentage reduction** in boundary errors from Day 1 to Day 3.",
+            "Across 3 days of **H.M.'s mirror-drawing task (Milner, 1962)**, suppose an amnesia patient made `32` boundary errors on Day 1 and `8` boundary errors on Day 3. Calculate the **percentage reduction** in boundary errors from Day 1 to Day 3.",
           answer: { type: "number", value: 75 },
           traps: [
             { spec: { type: "number", value: 24 }, feedback: "24 is the raw reduction in errors (`32 − 8`); divide 24 by the original 32 errors and multiply by 100." },
@@ -754,7 +754,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "memory-and-forgetting-p2-q13",
           question:
-            "What ethical guideline was protected during Henry Molaison's lifetime (`1953–2008`) by referring to him strictly by his initials **'H.M.'** in all published journal articles?",
+            "What ethical guideline was protected during Henry Molaison's lifetime (`1926–2008`) by referring to him strictly by his initials **'H.M.'** in all published journal articles?",
           answer: { type: "text", accept: ["confidentiality", "privacy", "anonymity"] },
           solution: ["Using initials **H.M.** protected the patient's **confidentiality** (anonymity and privacy) in line with psychological ethics."],
           commonError: "Writing informed consent or right to withdraw instead of confidentiality/anonymity (using initials H.M. specifically protects identity).",
@@ -840,7 +840,7 @@ export const practice: TopicPractice = {
       kind: "written",
       id: "memory-and-forgetting-ch-q01",
       question:
-        "**Glanzer & Cunitz (1966)** modified **Murdock's (1962)** experiment in two ways: Condition 1 slowed presentation down from 1 second per word to **4 seconds per word** (immediate recall); Condition 2 kept 1 second per word but inserted a **30-second counting distractor** before recall. Predict and explain the exact effect of **each** manipulation on the **primacy** and **recency** regions of the serial position curve. [4 marks]",
+        "A replication inspired by **Glanzer & Cunitz (1966)** modified **Murdock's (1962)** experiment in two ways: Condition 1 slowed presentation down from 1 second per word to **4 seconds per word** (immediate recall); Condition 2 kept 1 second per word but inserted a **30-second counting distractor** before recall. Predict and explain the exact effect of **each** manipulation on the **primacy** and **recency** regions of the serial position curve. [4 marks]",
       marks: 4,
       modelAnswer:
         "In Condition 1, slowing presentation to 4 seconds per word raises the primacy (and middle) curve because participants have extra time between words for maintenance rehearsal, transferring more early items into Long-Term Memory, while recency stays similar because STM capacity remains 7 ± 2. In Condition 2, the 30-second counting distractor abolishes the recency effect by preventing rehearsal and displacing/decaying final words from Short-Term Memory, whereas the primacy effect stays intact because early words are already safely stored in LTM.",
@@ -944,7 +944,7 @@ export const practice: TopicPractice = {
         "Clive Wearing, a British musician whose hippocampus and temporal lobes were damaged by herpes viral encephalitis, remembers almost nothing beyond a 20-second window and repeatedly writes *'Now I am really awake'* in his diary — yet he can still sight-read complex scores, play the organ, and conduct a choir brilliantly, and still bursts into joy upon seeing his wife Deborah. Explain Clive Wearing's preserved and impaired abilities using **at least three** brain structures or memory systems. [4 marks]",
       marks: 4,
       modelAnswer:
-        "Damage to Clive's hippocampus caused severe anterograde (and partial retrograde) declarative amnesia, preventing him from consolidating new episodic diary entries beyond his intact 20-second Short-Term Memory span. His preserved ability to play the organ and conduct a choir relies on procedural motor memory stored in his undamaged cerebellum and basal ganglia. Finally, his immediate emotional warmth towards his wife Deborah reflects preserved emotional conditioning mediated by limbic/amygdala pathways independent of conscious episodic recall.",
+        "Damage to Clive's hippocampus caused severe anterograde (and dense retrograde) declarative amnesia, preventing him from consolidating new episodic diary entries beyond his intact 20-second Short-Term Memory span. His preserved ability to play the organ and conduct a choir relies on procedural motor memory stored in his undamaged cerebellum and basal ganglia. Finally, his immediate emotional warmth towards his wife Deborah reflects preserved emotional conditioning mediated by limbic/amygdala pathways independent of conscious episodic recall.",
       markScheme: [
         {
           point: "Links hippocampal damage to severe anterograde declarative/episodic amnesia",

@@ -43,7 +43,7 @@ export const practice: TopicPractice = {
         },
       ],
       solution: [
-        "Boniecki & Moore (2003) observed **63** introductory psychology undergraduates across 24 class sessions in an A-B-A design.",
+        "Boniecki & Moore (2003) observed **63** introductory psychology undergraduates across 11 class meetings in an A-B-A design.",
       ],
       difficulty: "warmup",
       guideRef: "intrinsic-extrinsic-reinforcement",
@@ -130,7 +130,7 @@ export const practice: TopicPractice = {
         "In **Calvo et al. (2010)**, how long were the 492 adolescent football players tracked before persistent vs dropout status was recorded?",
       options: [
         "4.4 seconds",
-        "8 weeks across an A-B-A lecture reversal",
+        "11 class meetings across an A-B-A lecture reversal",
         "One year (one full competitive season)",
         "Twenty-five years from infancy to adulthood",
       ],
@@ -140,7 +140,7 @@ export const practice: TopicPractice = {
       difficulty: "core",
       guideRef: "self-determination-theory",
       hints: [
-        "Eliminate 4.4 s and 8 weeks — those belong to Boniecki & Moore (2003).",
+        "Eliminate 4.4 s and 11 class meetings — those belong to Boniecki & Moore (2003).",
         "How long is one youth football season cycle?",
       ],
     },
@@ -173,13 +173,13 @@ export const practice: TopicPractice = {
       kind: "short",
       id: "motivation-and-needs-quiz-q08",
       question:
-        "In **Merchant et al. (2013, Study 3)**, what emotional longing for an idealised personal past was evoked in charity print adverts to boost donation intentions?",
+        "In **Merchant et al. (2013, Study 3)**, what emotional longing for an idealised personal past was evoked by print adverts to strengthen attitudes and behavioural intentions?",
       answer: {
         type: "text",
         accept: ["nostalgia", "personal nostalgia", "nostalgic emotion", "nostalgic motivation"],
       },
       solution: [
-        "Merchant et al. (2013) manipulated **personal nostalgia** in charity print adverts, triggering warm memories, empathy and higher donation intentions.",
+        "Merchant et al. (2013) measured the **personal nostalgia** evoked by print adverts (an amusement park, a food item and a TV channel); stronger nostalgia predicted more favourable attitudes and behavioural intentions.",
       ],
       commonError: "Writing sadness or guilt instead of personal nostalgia (warm longing for one's cherished past in Merchant et al., 2013).",
       difficulty: "core",
@@ -318,7 +318,6 @@ export const practice: TopicPractice = {
               "backup reinforcer",
               "back-up reinforcers",
               "back-up reinforcer",
-              "primary reinforcers",
             ],
           },
           solution: [
@@ -590,29 +589,29 @@ export const practice: TopicPractice = {
           kind: "written",
           id: "motivation-and-needs-p1-q13",
           question:
-            "Explain how **Merchant et al. (2013, Study 3)** investigated nostalgic motivation in advertising and state what they concluded about charitable giving. [3 marks]",
+            "Explain how **Merchant et al. (2013, Study 3)** investigated nostalgic motivation in advertising and state what they concluded about consumer attitudes and intentions. [3 marks]",
           marks: 3,
           modelAnswer:
-            "Adult consumers were randomly allocated in an independent-measures experiment to view either a charity print advert evoking personal childhood nostalgia or a non-nostalgic control advert, then rated their emotions and willingness to give. Viewing the nostalgic advert elicited warm emotional memories and stronger empathy or engagement with the cause. Consequently, nostalgic appeals significantly boosted charitable donation intentions compared with standard non-nostalgic adverts.",
+            "145 non-student adults from an online consumer panel each viewed one of three nostalgic print adverts (an amusement park, a food item or a television channel), then completed a personal nostalgia scale and rated their attitudes towards the advert and brand and their behavioural (purchase) intentions. Stronger past imagery, positive emotions and physiological reactions predicted more favourable attitudes towards the advert, whereas negative emotions reduced them. Consequently, they concluded that nostalgia evoked by advertising strengthens attitudes and behavioural intentions towards brands, supporting psychodynamic motivation in marketing.",
           markScheme: [
             {
-              point: "Procedure: Independent-measures experiment comparing nostalgic vs non-nostalgic charity print adverts on adult consumers",
-              keywords: ["experiment", "independent", "control advert", "non-nostalgic", "adult consumers"],
+              point: "Procedure: non-student adult consumers each viewed one nostalgic print advert, then completed nostalgia, attitude and intention scales",
+              keywords: ["online panel", "one advert", "nostalgia scale", "non-student", "adult consumers"],
             },
             {
-              point: "Mechanism: Evoked warm past memories / reduced negative thoughts / increased empathy & emotional engagement",
-              keywords: ["warm", "memories", "empathy", "emotional engagement", "negative thoughts"],
+              point: "Finding: Past imagery / positive emotions predicted more favourable attitudes towards the advert; negative emotions reduced them",
+              keywords: ["past imagery", "positive emotions", "negative emotions", "attitude", "memories"],
             },
             {
-              point: "Conclusion: Nostalgic adverts significantly increased donation intentions / willingness to give",
-              keywords: ["donation", "donate", "willingness to give", "boosted", "increased"],
+              point: "Conclusion: Ad-evoked nostalgia strengthened attitudes towards the brand and behavioural (purchase) intentions",
+              keywords: ["behavioural intentions", "purchase", "buy", "attitude towards the brand", "stronger"],
             },
           ],
           difficulty: "core",
           guideRef: "drive-incentive-psychodynamic",
           hints: [
-            "Contrast the two print-advert conditions shown to adult consumers.",
-            "Link warm memories/empathy to the DV (donation intentions).",
+            "Describe who viewed the nostalgic print adverts and what they rated afterwards.",
+            "Link past imagery and positive emotions to attitudes and behavioural intentions.",
           ],
           strategy: "IV manipulation → Emotional mediator → DV outcome",
         },
@@ -731,15 +730,15 @@ export const practice: TopicPractice = {
             "Evaluate **Boniecki & Moore's (2003)** classroom token economy study by giving **one methodological strength** and **one limitation**. [4 marks]",
           marks: 4,
           modelAnswer:
-            "One major strength is high ecological validity because data were collected inside a genuine university lecture hall during normal teaching rather than an artificial laboratory, and two independent observers timed latency objectively. However, one limitation is that participation dropped straight back to baseline during the final withdrawal phase, showing external tokens create temporary reward dependency rather than lasting intrinsic engagement (and a single-group reversal lacks a simultaneous control class).",
+            "One major strength is high ecological validity because data were collected inside a genuine university lecture hall during normal teaching rather than an artificial laboratory, and a confederate observer recorded hand-raising and response speed objectively. However, one limitation is that participation dropped straight back to baseline during the final withdrawal phase, showing external tokens create temporary reward dependency rather than lasting intrinsic engagement (and a single-group reversal lacks a simultaneous control class).",
           markScheme: [
             {
-              point: "Names a valid strength (e.g. high ecological validity / objective quantitative DVs / inter-observer reliability)",
-              keywords: ["ecological validity", "real", "lecture", "natural", "inter-observer", "objective"],
+              point: "Names a valid strength (e.g. high ecological validity / objective quantitative DVs)",
+              keywords: ["ecological validity", "real", "lecture", "natural", "objective"],
             },
             {
               point: "Justifies the strength using study details (genuine university course / timed latency)",
-              keywords: ["university", "classroom", "teaching", "latency", "observers"],
+              keywords: ["university", "classroom", "teaching", "latency", "confederate"],
             },
             {
               point: "Names a valid limitation (short-lived effect on withdrawal / no parallel control group / single US university sample)",
@@ -769,10 +768,7 @@ export const practice: TopicPractice = {
               "ethnocentrism",
               "ethnocentric",
               "ethnocentric bias",
-              "alpha bias",
-              "beta bias",
               "cultural bias",
-              "individualism bias",
             ],
           },
           solution: [
@@ -928,7 +924,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "motivation-and-needs-p2-q10",
           question:
-            "In **Merchant et al. (2013, Study 3)**, each participant viewed **either** the nostalgic charity advert **or** the non-nostalgic control advert (never both). Name this **experimental design**.",
+            "In **Merchant et al. (2013, Study 3)**, each participant viewed **only one** of three nostalgic print adverts (an amusement park, a food item or a television channel), never more than one. Name this **experimental design**.",
           answer: {
             type: "text",
             accept: [
@@ -947,7 +943,7 @@ export const practice: TopicPractice = {
             },
           ],
           solution: [
-            "Allocating separate groups of participants to each condition of the IV is an **independent measures design** (avoiding order/demand effects from comparing two versions of the same charity's ad).",
+            "Allocating separate groups of participants to each condition of the IV is an **independent measures design** (avoiding order effects from rating several adverts).",
           ],
           difficulty: "warmup",
           guideRef: "drive-incentive-psychodynamic",
@@ -960,7 +956,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "motivation-and-needs-p2-q11",
           question:
-            "Suppose viewers of a non-nostalgic charity advert pledge a mean donation of **$12.50**, while viewers of a nostalgic advert (**Merchant et al. 2013**) pledge **$18.00**. Calculate the **percentage increase** in mean pledged donation.",
+            "Suppose viewers of a non-nostalgic charity advert pledge a mean donation of **$12.50**, while viewers of a nostalgic advert (in a study inspired by **Merchant et al. 2013**) pledge **$18.00**. Calculate the **percentage increase** in mean pledged donation.",
           answer: { type: "number", value: 44 },
           traps: [
             {
@@ -1332,7 +1328,7 @@ export const practice: TopicPractice = {
         "'Human behaviour is driven entirely by conscious rational planning rather than unconscious or biological forces.' Discuss this claim with reference to **at least two** theories/studies from CIE 0266 Motivation & Needs. [4 marks]",
       marks: 4,
       modelAnswer:
-        "Conscious planning clearly plays a major role: Locke and Latham's Goal-Setting Theory shows explicit SMART targets, rational self-monitoring and feedback strongly elevate academic and workplace performance. However, claiming motivation is *entirely* conscious and rational is untenable. Biologically, Hull's homeostatic primary drives (such as cellular dehydration triggering intense thirst) override conscious study plans whenever survival needs are deprived, as Maslow's Tier 1 also recognises. Furthermore, Merchant et al. (2013, Study 3) proved that nostalgic charity adverts awaken partly unconscious warm memories of the past that boost donation intentions via emotion rather than cold calculation — showing human motivation integrates biological push, unconscious affect and conscious goals.",
+        "Conscious planning clearly plays a major role: Locke and Latham's Goal-Setting Theory shows explicit SMART targets, rational self-monitoring and feedback strongly elevate academic and workplace performance. However, claiming motivation is *entirely* conscious and rational is untenable. Biologically, Hull's homeostatic primary drives (such as cellular dehydration triggering intense thirst) override conscious study plans whenever survival needs are deprived, as Maslow's Tier 1 also recognises. Furthermore, Merchant et al. (2013, Study 3) found that nostalgic print adverts evoke warm memories of the past that strengthen attitudes and purchase intentions via emotion rather than cold calculation — showing human motivation integrates biological push, unconscious affect and conscious goals.",
       markScheme: [
         {
           point: "Supports conscious planning side using Locke & Latham SMART Goal-Setting (or SDT conscious endorsement)",
@@ -1343,8 +1339,8 @@ export const practice: TopicPractice = {
           keywords: ["hull", "homeostasis", "homeostatic", "dehydration", "thirst", "physiological", "survival"],
         },
         {
-          point: "Refutes 'entirely' using psychodynamic/emotional evidence: Merchant et al. (2013) nostalgic charity adverts",
-          keywords: ["merchant", "nostalgia", "nostalgic", "charity", "memories", "donation"],
+          point: "Refutes 'entirely' using psychodynamic/emotional evidence: Merchant et al. (2013) nostalgic adverts",
+          keywords: ["merchant", "nostalgia", "nostalgic", "advert", "memories", "attitude"],
         },
         {
           point: "Reaches an integrated evaluative judgement combining conscious, biological and emotional systems",

@@ -932,20 +932,20 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "visual-perception-m3-q03",
         question:
-          "In **Gilchrist & Nesberg's (1952)** motivation study, **26 students who fasted for 20 hours** adjusted dimmed projector slides of meals (steak, fried chicken) **dimmer** than original baseline compared with 20 fed controls. Why did setting the projector *dimmer* show food looked *brighter* to hungry participants?",
+          "In **Gilchrist & Nesberg's (1952)** motivation study, **26 students who fasted for 20 hours** adjusted dimmed projector slides of meals (steak, fried chicken) **brighter** than the original slide compared with 20 fed controls. Why did setting the projector *brighter* show food looked *brighter* to hungry participants?",
         options: [
-          "Because hunger heightened perceptual salience so the test food slide already looked extra bright, requiring less physical projector light to match their memory of the original slide.",
+          "Because hunger heightened perceptual salience so the original food slide was perceived and remembered as extra bright, requiring more physical projector light to match that remembered brightness.",
           "Because fasting for 20 hours dilated their pupils and hypersensitised retinal rods to all light, causing every slide—both food and non-food—to look painfully dazzling.",
           "Because perceptual defence caused hungry participants to suppress upsetting images of unavailable meals, making them lower the illumination to avoid viewing food clearly.",
           "Because the fed control group turned the projector brightness up excessively due to post-meal drowsiness, creating an artificial baseline gap against normal hungry ratings.",
         ],
         answerIndex: 0,
         explanation:
-          "When hungry brains perceptually amplify the brightness of food stimuli, even a physically dimmer slide looks as bright as the original standard — so turning the dial down proves heightened perceived brightness!",
+          "When hungry brains perceptually amplify the brightness of food stimuli, the original food slide is perceived and remembered as brighter, so matching it requires turning the dial up — the higher settings show heightened perceived brightness!",
         difficulty: "challenge",
         guideRef: "perceptual-set-culture",
         hints: [
-          "Imagine wearing 'food-brightening glasses': how far up would you turn a lamp before it looked normal? Less far!",
+          "If the original food slide looked extra bright to a hungry viewer, how far up must the lamp be turned to match that memory? Further!",
           "Connect physiological hunger drive to heightened perceptual salience.",
         ],
         strategy: "Reason carefully through psychophysical adjustment",
@@ -998,7 +998,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "visual-perception-m3-q06",
         question:
-          "In **Bremner et al.'s (2016)** cross-cultural developmental study, which visual illusion was used to compare **traditional rural Himba** in Namibia, **urbanised Himba** in Opuwo, and **British (UK)** participants?",
+          "In **Bremner et al.'s (2016)** cross-cultural developmental study, which visual illusion was used to compare **traditional rural Himba** in Namibia, **urban Namibians** in the town of Opuwo, and **British (UK)** participants?",
         options: [
           "The Necker wireframe cube multistable orientation illusion",
           "Rubin's reversible goblet-and-faces figure–ground illusion",
@@ -1041,21 +1041,21 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "visual-perception-m3-q08",
         question:
-          "Why did **Bremner et al. (2016)** also test **urbanised Himba** adults living in the Namibian town of **Opuwo**?",
+          "Why did **Bremner et al. (2016)** also test **urban Namibian** children and adults living in the town of **Opuwo**?",
         options: [
-          "To prove a genetic origin for local processing: urbanised Himba in Opuwo showed zero shift toward UK susceptibility, confirming ethnicity rather than town environment drives the effect.",
-          "To separate visual environment from ethnicity: because urbanised Himba shifted significantly toward UK susceptibility, town visual experience rather than genetics drives global contextual processing.",
+          "To prove a genetic origin for local processing: urban Namibians in Opuwo showed zero shift toward UK susceptibility, confirming a fixed Namibian origin rather than town environment drives the effect.",
+          "To separate visual environment from Namibian origin: because urban Namibians from the same region showed significantly stronger illusion than rural Himba, town visual experience (and schooling) rather than a fixed origin drives global contextual processing.",
           "To test binocular depth perception under artificial lighting: Opuwo offered darkened laboratories with tachistoscopes that were unavailable in traditional rural compounds.",
           "To act as a longitudinal follow-up group: the same rural Himba toddlers tested at ages 3–4 were relocated to Opuwo and retested ten years later to measure individual change.",
         ],
         answerIndex: 1,
         explanation:
-          "Comparing rural traditional Himba against genetically matched urban Himba in Opuwo isolated environmental experience from shared ethnicity — proving town visual clutter promotes global context processing.",
+          "Comparing rural traditional Himba against urban Namibians from the nearest town (Opuwo) kept regional background similar while varying urban experience — showing that town visual clutter and schooling promote global context processing (the Opuwo participants were not themselves Himba).",
         difficulty: "challenge",
         guideRef: "perceptual-set-culture",
         hints: [
-          "Rural Himba and Opuwo town Himba share the same ethnic heritage — what differs between them?",
-          "Why is an urbanised same-ethnicity group a brilliant quasi-experimental control?",
+          "Rural Himba and Opuwo town residents live in the same region of northern Namibia — what differs between them?",
+          "Why is a same-region urban group a useful quasi-experimental comparison?",
         ],
         strategy: "Explain quasi-experimental control group",
       },
@@ -1072,7 +1072,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "In a quasi/natural comparison, group membership (UK vs rural Himba vs urban Himba; age group) pre-exists naturally and cannot be randomly assigned by the experimenter, meaning unmeasured lifestyle differences could partially co-vary.",
+          "In a quasi/natural comparison, group membership (UK vs rural Himba vs urban Namibians; age group) pre-exists naturally and cannot be randomly assigned by the experimenter, meaning unmeasured lifestyle differences could partially co-vary.",
         difficulty: "core",
         guideRef: "perceptual-set-culture",
         hints: [
@@ -1237,16 +1237,16 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "visual-perception-m3-q17",
         question:
-          "In **Gilchrist & Nesberg's (1952)** fasting experiment, **20 normally fed control students** completed the exact same meal-slide brightness adjustments at 0 h, ~4 h, 6 h, and 20 h alongside the 26 hungry volunteers. What methodological purpose did this control group serve?",
+          "In **Gilchrist & Nesberg's (1952)** fasting experiment, **20 normally fed control students** completed the exact same meal-slide brightness adjustments at 0 h, 6 h and 20 h alongside the 26 hungry volunteers. What methodological purpose did this control group serve?",
         options: [
           "To test whether drinking water alone without food increases retinal rod sensitivity across a 20-hour period.",
           "To measure whether fed students preferred viewing neutral landscapes rather than slides of steak and fried chicken.",
           "To verify that 20 hours of fasting lowers Galvanic Skin Response arousal compared with eating regular meals.",
-          "To establish a baseline proving repeated slide testing over 20 hours did not cause dimming shifts on its own, isolating hunger as the IV.",
+          "To establish a baseline proving repeated slide testing over 20 hours did not cause brightness shifts on its own, isolating hunger as the IV.",
         ],
         answerIndex: 3,
         explanation:
-          "Because the 20 normally fed controls remained accurate across all four sessions (0 h, ~4 h, 6 h, 20 h) while the 26 fasting students turned slides progressively dimmer, the control group ruled out practice, fatigue, or projector-drift confounds and isolated physiological hunger as the cause. A frequent trap is confusing Gilchrist & Nesberg's food-slide controls with McGinnies's GSR emotion study or thinking controls viewed non-food slides.",
+          "Because the 20 normally fed controls remained accurate across all three sessions (0 h, 6 h, 20 h) while the 26 fasting students turned slides progressively brighter, the control group ruled out practice, fatigue, or projector-drift confounds and isolated physiological hunger as the cause. A frequent trap is confusing Gilchrist & Nesberg's food-slide controls with McGinnies's GSR emotion study or thinking controls viewed non-food slides.",
         difficulty: "core",
         guideRef: "perceptual-set-culture",
         hints: [
@@ -1306,18 +1306,18 @@ export const mcqPapers: Paper[] = [
           "A student claims: 'Bremner et al. (2016) proved that rural Namibian Himba people are born with genetically sharper eyes than British people.' Which pair of findings from **Bremner et al. (2016)** directly refutes this genetic claim?",
         options: [
           "Rural Himba adults showed much higher Ebbinghaus illusion error than UK adults, and UK toddlers refused to touch the screen.",
-          "Both UK and rural Himba 3–4-year-olds started with equally low illusion susceptibility, and genetically matched urbanised Himba in Opuwo shifted toward UK illusion levels.",
+          "Both UK and rural Himba 3–4-year-olds started with equally low illusion susceptibility, and urban Namibians from nearby Opuwo showed stronger illusion than rural Himba.",
           "Day-old Namibian chicks crossed the shallow side 100% of the time, and urban UK adults judged unfamiliar cardboard shapes accurately at 100 metres.",
           "Traditional rural Zulu villagers lived in circular huts with curved doors, and British students adjusted meal slides progressively dimmer after fasting.",
         ],
         answerIndex: 1,
         explanation:
-          "Two findings in Bremner et al. (2016) directly disprove a genetic explanation: (1) 3–4-year-olds in BOTH London and rural Namibia showed equally low Ebbinghaus error initially, and (2) ethnically matched Himba adults living in the town of Opuwo shifted intermediate toward UK susceptibility — proving cultural and urban visual environment drives global vs local processing. A frequent exam trap is citing Segall et al.'s Zulu villagers instead of Bremner et al.'s actual findings.",
+          "Two findings in Bremner et al. (2016) directly disprove a genetic explanation: (1) 3–4-year-olds in BOTH London and rural Namibia showed equally low Ebbinghaus error initially, and (2) urban Namibians from the nearby town of Opuwo were more susceptible than rural Himba — proving cultural and urban visual environment drives global vs local processing. A frequent exam trap is citing Segall et al.'s Zulu villagers instead of Bremner et al.'s actual findings.",
         difficulty: "core",
         guideRef: "perceptual-set-culture",
         hints: [
           "Check how BOTH cultural groups performed at ages **3–4** before years of urban vs rural exposure.",
-          "Then check what happened to ethnically identical Himba living in **Opuwo** town!",
+          "Then check how urban Namibians living in nearby **Opuwo** town compared with rural Himba!",
         ],
         strategy: "Use age 3–4 baseline + Opuwo town group to refute genetics",
       },
@@ -2303,20 +2303,20 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "visual-perception-m6-q05",
         question:
-          "In **Gilchrist & Nesberg (1952)**, participants adjusted the brightness of meal slides repeatedly at **0 h, ~4 h, 6 h, and 20 h**. What pattern emerged across those four time intervals?",
+          "In **Gilchrist & Nesberg (1952)**, participants adjusted the brightness of meal slides repeatedly at **0 h, 6 h and 20 h**. What pattern emerged across those three time points?",
         options: [
           "Both the 26 fasting students and the 20 fed controls turned meal slides progressively brighter over the 20-hour period.",
           "Hungry students adjusted slides dimmer at 0 hours and then returned to exact baseline accuracy by 20 hours.",
           "Fed control students dimmed the slides more strongly after eating lunch, while fasting students stayed completely accurate.",
-          "While fed controls stayed accurate all day, fasting students adjusted meal slides progressively dimmer as food deprivation increased toward 20 hours.",
+          "While fed controls stayed accurate all day, fasting students adjusted meal slides progressively brighter as food deprivation increased toward 20 hours.",
         ],
         answerIndex: 3,
         explanation:
-          "As fasting lengthened across 0 h, ~4 h, 6 h, and 20 h, food-deprived students turned the test projector progressively dimmer (meaning food slides looked increasingly bright to their hungry perceptual systems), whereas the 20 normally fed controls remained accurate throughout. A classic trap from the brief's Misconceptions list is claiming hungry students turned the projector *brighter*!",
+          "As fasting lengthened across 0 h, 6 h and 20 h, food-deprived students turned the test projector progressively brighter (meaning food slides looked increasingly bright to their hungry perceptual systems), whereas the 20 normally fed controls remained accurate throughout. A classic trap is claiming hungry students turned the projector *dimmer*!",
         difficulty: "core",
         guideRef: "perceptual-set-culture",
         hints: [
-          "Remember the counter-intuitive dial direction: food *looked* brighter to hungry brains, so they turned the physical projector **dimmer**!",
+          "Food *looked* brighter to hungry brains, so to match the remembered slide they turned the physical projector **brighter**!",
           "Did this dimming effect grow stronger or fade as fasting reached 20 hours?",
         ],
         strategy: "Track dose-response trend across 0 → 20 h fasting",
@@ -2466,11 +2466,11 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "In Bremner et al. (2016), ethnically matched urbanised Himba living in the regional town of Opuwo displayed an intermediate level of Ebbinghaus susceptibility — significantly shifted away from rural Himba toward UK adults — demonstrating that cluttered urban visual environments cultivate global contextual processing rather than fixed genetic wiring. A common trap is claiming urban exposure *reduces* illusion susceptibility or that ethnic genetics lock perception permanently.",
+          "In Bremner et al. (2016), urban Namibians living in the regional town of Opuwo displayed greater Ebbinghaus susceptibility than rural Himba — significantly shifted away from rural Himba toward UK adults — demonstrating that cluttered urban visual environments cultivate global contextual processing rather than fixed genetic wiring. A common trap is claiming urban exposure *reduces* illusion susceptibility or that ethnic genetics lock perception permanently.",
         difficulty: "challenge",
         guideRef: "perceptual-set-culture",
         hints: [
-          "Recall where **urbanised Himba in Opuwo** scored compared with rural Himba and UK Londoners!",
+          "Recall where **urban Namibians in Opuwo** scored compared with rural Himba and UK Londoners!",
           "Does cluttered town living push perception toward **global context** (more fooled) or **local detail** (less fooled)?",
         ],
         strategy: "Apply Opuwo intermediate shift to a novel developmental prediction",

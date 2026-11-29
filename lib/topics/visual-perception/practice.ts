@@ -464,7 +464,6 @@ export const practice: TopicPractice = {
             accept: [
               "focus of expansion",
               "expansion focus",
-              "invariant focus",
             ],
           },
           solution: [
@@ -764,7 +763,7 @@ export const practice: TopicPractice = {
             },
             {
               point: "Provides accurate empirical study detail (20-hour fast → food slides perceived brighter / ambiguous word stems completed as food)",
-              keywords: ["20 hours", "20-hour", "brighter", "dimmer", "word stems", "satiated"],
+              keywords: ["20 hours", "20-hour", "brighter", "word stems", "satiated"],
             },
           ],
           commonError: "Naming Bruner & Minturn (`B/13`) instead of a **hunger/motivation** study (Gilchrist & Nesberg or Sanford) when the stem focuses on skipping breakfast and lunch!",
@@ -831,10 +830,10 @@ export const practice: TopicPractice = {
             "Describe the sample, procedure, and key developmental & cultural findings of **Bremner et al. (2016)**, and explain **one methodological limitation** of this cross-cultural study. [4 marks]",
           marks: 4,
           modelAnswer:
-            "Bremner et al. (2016) compared children (aged 3–10 years) and adults from traditional rural Himba compounds in Namibia and London (UK), alongside urbanised Himba adults living in the town of Opuwo. Participants viewed two orange central target circles surrounded by rings of larger or smaller inducer circles (Ebbinghaus illusion) and indicated which orange circle looked larger. At ages 3–4, both UK and rural Himba toddlers showed very low illusion susceptibility; across ages 5–10 into adulthood, UK participants became strongly fooled (global contextual set), rural Himba stayed highly accurate (local set), and urbanised Opuwo Himba shifted midway toward UK levels. A limitation is its quasi-experimental design: because culture and town residence cannot be randomly allocated, confounding factors such as formal Western schooling or screen familiarity could co-vary with visual environment.",
+            "Bremner et al. (2016) compared children (aged 3–10 years) and adults from traditional rural Himba compounds in Namibia and London (UK), alongside urban Namibian children and adults living in the town of Opuwo. Participants viewed two orange central target circles surrounded by rings of larger or smaller inducer circles (Ebbinghaus illusion) and indicated which orange circle looked larger. At ages 3–4, both UK and rural Himba toddlers showed very low illusion susceptibility; across ages 5–10 into adulthood, UK participants became strongly fooled (global contextual set), rural Himba stayed highly accurate (local set), and urban Opuwo participants showed more illusion than rural Himba. A limitation is its quasi-experimental design: because culture and town residence cannot be randomly allocated, confounding factors such as formal Western schooling or screen familiarity could co-vary with visual environment.",
           markScheme: [
             {
-              point: "Sample & procedure: rural Namibian Himba, urbanised Opuwo Himba, and UK children (3–10 yrs) & adults judging Ebbinghaus target circles",
+              point: "Sample & procedure: rural Namibian Himba, urban Opuwo Namibians, and UK children (3–10 yrs) & adults judging Ebbinghaus target circles",
               keywords: ["himba", "opuwo", "namibia", "ebbinghaus", "inducer", "orange"],
             },
             {
@@ -842,7 +841,7 @@ export const practice: TopicPractice = {
               keywords: ["3–4", "3 to 4", "both", "global", "grew", "increased"],
             },
             {
-              point: "Rural Himba local immunity vs urbanised Opuwo Himba shifting toward UK levels",
+              point: "Rural Himba local immunity vs urban Opuwo Namibians shifting toward UK levels",
               keywords: ["local", "urbanised", "urbanized", "midway", "shifted"],
             },
             {
@@ -854,7 +853,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "perceptual-set-culture",
           hints: [
-            "Include all **3 groups** (UK, rural Himba, urban Opuwo Himba) and the **age 3–4 → adult** curve.",
+            "Include all **3 groups** (UK, rural Himba, urban Opuwo Namibians) and the **age 3–4 → adult** curve.",
             "Critique **quasi-experimental** confounds (e.g. Western classroom schooling vs rural pastoral life).",
           ],
           strategy: "3 groups + age curve + quasi-experiment critique",
@@ -1027,14 +1026,14 @@ export const practice: TopicPractice = {
         "'**Bremner et al. (2016)** proves that **Gregory** is completely right and **Gibson** is completely wrong about human visual perception.' Critically evaluate this statement. [5 marks]",
       marks: 5,
       modelAnswer:
-        "I only partially agree: Bremner et al. (2016) strongly supports Gregory's top-down nurture framework for contextual illusions, yet does not refute Gibson's bottom-up account of everyday ecological action. Supporting Gregory, Bremner et al. showed that British adults are strongly deceived by the Ebbinghaus illusion (global contextual schemas), rural Namibian Himba remain largely immune (local style), and urbanised Himba in Opuwo shift midway — proving learned cultural visual environments sculpt top-down perception. However, notice that 3–4-year-olds in BOTH London and rural Namibia initially perceived central circle sizes accurately with minimal illusion error, demonstrating an early veridical bottom-up baseline consistent with Gibson! Moreover, Bremner tested static 2D screen circles rather than moving 3D locomotion; when rural Himba or Londoners sprint across uneven ground, both rely identically on Gibson's optic flow and affordances (as shown in Gibson & Walk, 1960). Thus, Bremner refines *how culture tunes top-down context* atop a shared Gibsonian foundation.",
+        "I only partially agree: Bremner et al. (2016) strongly supports Gregory's top-down nurture framework for contextual illusions, yet does not refute Gibson's bottom-up account of everyday ecological action. Supporting Gregory, Bremner et al. showed that British adults are strongly deceived by the Ebbinghaus illusion (global contextual schemas), rural Namibian Himba remain largely immune (local style), and urban Namibians in nearby Opuwo show more illusion than rural Himba — proving learned cultural visual environments sculpt top-down perception. However, notice that 3–4-year-olds in BOTH London and rural Namibia initially perceived central circle sizes accurately with minimal illusion error, demonstrating an early veridical bottom-up baseline consistent with Gibson! Moreover, Bremner tested static 2D screen circles rather than moving 3D locomotion; when rural Himba or Londoners sprint across uneven ground, both rely identically on Gibson's optic flow and affordances (as shown in Gibson & Walk, 1960). Thus, Bremner refines *how culture tunes top-down context* atop a shared Gibsonian foundation.",
       markScheme: [
         {
           point: "Balanced thesis: supports Gregory on cultural context illusions without overturning Gibson on ecological movement",
           keywords: ["partially", "balanced", "both", "refines", "ecological"],
         },
         {
-          point: "Uses Bremner et al. adult + urbanised Opuwo Himba data to support Gregory's learned top-down visual environment",
+          point: "Uses Bremner et al. adult + urban Opuwo data to support Gregory's learned top-down visual environment",
           keywords: ["opuwo", "urbanised", "urbanized", "global", "local", "top-down"],
         },
         {
@@ -1053,7 +1052,7 @@ export const practice: TopicPractice = {
       difficulty: "challenge",
       guideRef: "perceptual-set-culture",
       hints: [
-        "First show why Bremner's UK vs rural vs Opuwo Himba results are a triumph for **Gregory**.",
+        "First show why Bremner's UK vs rural Himba vs Opuwo town results are a triumph for **Gregory**.",
         "Then look closely at **3–4-year-olds** in Bremner (both accurate!) and the **static 2D screen** task.",
         "Conclude by uniting Gibson's moving ecological base with Gregory's cultural context tuning!",
       ],
@@ -1142,7 +1141,7 @@ export const practice: TopicPractice = {
           keywords: ["outdoor", "100", "male", "androcentric", "population"],
         },
         {
-          point: "Bremner et al. (2016): strong cross-cultural developmental breadth (UK vs rural/urban Himba)",
+          point: "Bremner et al. (2016): strong cross-cultural developmental breadth (UK vs rural Himba vs urban Namibians)",
           keywords: ["cross-cultural", "himba", "developmental", "opuwo"],
         },
         {

@@ -472,7 +472,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "sleep-and-dreams-m2-q03",
         question:
-          "After completing a gruelling 90 km ultramarathon (**Shapiro et al., 1981**), athletes slept significantly longer over the next two nights with a marked surge in **NREM Stage 3 (Slow-Wave Sleep)**. Which theory does this finding most directly support?",
+          "After completing a gruelling 92 km ultramarathon (**Shapiro et al., 1981**), athletes slept significantly longer over the next two nights with a marked surge in **NREM Stage 3 (Slow-Wave Sleep)**. Which theory does this finding most directly support?",
         options: [
           "Meddis's predator-avoidance hypothesis",
           "Oswald's Restoration Theory (physical tissue repair via SWS Growth Hormone)",
@@ -485,7 +485,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "theories-of-sleep",
         hints: [
-          "What suffered extreme wear-and-tear in a 90 km race — physical muscles or predator hiding?",
+          "What suffered extreme wear-and-tear in a 92 km race — physical muscles or predator hiding?",
           "Which sleep theorist linked Slow-Wave Sleep specifically to physical tissue repair?",
         ],
         strategy: "Connect physical exertion + SWS surge to Oswald",
@@ -692,7 +692,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "sleep-and-dreams-m2-q13",
         question:
-          "During exam week, Mei sleeps only **4.5 hours** (`12:30 am – 5:00 am`) instead of her normal **7.5 hours** (`11:00 pm – 6:30 am`). Based on how ultradian cycles change across an 8-hour hypnogram, which sleep stage does Mei lose the **largest proportion** of by waking 2.5 hours early?",
+          "During exam week, Mei sleeps only **4.5 hours** (`12:30 am – 5:00 am`) instead of her normal **7.5 hours** (`11:00 pm – 6:30 am`). Based on how ultradian cycles change across an 8-hour hypnogram, which sleep stage does Mei lose the **largest proportion** of by sleeping 3 hours less than usual?",
         options: [
           "NREM Stage 1 hypnic transition",
           "NREM Stage 3 Slow-Wave Sleep (which occurs only at 6:00 am)",
@@ -701,7 +701,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Deep **SWS** occurs predominantly in the first 3–4 hours of sleep, whereas **REM bouts** grow longest during Hours 5–8 right before natural morning waking. Cutting the final 2.5–3 hours off sleep strips away **over half of nightly REM sleep**, impairing emotional regulation and memory consolidation!",
+          "Deep **SWS** occurs predominantly in the first 3–4 hours of sleep, whereas **REM bouts** grow longest during Hours 5–8 right before natural morning waking. Cutting the final 3 hours off sleep strips away **over half of nightly REM sleep**, impairing emotional regulation and memory consolidation!",
         difficulty: "challenge",
         guideRef: "sleep-stages-eeg",
         hints: [
@@ -1667,17 +1667,17 @@ export const mcqPapers: Paper[] = [
         options: [
           "~1–4% risk, identical to adults with no family history",
           "~10–15% risk, identical to general childhood prevalence",
-          "~45–60% risk, demonstrating a substantial genetic predisposition",
+          "~60% risk, demonstrating a substantial genetic predisposition",
           "100% risk, proving environmental triggers like sleep loss play zero role",
         ],
         answerIndex: 2,
         explanation:
-          "Twin and family research (**Lecendreux et al. / Hublin et al.**) reports roughly **~45–60% risk** when **both parents** sleepwalked alongside ~5× higher MZ vs DZ concordance, confirming a strong **genetic vulnerability** while staying well below 100% (proving environmental triggers also matter). A frequent trap is confusing general childhood prevalence (`~10–15%`) or adult prevalence (`~1–4%`) with two-parent hereditary risk (`~45–60%`).",
+          "Twin and family research (**Lecendreux et al. / Hublin et al.**) reports roughly **~60% risk** when **both parents** sleepwalked (~45% with one parent; Kales et al., 1980) alongside ~5× higher MZ vs DZ concordance, confirming a strong **genetic vulnerability** while staying well below 100% (proving environmental triggers also matter). A frequent trap is confusing general childhood prevalence (`~10–15%`) or adult prevalence (`~1–4%`) with two-parent hereditary risk (`~60%`).",
         difficulty: "core",
         guideRef: "sleep-disorders-hygiene",
         hints: [
           "Rule out 100% (environment matters too) and rule out general baseline rates (`1–4%` adults, `10–15%` children).",
-          "Roughly half of children develop somnambulism when *both* parents had a history of it.",
+          "Roughly 60% of children develop somnambulism when *both* parents had a history of it (about 45% with one parent).",
         ],
         strategy: "Distinguish adult rate (~1–4%), child rate (~10–15%), and two-parent risk (~45–60%)",
       },
@@ -1685,7 +1685,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "sleep-and-dreams-m4-q18",
         question:
-          "Why are Freud's classic dream case studies (such as *Little Hans* and *Wolf Man*) criticised on methodological grounds in CIE 0266 Psychology?",
+          "Why are Freud's classic dream case studies (such as *Dora* and the *Wolf Man*) criticised on methodological grounds in CIE 0266 Psychology?",
         options: [
           "Freud's scalp EEG electrodes caused severe first-night sleep disruption in Viennese sleep laboratories",
           "Freud used a 73% female online volunteer survey that lacked qualitative narrative depth",
@@ -1694,11 +1694,11 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Freud built his universal dream theory on a tiny set of **subjective clinical case studies** (*Little Hans*, *Wolf Man*), where Freud himself interpreted every symbol (**researcher bias**) from an unrepresentative Victorian Viennese clinical sample (**cultural/sampling bias**). Saying simply 'Freud had no dreams to study' is too vague — IGCSE examiners expect precise terms like **subjective case studies, researcher bias, and cultural bias**.",
+          "Freud built his universal dream theory on a tiny set of **subjective clinical case studies** (*Dora*, *Wolf Man*), where Freud himself interpreted every symbol (**researcher bias**) from an unrepresentative turn-of-the-century Viennese clinical sample (**cultural/sampling bias**). Saying simply 'Freud had no dreams to study' is too vague — IGCSE examiners expect precise terms like **subjective case studies, researcher bias, and cultural bias**.",
         difficulty: "core",
         guideRef: "dream-theories",
         hints: [
-          "Who interpreted Little Hans's and Wolf Man's symbols — independent blind judges, or Freud himself?",
+          "Who interpreted Dora's and the Wolf Man's dream symbols — independent blind judges, or Freud himself?",
           "Think about generalising from a handful of wealthy 1900s Viennese patients to all humanity.",
         ],
         strategy: "Critique Freud with precise methodological terms: case studies, researcher & cultural bias",
@@ -2244,7 +2244,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Total elapsed surface hours = `20 cycles × 24.6 hours/cycle = 492 hours` (`20 × 24 = 480`, plus `20 × 0.6 = 12`, giving `492`). Common traps include forgetting the `0.6`-hour drift (`480 hours`) or adding `0.6` only once (`486` / `24.6`) instead of multiplying across all `20` cycles.",
+          "Total elapsed surface hours = `20 cycles × 24.6 hours/cycle = 492 hours` (`20 × 24 = 480`, plus `20 × 0.6 = 12`, giving `492`). Common traps include forgetting the `0.6`-hour drift (`480 hours`) or using only half the drift (`20 × 0.3 = 6`, giving `486`) instead of `20 × 0.6 = 12`.",
         difficulty: "core",
         guideRef: "circadian-rhythms-scn",
         hints: [

@@ -30,7 +30,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "prosocial-behaviour-m1-q02",
         question:
-          "In **Latané & Darley's (1968)** intercom seizure laboratory experiment, what were the percentages of participants who reported the emergency within 6 minutes when they believed **0**, **1**, or **4** other bystanders were also listening?",
+          "In **Latané & Darley's (1968)** intercom seizure laboratory experiment, what were the percentages of participants who reported the emergency before the end of the seizure when they believed **0**, **1**, or **4** other bystanders were also listening?",
         options: [
           "50%, 62%, and 95%",
           "85%, 62%, and 31%",
@@ -73,7 +73,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "prosocial-behaviour-m1-q04",
         question:
-          "Why did **Latané & Darley (1968)** place each Columbia University student in a separate soundproof cubicle using a one-way intercom turn system?",
+          "Why did **Latané & Darley (1968)** place each New York University student in a separate soundproof cubicle using a one-way intercom turn system?",
         options: [
           "To prevent participants from withdrawing before the 6-minute seizure recording ended",
           "To maximise mundane realism by mimicking everyday face-to-face conversations",
@@ -229,17 +229,17 @@ export const mcqPapers: Paper[] = [
         options: [
           "High economic purchasing power (positively linked to helping) and cultural values of *simpatía* (negatively linked to helping)",
           "Total metropolitan population size (positively linked to helping) and strict public policing density (negatively linked to helping)",
-          "Cultural values of *simpatía* (positively linked to helping) and economic productivity / fast walking pace (negatively linked to helping)",
+          "Cultural values of *simpatía* (positively linked to helping) and economic productivity / purchasing power per capita (negatively linked to helping)",
           "High pedestrian walking pace (positively linked to helping) and average national winter temperature (negatively linked to helping)",
         ],
         answerIndex: 2,
         explanation:
-          "Levine et al. (2001) found that cities with Latin American simpatía traditions (e.g. Rio de Janeiro ~93%, San José ~91%) had the highest helping rates, whereas economically wealthier, fast-paced cities (e.g. Kuala Lumpur, New York, Singapore) had significantly lower helping rates.",
+          "Levine et al. (2001) found that cities with Latin American simpatía traditions (e.g. Rio de Janeiro ~93%, San José ~91%) had the highest helping rates, whereas helping was lower overall in countries with higher economic productivity, and the lowest rates were in cities such as Kuala Lumpur, New York and Singapore.",
         difficulty: "core",
         guideRef: "cost-reward-piliavin",
         hints: [
           "Which cultural norm in Rio de Janeiro and San José promoted warmth toward strangers?",
-          "How did economic purchasing power and pedestrian walking speed correlate with helping?",
+          "How did a country's economic purchasing power correlate with helping?",
         ],
         strategy: "Connect culture and pace of life",
       },
@@ -322,7 +322,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "In Piliavin's subway field study, carriage crowd size varied naturally with time of day (an uncontrolled quasi-variable, so rush-hour passenger types could confound group size). Latané & Darley randomly allocated students to 2-, 3-, or 6-person conditions while playing the exact same tape, giving superior internal validity.",
+          "In Piliavin's subway field study, carriage crowd size varied naturally with time of day (an uncontrolled quasi-variable, so the types of passenger on busier trains could confound group size). Latané & Darley randomly allocated students to 2-, 3-, or 6-person conditions while playing the exact same tape, giving superior internal validity.",
         difficulty: "challenge",
         guideRef: "bystander-apathy",
         hints: [
@@ -605,12 +605,12 @@ export const mcqPapers: Paper[] = [
         options: [
           "Low-empathy participants never helped Elaine even when forced to watch all 10 shock trials.",
           "Participants only helped Elaine when promised $20 by the experimenter.",
-          "High-empathy participants still volunteered to take Elaine's shocks at a very high rate (82%) even when they could easily leave after Trial 2.",
+          "High-empathy participants still volunteered to take Elaine's shocks at a very high rate (91%) even when they could easily leave after Trial 2.",
           "Participants helped Elaine faster when four other observers were watching.",
         ],
         answerIndex: 2,
         explanation:
-          "If high-empathy observers had been motivated egoistically just to avoid watching Elaine suffer, they would have taken the easy exit after Trial 2. The fact that 82% stayed to take shocks in the easy-escape condition (nearly matching 91% in difficult escape) supports genuine other-oriented altruism.",
+          "If high-empathy observers had been motivated egoistically just to avoid watching Elaine suffer, they would have taken the easy exit after Trial 2. The fact that 91% stayed to take shocks in the easy-escape condition (no lower than the 82% in difficult escape) supports genuine other-oriented altruism.",
         difficulty: "core",
         guideRef: "empathy-social-learning",
         hints: [
@@ -644,7 +644,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "prosocial-behaviour-m2-q10",
         question:
-          "In **Bryan & Test's (1967)** roadside field experiment in Los Angeles, motorists were ~50% more likely to stop for a woman with a flat tyre if they had just driven past a staged scene 400 metres earlier showing a man changing another woman's tyre. Which process does this demonstrate?",
+          "In **Bryan & Test's (1967)** roadside field experiment in Los Angeles, motorists were ~65% more likely (58 vs 35 stops per 2,000 cars) to stop for a woman with a flat tyre if they had just driven past a staged scene 400 metres earlier showing a man changing another woman's tyre. Which process does this demonstrate?",
         options: [
           "Prosocial role-model imitation / observational learning",
           "Biological oxytocin administration",
@@ -935,13 +935,13 @@ export const mcqPapers: Paper[] = [
           "In **Prot et al.'s (2014)** investigation of prosocial media, what were the samples and designs of **Study 1** and **Study 2**?",
         options: [
           "Study 1: 36 infants on a glass table; Study 2: 109 male college students in an outdoor field",
-          "Study 1: 11,783 youths surveyed across 7 countries; Study 2: 3,034 Singaporean youths tracked longitudinally across 3 waves over 2 years",
+          "Study 1: 2,202 adolescents and young adults surveyed across 7 countries; Study 2: 3,034 Singaporean youths tracked across 3 waves over 2 years",
           "Study 1: 4,450 New York subway riders; Study 2: 573 adult twin pairs in London",
-          "Study 1: 72 Columbia intercom students; Study 2: 23 cities tested with dropped pens",
+          "Study 1: 72 New York University intercom students; Study 2: 23 cities tested with dropped pens",
         ],
         answerIndex: 1,
         explanation:
-          "Prot et al. (2014) combined a 7-country cross-cultural correlational study of 11,783 youths (Australia, China, Croatia, Germany, Japan, Romania, USA) with a 2-year, 3-wave longitudinal study of 3,034 children and adolescents in Singapore.",
+          "Prot et al. (2014) combined a 7-country cross-cultural correlational study of 2,202 adolescents and young adults (Australia, China, Croatia, Germany, Japan, Romania, USA) with a 2-year, 3-wave longitudinal study of 3,034 children and adolescents in Singapore.",
         difficulty: "core",
         guideRef: "media-parental-influences",
         hints: [
@@ -979,7 +979,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "Study 2 randomly assigned Singaporean youths to play cooperative or neutral games in a laboratory and timed real helping, establishing full experimental causation.",
           "Study 2 replaced Study 1's self-report scales with covert naturalistic street observations across 23 cities, eliminating social desirability bias in helping scores.",
-          "Study 2 widened Study 1's single-nation Singapore sample by surveying 11,783 youths across seven Eastern and Western nations to improve population generalisability.",
+          "Study 2 widened Study 1's single-nation Singapore sample by surveying 2,202 youths across seven Eastern and Western nations to improve population generalisability.",
           "Study 2's 3-wave longitudinal design controlled for Wave 1 baseline helping, showing prosocial gaming preceded later empathy and helping gains rather than just prior kindness.",
         ],
         answerIndex: 3,
@@ -1063,7 +1063,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "prosocial-behaviour-m3-q09",
         question:
-          "Which of the four named CIE 0266 Prosocial Behaviour studies used a **naturalistic field experiment** with covert observers?",
+          "Which of these four prosocial behaviour studies used a **naturalistic field experiment** with covert observers?",
         options: [
           "Latané & Darley (1968)",
           "Rushton et al. (1986)",
@@ -1132,16 +1132,16 @@ export const mcqPapers: Paper[] = [
         options: [
           "Prot et al. randomly sampled 72 male and female university undergraduates in New York, whereas Latané & Darley tested only a single clinical case.",
           "Prot et al. observed 4,450 commuting adults covertly on public subway trains across Manhattan, whereas Latané & Darley tested only preschool infants.",
-          "Prot et al. sampled over 14,800 male and female youths across 8 diverse Eastern and Western nations (7 countries in Study 1 plus Singapore in Study 2).",
+          "Prot et al. sampled over 5,200 male and female youths across 8 diverse Eastern and Western nations (7 countries in Study 1 plus Singapore in Study 2).",
           "Prot et al. tested 573 adult monozygotic and dizygotic twin pairs from a British register, whereas Latané & Darley sampled only one school in Singapore.",
         ],
         answerIndex: 2,
         explanation:
-          "Latané & Darley (1968) used an androcentric, ethnocentric sample of male US university students (WEIRD sample). Prot et al. (2014) sampled 11,783 youths across Australia, China, Croatia, Germany, Japan, Romania, and the USA plus 3,034 youths in Singapore, spanning collectivist and individualist cultures.",
+          "Latané & Darley (1968) used an ethnocentric sample of 72 students from one New York university (WEIRD sample). Prot et al. (2014) sampled 2,202 youths across Australia, China, Croatia, Germany, Japan, Romania, and the USA plus 3,034 youths in Singapore, spanning collectivist and individualist cultures.",
         difficulty: "core",
         guideRef: "media-parental-influences",
         hints: [
-          "Compare a single-sex US college sample against 8 countries across East and West.",
+          "Compare a single-university US college sample against 8 countries across East and West.",
           "Use CIE 0266 population validity reasoning.",
         ],
         strategy: "Compare sample diversity (WEIRD vs cross-cultural)",
@@ -1262,17 +1262,17 @@ export const mcqPapers: Paper[] = [
         options: [
           "Twin zygosity, oxytocin levels, pedestrian walking speed, and subway carriage density",
           "School exam grades, household income, daily sleep duration, and sibling count",
-          "Wave 1 baseline helping, gender, violent video-game play, and parental involvement",
+          "Wave 1 baseline helping, gender, violent video-game play, and total video-game time",
           "Football team allegiance, time-pressure hurry condition, and ease of laboratory escape",
         ],
         answerIndex: 2,
         explanation:
-          "Prot et al. (2014) Study 2 controlled for Wave 1 baseline helping (ruling out simple prior kindness), gender, violent game play, and parental involvement across 3,034 Singaporean youths over 2 years. Watch out for distractors importing variables from twin studies, Levine's city study, or Batson's lab experiment.",
+          "Prot et al. (2014) Study 2 controlled for Wave 1 baseline helping (ruling out simple prior kindness), gender, violent game play, and total video-game time across 3,034 Singaporean youths over 2 years. Watch out for distractors importing variables from twin studies, Levine's city study, or Batson's lab experiment.",
         difficulty: "core",
         guideRef: "media-parental-influences",
         hints: [
           "Which key baseline measure had to be controlled to test whether games predicted *increases* in helping?",
-          "Also check which media and family confounds (violent gaming, parenting, gender) were controlled.",
+          "Also check which media and family confounds (violent gaming, total play time, gender) were controlled.",
         ],
         strategy: "Identify longitudinal statistical controls",
       },
@@ -1377,12 +1377,12 @@ export const mcqPapers: Paper[] = [
         options: [
           "Repeated measures design, because every student needed to hear the seizure three times to test learning",
           "Matched pairs design, because monozygotic and dizygotic twins were paired across separate cubicles",
-          "Longitudinal panel design, because Columbia students were surveyed across three waves over two years",
+          "Longitudinal panel design, because New York University students were surveyed across three waves over two years",
           "Independent measures design, because experiencing the simulated seizure once would reveal the deception and cause order effects",
         ],
         answerIndex: 3,
         explanation:
-          "Latané & Darley (1968) used an independent measures design where each male Columbia University student experienced only one perceived group size; hearing the staged seizure a second time would destroy deception and create massive order effects. Students often mislabel laboratory experiments as repeated measures without checking whether deception can be repeated.",
+          "Latané & Darley (1968) used an independent measures design where each New York University student experienced only one perceived group size; hearing the staged seizure a second time would destroy deception and create massive order effects. Students often mislabel laboratory experiments as repeated measures without checking whether deception can be repeated.",
         difficulty: "core",
         guideRef: "bystander-apathy",
         hints: [
@@ -1535,7 +1535,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Piliavin et al. (1969) observed roughly 4,450 unsuspecting subway riders (~45% Black, ~55% White; mean ~43 per car) across 103 trials: 65 cane trials and 38 drunk trials. A common exam error is swapping in sample numbers from Rushton et al. (573 twin pairs) or Prot et al. (3,034 / 11,783 youths).",
+          "Piliavin et al. (1969) observed roughly 4,450 unsuspecting subway riders (~45% Black, ~55% White; mean ~43 per car) across 103 trials: 65 cane trials and 38 drunk trials. A common exam error is swapping in sample numbers from Rushton et al. (573 twin pairs) or Prot et al. (3,034 / 2,202 youths).",
         difficulty: "core",
         guideRef: "cost-reward-piliavin",
         hints: [
@@ -1700,11 +1700,11 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "prosocial-behaviour-m4-q18",
         question:
-          "Why was measuring **both** the **percentage helping within 6 minutes** AND **mean response latency in seconds** a methodological strength in **Latané & Darley (1968)**?",
+          "Why was measuring **both** the **percentage helping before the end of the seizure** AND **mean response latency in seconds** a methodological strength in **Latané & Darley (1968)**?",
         options: [
           "It eliminated the need for post-experiment debriefing because quantitative timers caused no distress.",
           "It converted an artificial laboratory study into a naturalistic field experiment with high mundane realism.",
-          "It allowed researchers to measure genetic heritability across identical and fraternal Columbia students.",
+          "It allowed researchers to measure genetic heritability across identical and fraternal university students.",
           "It produced sensitive quantitative data showing larger groups reduced both the likelihood of helping and the speed of those who did help.",
         ],
         answerIndex: 3,
@@ -2011,20 +2011,20 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "prosocial-behaviour-m5-q12",
         question:
-          "In **Batson et al. (1981)**, making escape **easy** rather than difficult cut helping by **46 percentage points** in the low-empathy group (64% → 18%), compared with only **9 percentage points** in the high-empathy group (91% → 82%). What does this stark contrast demonstrate?",
+          "In **Batson et al. (1981)**, making escape **easy** rather than difficult cut helping by **46 percentage points** in the low-empathy group (64% → 18%), whereas in the high-empathy group helping did not fall at all (82% with difficult escape, 91% with easy escape). What does this stark contrast demonstrate?",
         options: [
           "Low-empathy participants never help under any circumstances, whereas high-empathy participants help 100% of the time.",
           "Difficult escape reduces helping across both conditions by triggering audience inhibition.",
-          "Easy escape dramatically collapses egoistic distress-driven helping, yet barely reduces altruistic helping motivated by empathic concern.",
+          "Easy escape dramatically collapses egoistic distress-driven helping, yet does not reduce altruistic helping motivated by empathic concern.",
           "Participants helped Elaine purely because they believed four other listeners were monitoring their decisions.",
         ],
         answerIndex: 2,
         explanation:
-          "The 46 percentage-point plunge (64% → 18%) shows low-empathy observers helped primarily when trapped into watching Elaine suffer (egoistic distress relief), whereas the tiny 9-point difference (91% → 82%) shows high-empathy observers helped regardless of an easy exit. Notice also that low-empathy participants DID help at 64% when escape was difficult — a trap students often miss.",
+          "The 46 percentage-point plunge (64% → 18%) shows low-empathy observers helped primarily when trapped into watching Elaine suffer (egoistic distress relief), whereas high-empathy observers helped at 91% with an easy exit (82% with a difficult one), so an easy exit did not reduce their helping. Notice also that low-empathy participants DID help at 64% when escape was difficult — a trap students often miss.",
         difficulty: "core",
         guideRef: "empathy-social-learning",
         hints: [
-          "Compare the size of the two drops (46 points vs 9 points) when the exit door opened after Trial 2.",
+          "Compare the 46-point drop in the low-empathy group with the high-empathy group's result when the exit door opened after Trial 2.",
           "Remember low-empathy participants still helped at 64% when escape was blocked!",
         ],
         strategy: "Interpret a 2×2 interaction pattern",
@@ -2086,7 +2086,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Bryan & Test (1967) showed prosocial role-model imitation in two real-world settings: motorists passing a helpful tyre-changing model 400 m earlier (~50% boost) AND shoppers donating more to a Salvation Army kettle right after seeing a confederate drop money in. Students often remember only the flat tyre and mistakenly attribute the kettle study to Piliavin or Levine.",
+          "Bryan & Test (1967) showed prosocial role-model imitation in two real-world settings: motorists passing a helpful tyre-changing model 400 m earlier (~65% more stops) AND shoppers donating more to a Salvation Army kettle right after seeing a confederate drop money in. Students often remember only the flat tyre and mistakenly attribute the kettle study to Piliavin or Levine.",
         difficulty: "core",
         guideRef: "empathy-social-learning",
         hints: [
@@ -2281,14 +2281,14 @@ export const mcqPapers: Paper[] = [
         question:
           "Observational fieldwork in **Whiting & Whiting's (1975)** *Six Cultures Study* contrasted children assigned daily family-survival duties against children in an affluent individualistic US town (Orchard Town). What quantitative gap in observed altruistic acts emerged?",
         options: [
-          "90%–100% of observations in rural Kenya, Mexico, and the Philippines versus ~8% in US Orchard Town",
+          "100% of children in rural Kenya (with Mexico and the Philippines also high) scored high in altruism versus 8% in US Orchard Town",
           "50% of observations in rural Kenya, Mexico, and the Philippines versus 95% in US Orchard Town",
           "42% of observations in rural Kenya, Mexico, and the Philippines versus 23% in US Orchard Town",
           "63% of observations in rural Kenya, Mexico, and the Philippines versus 10% in US Orchard Town",
         ],
         answerIndex: 0,
         explanation:
-          "Whiting & Whiting (1975) observed altruistic behaviour on 90%–100% of occasions among children in rural Kenya, Mexico, and the Philippines (who routinely cared for younger siblings and supported family survival) compared with only ~8% in individualistic middle-class US Orchard Town. Beware distractor percentages borrowed from Piliavin (95%/50%), Rushton 2004 (42%/23%), and Darley & Batson (63%/10%).",
+          "Whiting & Whiting (1975) found that 100% of children in rural Kenya scored high in altruism, with children in Mexico and the Philippines also high (they routinely cared for younger siblings and supported family survival), compared with only 8% in individualistic middle-class US Orchard Town. Beware distractor percentages borrowed from Piliavin (95%/50%), Rushton 2004 (42%/23%), and Darley & Batson (63%/10%).",
         difficulty: "core",
         guideRef: "media-parental-influences",
         hints: [
@@ -2301,7 +2301,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "prosocial-behaviour-m6-q05",
         question:
-          "Which exact group of **seven countries** made up the cross-cultural sample of **11,783** adolescents and young adults in Study 1 of **Prot et al. (2014)**?",
+          "Which exact group of **seven countries** made up the cross-cultural sample of **2,202** adolescents and young adults in Study 1 of **Prot et al. (2014)**?",
         options: [
           "Brazil, Costa Rica, Malawi, Malaysia, Singapore, the UK, and the USA",
           "Australia, China, Croatia, Germany, Japan, Romania, and the USA",
@@ -2310,7 +2310,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Study 1 of Prot et al. (2014) surveyed 11,783 youths across seven Eastern and Western countries: Australia, China, Croatia, Germany, Japan, Romania, and the USA (while Study 2 followed 3,034 youths in Singapore). A very frequent student trap is placing Singapore inside Study 1's seven countries or mixing in Levine et al.'s (2001) city countries (Brazil, Costa Rica, Malawi, Malaysia).",
+          "Study 1 of Prot et al. (2014) surveyed 2,202 adolescents and young adults across seven Eastern and Western countries: Australia, China, Croatia, Germany, Japan, Romania, and the USA (while Study 2 followed 3,034 youths in Singapore). A very frequent student trap is placing Singapore inside Study 1's seven countries or mixing in Levine et al.'s (2001) city countries (Brazil, Costa Rica, Malawi, Malaysia).",
         difficulty: "warmup",
         guideRef: "media-parental-influences",
         hints: [
@@ -2388,7 +2388,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "prosocial-behaviour-m6-q09",
         question:
-          "Which option accurately matches each of the **four core CIE 0266 Prosocial Behaviour studies** to its primary **research method**?",
+          "Which option accurately matches each of these **four prosocial behaviour studies** to its primary **research method**?",
         options: [
           "Latané & Darley (1968) = field experiment; Piliavin et al. (1969) = lab experiment; Rushton (2004) = longitudinal panel; Prot et al. (2014) = twin study",
           "Latané & Darley (1968) = correlational survey; Piliavin et al. (1969) = case study; Rushton (2004) = lab experiment; Prot et al. (2014) = field experiment",
@@ -2485,12 +2485,12 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "While victim condition (cane vs drunk), race, and model timing were experimentally manipulated IVs, the number of passengers riding a public subway car fluctuated naturally with time of day — meaning rush-hour demographics or energy levels could confound group size. Treating naturally occurring group size as a randomly allocated IV is a subtle CIE 0266 evaluation trap.",
+          "While victim condition (cane vs drunk), race, and model timing were experimentally manipulated IVs, the number of passengers riding a public subway car fluctuated naturally with time of day — meaning the demographics or energy levels of passengers on busier trains could confound group size. Treating naturally occurring group size as a randomly allocated IV is a subtle CIE 0266 evaluation trap.",
         difficulty: "challenge",
         guideRef: "cost-reward-piliavin",
         hints: [
           "Ask: Did Piliavin et al. randomly allocate passengers into 'small carriage' vs 'large carriage' conditions?",
-          "What extraneous variables vary alongside rush-hour crowd density on public transport?",
+          "What extraneous variables vary alongside crowd density on public transport?",
         ],
         strategy: "Spot naturally occurring vs manipulated variables",
       },
@@ -2498,7 +2498,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "prosocial-behaviour-m6-q14",
         question:
-          "Deceiving Columbia University students into believing a fellow participant was choking during a severe epileptic seizure created acute psychological distress in **Latané & Darley (1968)**. How did the researchers partially mitigate this ethical breach?",
+          "Deceiving New York University students into believing a fellow participant was choking during a severe epileptic seizure created acute psychological distress in **Latané & Darley (1968)**. How did the researchers partially mitigate this ethical breach?",
         options: [
           "By conducting a thorough post-experiment debriefing revealing the pre-recorded tape and reassuring every student that nobody had been harmed",
           "By paying every participant who left their cubicle early a large cash prize for altruism",
@@ -2529,7 +2529,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Prot et al. (2014) found the same prosocial media → empathy → helping pathway across 7 diverse individualist and collectivist nations plus Singapore (cultural universality of mechanism), whereas Levine et al. (2001) revealed huge cross-cultural differences in baseline city helping (~93% in Rio vs ~40%–48% in Kuala Lumpur, NYC, Singapore) linked to *simpatía*, economic productivity, and walking pace.",
+          "Prot et al. (2014) found the same prosocial media → empathy → helping pathway across 7 diverse individualist and collectivist nations plus Singapore (cultural universality of mechanism), whereas Levine et al. (2001) revealed huge cross-cultural differences in baseline city helping (~93% in Rio vs ~40%–48% in Kuala Lumpur, NYC, Singapore) linked to *simpatía* and economic productivity.",
         difficulty: "challenge",
         guideRef: "media-parental-influences",
         hints: [
@@ -2607,16 +2607,16 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "prosocial-behaviour-m6-q19",
         question:
-          "Both **Latané & Darley (1968)** and **Batson et al. (1981)** used laboratory deception experiments with university students, yet how did their participant samples show opposite forms of **gender bias**?",
+          "Both **Latané & Darley (1968)** and **Batson et al. (1981)** used laboratory deception experiments with university students, yet how did the gender make-up of their participant samples differ?",
         options: [
           "Latané & Darley sampled equal numbers of men and women, whereas Batson et al. sampled exclusively elderly commuters.",
-          "Latané & Darley sampled male introductory psychology students (androcentric), whereas Batson et al. sampled female undergraduates (female-only) — both limiting generalisation across sexes.",
+          "Latané & Darley sampled mostly female psychology students (59 women, 13 men), whereas Batson et al. sampled female undergraduates only — both narrow student samples limiting generalisation.",
           "Latané & Darley sampled female undergraduates in Kansas, whereas Batson et al. sampled male football fans in Manchester.",
-          "Neither study had any gender bias because both recruited representative national random samples of 11,783 adolescents.",
+          "Neither study had any gender bias because both recruited representative national random samples of 2,202 adolescents.",
         ],
         answerIndex: 1,
         explanation:
-          "Latané & Darley (1968) tested male introductory psychology students at Columbia University (androcentric bias), while Batson et al. (1981) tested female undergraduates in the 'Elaine' shock experiment — meaning each study's single-sex student sample limits population generalisability across genders. Notice Levine et al. (2005) was also male-only, whereas Prot et al. (2014) sampled both sexes across 8 nations.",
+          "Latané & Darley (1968) tested 72 introductory psychology students at New York University (59 female, 13 male), while Batson et al. (1981) tested only female undergraduates in the 'Elaine' shock experiment — so both samples were mostly or entirely female students, limiting population generalisability. Notice Levine et al. (2005) was also male-only, whereas Prot et al. (2014) sampled both sexes across 8 nations.",
         difficulty: "core",
         guideRef: "bystander-apathy",
         hints: [

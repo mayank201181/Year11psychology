@@ -289,7 +289,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "warmup",
         guideRef: "animal-vs-human",
         hints: [
-          "Recall Hockett's four features: Semanticity, Displacement, Productivity, Cultural transmission.",
+          "Recall four key Hockett design features: Semanticity, Displacement, Productivity, Cultural transmission.",
           "Which word means 'producing' infinite new combinations?",
         ],
         strategy: "Match Hockett feature definition",
@@ -650,7 +650,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "animal-vs-human",
         hints: [
           "Contrast DNA-fixed animal calls with socially learned human languages across generations.",
-          "Check Hockett's four features: Semanticity, Displacement, Productivity, Cultural transmission.",
+          "Check four key Hockett design features: Semanticity, Displacement, Productivity, Cultural transmission.",
         ],
         strategy: "Compare innate call vs culturally learned code",
       },
@@ -1738,7 +1738,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Because **non-human primate vocal tracts cannot produce human speech sounds**, researchers used manual signs (**Washoe**) and visual lexigram boards (**Kanzi**) to test cognitive language potential fairly. A common trap is assuming apes cannot *hear* or understand speech — **Kanzi** actually understood **~3,000 novel spoken English requests**!",
+          "Because **non-human primate vocal tracts cannot produce human speech sounds**, researchers used manual signs (**Washoe**) and visual lexigram boards (**Kanzi**) to test cognitive language potential fairly. A common trap is assuming apes cannot *hear* or understand speech — **Kanzi** actually carried out most of the roughly **660 novel spoken English requests** he was tested on (he also understood several thousand spoken words)!",
         difficulty: "core",
         guideRef: "animal-vs-human",
         hints: [
@@ -1765,7 +1765,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "animal-vs-human",
         hints: [
           "If no older bee ever had to model or teach the dance, is it learned socially across generations or built into DNA?",
-          "Match 'socially passed down through learning' to Hockett's four features.",
+          "Match 'socially passed down through learning' to the four key Hockett design features.",
         ],
         strategy: "Use isolation evidence to test Cultural Transmission",
       },
@@ -2153,7 +2153,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "language-development-m5-q17",
         question:
-          "Wild **vervet monkeys** produce three distinct alarm calls: one for leopards (causing troop-mates to climb trees), one for eagles (triggering looks upward into bushes), and one for snakes (prompting troop-mates to stand upright scanning the grass). Which **Hockett design feature** do these distinct predator-specific signals demonstrate?",
+          "Wild **vervet monkeys** produce three distinct alarm calls: one for leopards (causing troop-mates to climb trees), one for eagles (triggering troop-mates to look upward and dash into bushes), and one for snakes (prompting troop-mates to stand upright scanning the grass). Which **Hockett design feature** do these distinct predator-specific signals demonstrate?",
         options: [
           "Semanticity",
           "Infinite productivity",
@@ -2663,7 +2663,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "language-development-m6-q20",
         question:
-          "Chimpanzee **Washoe** (**Gardner & Gardner, 1969**) learned up to **250** ASL signs, whereas bonobo **Kanzi** (**Savage-Rumbaugh et al., 1993**) acquired roughly **350** Yerkish lexigrams. By what **percentage** did Kanzi's lexigram vocabulary exceed Washoe's 250-sign upper total?",
+          "Chimpanzee **Washoe** (**Gardner & Gardner, 1969**) is credited in some accounts with about **250** ASL signs (the Gardners' own project count was about 130), whereas bonobo **Kanzi** (**Savage-Rumbaugh et al., 1993**) acquired roughly **350** Yerkish lexigrams. By what **percentage** did Kanzi's lexigram vocabulary exceed Washoe's 250-sign upper total?",
         options: [
           "28.6%",
           "100%",

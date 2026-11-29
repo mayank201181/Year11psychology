@@ -65,11 +65,11 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Boniecki & Moore (2003) tracked 63 undergraduates across an **A-B-A reversal field design** (Baseline A1 → Token Phase B → Withdrawal A2). Participation doubled and response latency fell during Phase B, then **reverted to baseline** in A2 once tokens stopped.",
+          "Boniecki & Moore (2003) tracked 63 undergraduates across an **A-B-A reversal field design** (Baseline A1 → Token Phase B → Withdrawal A2). Participation doubled and response latency fell during Phase B; participation then **reverted to baseline** in A2 once tokens stopped (although the faster responding persisted).",
         difficulty: "core",
         guideRef: "intrinsic-extrinsic-reinforcement",
         hints: [
-          "Recall the three 8-session phases: no tokens, wooden tokens, then tokens removed.",
+          "Recall the three phases: no tokens (meetings 1–4), tokens (meetings 5–8), then tokens removed (meetings 9–11).",
           "What happens to operantly reinforced behaviour when external rewards stop?",
         ],
         strategy: "Match named study design & findings",
@@ -254,21 +254,21 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "motivation-and-needs-m1-q12",
         question:
-          "What did **Merchant, LaTour, Ford & LaTour (2013, Study 3)** discover when comparing nostalgic versus non-nostalgic charity print advertisements?",
+          "What did **Merchant, LaTour, Ford & LaTour (2013, Study 3)** find when adult consumers each viewed one nostalgic print advertisement (for an amusement park, a food item or a television channel)?",
         options: [
-          "Nostalgic adverts confused viewers and cut charitable donations in half",
+          "Nostalgic adverts confused viewers and halved their intentions to buy the products",
           "Nostalgic adverts only worked when paired with a classroom token economy",
           "Non-nostalgic spreadsheets triggered stronger unconscious psychodynamic attachment than childhood memories",
-          "Nostalgic adverts evoked warm personal memories, increased emotional engagement, and strengthened charitable donation intentions",
+          "Stronger ad-evoked nostalgia (past imagery, positive emotions) predicted more favourable attitudes towards the advert and brand, and stronger behavioural intentions",
         ],
         answerIndex: 3,
         explanation:
-          "Merchant et al. (2013, Study 3) found that charity adverts evoking **personal nostalgia** awakened warm emotional bonds to the past (and buffered negative thoughts), elevating **empathy/emotional engagement** and increasing **intentions to donate**.",
+          "Merchant et al. (2013, Study 3) found that the more **personal nostalgia** an advert evoked (past imagery, positive emotions, physiological reactions), the more favourable viewers' **attitudes towards the advert and brand** and the stronger their **behavioural intentions**; negative emotions evoked by the advert reduced attitudes towards it.",
         difficulty: "core",
         guideRef: "drive-incentive-psychodynamic",
         hints: [
-          "Think about how warm childhood memories affect empathy toward a charity appeal.",
-          "Did nostalgia help or hinder willingness to donate?",
+          "Think about how warm memories of the past affect how viewers feel about an advert.",
+          "Did nostalgia help or hinder intentions to buy the advertised product?",
         ],
         strategy: "Recall compulsory named study",
       },
@@ -603,7 +603,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Calvo et al. (2010) showed dropout stems from thwarted **autonomy** and **relatedness** (plus low competence support). Letting players co-select drills (**autonomy**), giving mastery feedback (**competence**), and building team warmth (**relatedness**) fosters autonomous persistence.",
+          "Calvo et al. (2010) showed dropout stems from thwarted **autonomy** and **relatedness** (competence did not significantly predict persistence). Letting players co-select drills (**autonomy**), giving mastery feedback (**competence**), and building team warmth (**relatedness**) fosters autonomous persistence.",
         difficulty: "core",
         guideRef: "self-determination-theory",
         hints: [
@@ -638,7 +638,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "motivation-and-needs-m2-q09",
         question:
-          "Two golfers face a tricky 3-metre putt: Golfer A is a seasoned tour professional doing a routine tap-in; Golfer B is a nervous beginner learning a brand-new grip. According to task-complexity extensions of the **Yerkes-Dodson Law**, who benefits from a **lower** arousal zone?",
+          "Two golfers face a tricky 3-metre putt: Golfer A is a seasoned tour professional for whom such putts are routine; Golfer B is a nervous beginner learning a brand-new grip. According to task-complexity extensions of the **Yerkes-Dodson Law**, who benefits from a **lower** arousal zone?",
         options: [
           "Golfer A, because experts fall asleep whenever spectators watch",
           "Golfer B, because complex or unfamiliar tasks peak at lower-to-moderate arousal before anxiety disrupts fine motor coordination",
@@ -662,19 +662,19 @@ export const mcqPapers: Paper[] = [
         question:
           "A children's hospital charity designs two fundraising posters: Poster 1 lists hospital budget figures in a table; Poster 2 shows a sepia photograph of children riding bicycles at sunset with the caption *'Remember the summers that shaped who you are?'* Based on **Merchant et al. (2013)**, what psychological sequence will Poster 2 trigger?",
         options: [
-          "Personal nostalgia → warm positive emotion & reduced counter-arguing → heightened emotional engagement/empathy → stronger donation intentions",
+          "Personal nostalgia → past imagery & warm positive emotion → more favourable attitude towards the advert → stronger donation (behavioural) intentions",
           "Personal nostalgia → painful grief over lost youth → defensive psychological withdrawal & avoidance → sharply reduced donation intentions",
           "Extrinsic social guilt → controlled external regulation under SDT → overjustification crowding out sympathy → lower donation intentions",
           "Rational budget scrutiny → conscious SMART goal setting → lowered emotional involvement with the imagery → strictly analytical giving",
         ],
         answerIndex: 0,
         explanation:
-          "Merchant et al. (2013, Study 3) demonstrated that nostalgic charity cues evoke warm personal memories of the past, soften negative thoughts, heighten **emotional engagement/empathy** with the cause, and significantly increase **donation intentions**.",
+          "Merchant et al. (2013, Study 3) found that ad-evoked nostalgia (past imagery and positive emotions) predicted more favourable attitudes towards the advert, which in turn predicted stronger **behavioural intentions**; applied to a charity, this predicts stronger **donation intentions** for Poster 2. (Study 3 itself used adverts for an amusement park, a food item and a TV channel, not a charity.)",
         difficulty: "core",
         guideRef: "drive-incentive-psychodynamic",
         hints: [
-          "Trace the mediating steps in Merchant et al. (2013) Study 3.",
-          "Nostalgia evokes warm emotion and empathy, lifting willingness to donate.",
+          "Trace the pathway in Merchant et al. (2013) Study 3: nostalgia → attitude towards the advert → behavioural intentions.",
+          "Nostalgia evokes warm emotion and a more favourable attitude, lifting behavioural intentions.",
         ],
         strategy: "Trace causal mediation chain",
       },
@@ -943,11 +943,11 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Although reverting to baseline in Phase A2 strongly argues that tokens caused the surge, a single-group A-B-A design across 8 weeks lacks a **parallel control group** taught identical topics at the exact same point in the semester.",
+          "Although reverting to baseline in Phase A2 strongly argues that tokens caused the surge, a single-group A-B-A design across 11 class meetings lacks a **parallel control group** taught identical topics at the exact same point in the semester.",
         difficulty: "challenge",
         guideRef: "intrinsic-extrinsic-reinforcement",
         hints: [
-          "Think about what changes naturally across Weeks 1–8 of a university semester.",
+          "Think about what changes naturally across the weeks of a university semester.",
           "Why might a parallel unrewarded class strengthen internal validity even further?",
         ],
         strategy: "Spot time-confounds in reversal designs",
@@ -956,7 +956,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "motivation-and-needs-m3-q03",
         question:
-          "In **Boniecki & Moore (2003)**, two trained observers independently timed student hand-raising latency and counted participation to ensure consistency. Which type of reliability does comparing two independent observers check?",
+          "In a replication of **Boniecki & Moore (2003)** (the original used a single confederate observer), two trained observers independently timed student hand-raising latency and counted participation to ensure consistency. Which type of reliability does comparing two independent observers check?",
         options: [
           "Split-half questionnaire reliability",
           "Inter-observer (inter-rater) reliability",
@@ -1003,7 +1003,7 @@ export const mcqPapers: Paper[] = [
           "Which **population generalisability** critique applies directly to **Calvo et al. (2010)**?",
         options: [
           "The sample comprised 63 American university psychology undergraduates in one introductory lecture class, so findings may not generalise to youth sports or non-student adults",
-          "The sample comprised solely non-student American adult consumers rating charity print adverts, so findings may not generalise to teenage athletes or competitive sport clubs",
+          "The sample comprised solely non-student adult consumers rating nostalgic print adverts, so findings may not generalise to teenage athletes or competitive sport clubs",
           "The sample comprised a tiny biographical list of elite Western historical figures such as Lincoln and Einstein, so findings cannot generalise to everyday adolescent athletes",
           "The sample comprised 492 male Spanish adolescent footballers (aged 13–17), so findings may not generalise identically to female athletes, individual sports or other cultures",
         ],
@@ -1047,17 +1047,17 @@ export const mcqPapers: Paper[] = [
           "Why did **Merchant et al. (2013, Study 3)** deliberately recruit **non-student adult consumers** rather than relying solely on 19-year-old psychology undergraduates?",
         options: [
           "Psychology undergraduates are strictly prohibited by BPS ethical guidelines from completing Likert scales about charitable donations or personal childhood memories",
-          "Adult consumers have longer life histories for nostalgic reflection and real disposable income for charitable giving, improving population and mundane validity",
+          "Adult consumers have longer life histories for nostalgic reflection and real purchasing power as the actual target audience for print adverts, improving population and mundane validity",
           "Older adult consumers experience stronger biological hunger drives under Hull's model, making them easier to motivate with food-themed charity print advertisements",
           "Recruiting adult consumers eliminated the intention-behaviour gap entirely by guaranteeing that every participant donated real cash immediately after reading the advert",
         ],
         answerIndex: 1,
         explanation:
-          "Testing real adult donors/consumers rather than only young students strengthens **generalisability (population validity)** to actual charity fundraising targets who earn incomes and hold decades of personal nostalgic memories.",
+          "Testing real adult donors/consumers rather than only young students strengthens **generalisability (population validity)** to the real consumers that adverts target, who earn incomes and hold decades of personal nostalgic memories.",
         difficulty: "core",
         guideRef: "drive-incentive-psychodynamic",
         hints: [
-          "Who actually donates money to charity mail/print campaigns and has decades of childhood memories?",
+          "Who actually buys advertised products and has decades of childhood memories?",
           "Why are non-student adult samples prized in consumer psychology?",
         ],
         strategy: "Evaluate sample representativeness",
@@ -1066,20 +1066,20 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "motivation-and-needs-m3-q08",
         question:
-          "In **Merchant et al. (2013, Study 3)**, one limitation of measuring **donation intentions** on a rating scale right after viewing the advert is that:",
+          "In **Merchant et al. (2013, Study 3)**, one limitation of measuring **behavioural intentions** (how likely participants were to buy the product) on a rating scale right after viewing the advert is that:",
         options: [
-          "Stated intentions do not always translate 1:1 into actual cash handed over in real life (the intention-behaviour gap)",
+          "Stated intentions do not always translate 1:1 into actual purchases in real life (the intention-behaviour gap)",
           "Independent-measures designs suffer from severe practice order effects between Advert 1 and Advert 2",
           "Print adverts cannot control wording across participants",
           "Quantitative Likert data cannot be summarised with a mean",
         ],
         answerIndex: 0,
         explanation:
-          "Rating *how likely* you are to donate costs nothing financially, whereas parting with real cash involves real cost — so self-reported **donation intentions** may overestimate real-world giving (**ecological / predictive validity limit**).",
+          "Rating *how likely* you are to buy costs nothing financially, whereas a real purchase involves real cost — so self-reported **behavioural intentions** may overestimate real-world buying (**ecological / predictive validity limit**).",
         difficulty: "challenge",
         guideRef: "drive-incentive-psychodynamic",
         hints: [
-          "Compare ticking '7 = very likely to donate' on a survey versus opening your wallet.",
+          "Compare ticking '7 = very likely to buy' on a survey versus opening your wallet.",
           "Why didn't independent measures suffer from order effects?",
         ],
         strategy: "Critique operationalisation of DV",
@@ -1397,7 +1397,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "intrinsic-extrinsic-reinforcement",
         hints: [
-          "Recall how 'Breaking the Silence' affected overall classroom talk beyond the 6 directed questions.",
+          "Recall how 'Breaking the Silence' affected overall classroom talk beyond answers to the instructor's directed questions.",
           "Did spontaneous comments drop to zero, or rise alongside directed answers?",
         ],
         strategy: "Recall secondary DV in named study",
@@ -1494,7 +1494,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "motivation-and-needs-m4-q07",
         question:
-          "In **Boniecki & Moore (2003)**, the study spanned 24 class sessions across three equal phases (**A1: 8 classes, B: 8 classes, A2: 8 classes**), with **6** instructor-posed directed questions in every class. How many directed questions were posed during **Phase B alone**?",
+          "In a replication modelled on **Boniecki & Moore (2003)** (the original ran 11 class meetings), the study spanned 24 class sessions across three equal phases (**A1: 8 classes, B: 8 classes, A2: 8 classes**), with **6** instructor-posed directed questions in every class. How many directed questions were posed during **Phase B alone**?",
         options: [
           "48 directed questions",
           "63 directed questions",
@@ -1503,7 +1503,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Phase B lasted **8 classes** with **6** directed questions per class, giving 8 × 6 = **48 directed questions**. Avoid the traps of picking **144** (total across all 24 classes in A1 + B + A2 combined), **96** (two phases combined), or **63** (the number of undergraduate participants in the sample).",
+          "Phase B lasted **8 classes** with **6** directed questions per class, giving 8 × 6 = **48 directed questions**. Avoid the traps of picking **144** (total across all 24 classes in A1 + B + A2 combined), **96** (two phases combined), or **63** (the number of undergraduates in the original Boniecki & Moore sample).",
         difficulty: "challenge",
         guideRef: "intrinsic-extrinsic-reinforcement",
         hints: [
@@ -1587,7 +1587,7 @@ export const mcqPapers: Paper[] = [
           "University undergraduates raising hands faster for wooden tokens worth one extra exam point",
           "Teenage Spanish footballers quitting competitive clubs when coaches restrict their choice and belonging",
           "Impoverished artists like Van Gogh, political hunger strikers like Mahatma Gandhi, or mountaineers risking physical safety",
-          "Adult American consumers intending to donate money after viewing nostalgic childhood charity print adverts",
+          "Adult consumers rating nostalgic print adverts for an amusement park, a food item and a TV channel",
         ],
         answerIndex: 2,
         explanation:
@@ -1767,7 +1767,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Calvo et al. (2010) found via path/regression analyses that thwarted **autonomy, relatedness and competence support** undermined **self-determined (intrinsic) motivation** and fuelled **external regulation and amotivation**, which in turn directly predicted **sport dropout** one season later. Be careful not to mix Calvo et al.'s SDT continuum pathway with Boniecki & Moore's 4.4 s latency data.",
+          "Calvo et al. (2010) found via path/regression analyses that thwarted **autonomy and relatedness** (competence did not significantly predict persistence) undermined **self-determined (intrinsic) motivation** and fuelled **external regulation and amotivation**, which in turn directly predicted **sport dropout** one season later. Be careful not to mix Calvo et al.'s SDT continuum pathway with Boniecki & Moore's 4.4 s latency data.",
         difficulty: "core",
         guideRef: "self-determination-theory",
         hints: [
@@ -1988,7 +1988,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "motivation-and-needs-m5-q09",
         question:
-          "In **Merchant, LaTour, Ford & LaTour (2013, Study 3)**, why did the experimenters show the control group a **non-nostalgic print advert for the exact same charity** rather than an advert for an unrelated retail brand?",
+          "**Merchant, LaTour, Ford & LaTour (2013, Study 3)** used only nostalgic adverts, with no control advert. A researcher extending the study to charity appeals shows a control group a **non-nostalgic print advert for the exact same charity** rather than an advert for an unrelated retail brand. Why?",
         options: [
           "To make the control advert deliberately confusing and illegible so participants would rate empathy at zero",
           "To convert the study into a repeated-measures design where every participant evaluated two separate charities",
@@ -2012,14 +2012,14 @@ export const mcqPapers: Paper[] = [
         question:
           "Which exam statement commits a **classic CIE 0266 misconception** about the advertising method used in **Merchant et al. (2013, Study 3)**?",
         options: [
-          "Writing that the nostalgic advert used warm childhood imagery and captions such as 'Remember the good old days…'",
+          "Writing that the researchers used print adverts for an amusement park, a food item and a television channel designed to evoke nostalgia",
           "Writing that the researchers flashed invisible subliminal messages below conscious perception rather than using visible nostalgic print adverts",
-          "Writing that adult non-student US consumers were randomly allocated in an independent-measures experiment",
-          "Writing that heightened personal nostalgia elevated emotional engagement and empathy toward the charity",
+          "Writing that 145 non-student adults from an online consumer panel each viewed one of the adverts",
+          "Writing that greater ad-evoked nostalgia predicted more favourable attitudes and behavioural intentions toward the advertised brands",
         ],
         answerIndex: 1,
         explanation:
-          "A notorious CIE exam mistake is confusing **Merchant et al. (2013)** with **subliminal flashing messages**. In reality, Merchant et al. used **consciously visible nostalgic charity print adverts** (evoking childhood/family memories) that tapped partly unconscious emotional warmth and empathy—not hidden subliminal frames.",
+          "A notorious CIE exam mistake is confusing **Merchant et al. (2013)** with **subliminal flashing messages**. In reality, Merchant et al. used **consciously visible nostalgic print adverts** (for an amusement park, a food item and a TV channel) that tapped partly unconscious emotional warmth and empathy—not hidden subliminal frames.",
         difficulty: "challenge",
         guideRef: "drive-incentive-psychodynamic",
         hints: [
@@ -2308,7 +2308,7 @@ export const mcqPapers: Paper[] = [
         question:
           "In a mock exam, a candidate writes: *'Calvo et al. (2010) suffers from low ecological validity because the teenage footballers were tested in an artificial laboratory.'* Why will the examiner mark this critique **incorrect**?",
         options: [
-          "Because Calvo et al. only studied adult non-student American consumers viewing charity print adverts",
+          "Because Calvo et al. only studied adult non-student consumers viewing nostalgic print adverts",
           "Because ecological validity refers strictly to whether two observers agree when timing hand-raises",
           "Because Calvo et al. tracked real adolescent athletes across genuine competitive youth football leagues over a full season, giving high ecological relevance",
           "Because laboratory studies automatically possess higher ecological validity than field research in competitive sports",
@@ -2328,7 +2328,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "motivation-and-needs-m6-q04",
         question:
-          "In **Merchant et al. (2013, Study 3)**, adult US consumers were **randomly assigned** to view either the nostalgic charity print advert or the non-nostalgic control advert. Which methodological threat in an independent-measures experiment does random assignment specifically minimise?",
+          "In an experiment extending **Merchant et al. (2013, Study 3)**, adult consumers are **randomly assigned** to view either a nostalgic charity print advert or a non-nostalgic control advert. Which methodological threat in an independent-measures experiment does random assignment specifically minimise?",
         options: [
           "Participant variables — reducing the risk that more generous or nostalgia-prone adults cluster unequally into one advert group",
           "Practice and fatigue order effects — preventing participants from growing tired when viewing both charity adverts back-to-back",
@@ -2418,14 +2418,14 @@ export const mcqPapers: Paper[] = [
         question:
           "Comparing the **dependent variable (DV)** recorded in **Calvo et al. (2010)** against the DV recorded in **Merchant et al. (2013, Study 3)**, what key methodological advantage did Calvo et al.'s DV possess?",
         options: [
-          "Calvo et al. measured objective real-world behaviour (whether athletes actually stayed or quit a year later), whereas Merchant et al. measured self-reported donation intentions",
+          "Calvo et al. measured objective real-world behaviour (whether athletes actually stayed or quit a year later), whereas Merchant et al. measured self-reported behavioural (purchase) intentions",
           "Calvo et al. measured objective stopwatch hand-raising latency in seconds, whereas Merchant et al. measured biological hydration",
           "Calvo et al. eliminated all questionnaires completely, whereas Merchant et al. tracked donors' real bank transfers over twelve months",
           "Calvo et al. manipulated an independent variable randomly, whereas Merchant et al. used an unstandardised biographical case study",
         ],
         answerIndex: 0,
         explanation:
-          "A key methodological contrast across compulsory CIE studies: **Calvo et al. (2010)** recorded an **objective real-world behavioural DV** (actual persistence vs dropout at next-season registration), avoiding the **intention-behaviour gap** that limits **Merchant et al.'s (2013)** self-reported **donation intention** ratings. Watch out for reversing which study used experimental random allocation (Merchant et al., not Calvo et al.).",
+          "A key methodological contrast across compulsory CIE studies: **Calvo et al. (2010)** recorded an **objective real-world behavioural DV** (actual persistence vs dropout at next-season registration), avoiding the **intention-behaviour gap** that limits **Merchant et al.'s (2013)** self-reported **behavioural intention** ratings. Watch out for describing Calvo et al. as an experiment: neither study randomly allocated participants to a manipulated control condition.",
         difficulty: "challenge",
         guideRef: "self-determination-theory",
         hints: [
@@ -2438,20 +2438,20 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "motivation-and-needs-m6-q09",
         question:
-          "In **Merchant, LaTour, Ford & LaTour (2013, Study 3)**, besides strengthening consumers' intentions to **donate money**, what second prosocial intention was significantly boosted by the nostalgic charity print advert?",
+          "In **Merchant, LaTour, Ford & LaTour (2013, Study 3)**, besides more favourable attitudes towards the advert, what other outcome did stronger ad-evoked nostalgia predict?",
         options: [
           "Intentions to enroll in an introductory university psychology lecture",
-          "Intentions to volunteer time for the charity",
+          "More favourable attitudes towards the brand and stronger behavioural (purchase) intentions",
           "Intentions to start extreme skydiving and thrill-seeking sports",
           "Intentions to collect extra-credit wooden classroom tokens",
         ],
         answerIndex: 1,
         explanation:
-          "Merchant et al. (2013, Study 3) reported that heightened personal nostalgia and empathy produced significantly stronger intentions both to **donate money** and to **volunteer** for the charity compared with the non-nostalgic control advert. Knowing both prosocial outcomes strengthens AO1 study detail on Paper 2.",
+          "Merchant et al. (2013, Study 3) reported that stronger ad-evoked nostalgia predicted more favourable attitudes towards the advert, which in turn predicted more favourable **attitudes towards the brand** and stronger **behavioural intentions** (likelihood of buying). Knowing both prosocial outcomes strengthens AO1 study detail on Paper 2.",
         difficulty: "core",
         guideRef: "drive-incentive-psychodynamic",
         hints: [
-          "Recall the two ways adult consumers can support a charity besides giving cash.",
+          "Recall the outcome measures participants completed after viewing their one advert.",
           "Check the exact wording in the guide under Merchant et al. (2013) Findings.",
         ],
         strategy: "Recall full DV findings of core study",
@@ -2530,12 +2530,12 @@ export const mcqPapers: Paper[] = [
         options: [
           "Confusing the sample size — Calvo et al. actually tested 63 university students rather than 492 teenagers",
           "Misstating the design — Calvo et al. used a non-experimental longitudinal questionnaire measuring natural perceptions, never ethically forcing coaches to cause dropout",
-          "Misstating the timeframe — Calvo et al. actually tracked players over 8 weeks in an A-B-A reversal rather than one year",
+          "Misstating the timeframe — Calvo et al. actually tracked players over 11 class meetings in an A-B-A reversal rather than one year",
           "Confusing the motivation theory — Calvo et al. actually tested Hull's biological drive-reduction rather than Self-Determination Theory",
         ],
         answerIndex: 1,
         explanation:
-          "A top CIE misconception is describing **Calvo et al. (2010)** as a manipulated experiment: ethically and practically, researchers did **not** force coaches to mistreat players—they used a **non-experimental prospective longitudinal questionnaire** tracking natural autonomy, competence and relatedness perceptions over one year. Watch out for mixing up 63 undergrads / 8 weeks (Boniecki & Moore) with Calvo et al.'s 492 teenage footballers / 1 year.",
+          "A top CIE misconception is describing **Calvo et al. (2010)** as a manipulated experiment: ethically and practically, researchers did **not** force coaches to mistreat players—they used a **non-experimental prospective longitudinal questionnaire** tracking natural autonomy, competence and relatedness perceptions over one year. Watch out for mixing up 63 undergrads / 11 class meetings (Boniecki & Moore) with Calvo et al.'s 492 teenage footballers / 1 year.",
         difficulty: "core",
         guideRef: "self-determination-theory",
         hints: [
@@ -2548,21 +2548,21 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "motivation-and-needs-m6-q14",
         question:
-          "In **Merchant, LaTour, Ford & LaTour (2013, Study 3)**, how did individual differences in **nostalgia proneness** influence viewers' cognitive and emotional reactions to the nostalgic charity advert?",
+          "In **Merchant, LaTour, Ford & LaTour (2013, Study 3)**, how did the **negative emotions** (such as sadness) evoked by some nostalgic adverts relate to viewers' attitudes towards the advert?",
         options: [
-          "High nostalgia proneness completely blocked emotional empathy and eliminated all charitable donation intentions",
-          "Nostalgia proneness made viewers focus strictly on rational spreadsheet calculations while ignoring childhood memories",
-          "Nostalgia proneness only affected undergraduate psychology students and had zero effect on adult US consumers",
-          "When nostalgia proneness was high, the nostalgic advert elicited strong warm personal memories while buffering and reducing negative thoughts",
+          "Negative emotions had no measurable link with any attitude or intention measure",
+          "Negative emotions made viewers focus on rational price comparisons, raising purchase intentions",
+          "Negative emotions only affected undergraduate students and had zero effect on non-student adults",
+          "Negative emotions evoked by the advert reduced attitudes towards it, whereas past imagery and positive emotions improved them",
         ],
         answerIndex: 3,
         explanation:
-          "Merchant et al. (2013, Study 3) found that the nostalgic print advert evoked stronger personal nostalgia and warm positive emotions while **buffering/reducing negative thoughts** particularly when **nostalgia proneness was high**, boosting emotional engagement and donation intentions. Assuming nostalgic ads affect every individual identically overlooks this important individual-difference moderator.",
+          "Merchant et al. (2013, Study 3) found that past imagery, positive emotions and physiological reactions evoked by the advert predicted more favourable attitudes towards it, whereas **negative emotions** (such as sadness) **reduced** attitudes towards the advert. Assuming nostalgic ads only ever produce warm feelings overlooks this bittersweet side.",
         difficulty: "challenge",
         guideRef: "drive-incentive-psychodynamic",
         hints: [
-          "Think about what 'nostalgia proneness' means: how naturally drawn an individual is toward cherished past memories.",
-          "Recall how high nostalgia proneness affected negative thoughts and counter-arguing in Merchant et al. (2013).",
+          "Nostalgia is bittersweet: adverts can evoke sadness as well as warmth.",
+          "Recall the direction of the link between negative emotions and attitude towards the advert in Merchant et al. (2013).",
         ],
         strategy: "Identify individual-difference moderator",
       },

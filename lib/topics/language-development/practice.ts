@@ -99,7 +99,7 @@ export const practice: TopicPractice = {
       ],
       answerIndex: 1,
       explanation:
-        "**Noam Chomsky (1959)** proposed the **Nativist Theory** featuring an innate **Language Acquisition Device (LAD)** and **Universal Grammar**, critiquing B.F. Skinner's behaviourist account.",
+        "**Noam Chomsky** (critique of Skinner 1959; LAD 1965) proposed the **Nativist Theory** featuring an innate **Language Acquisition Device (LAD)** and **Universal Grammar**, critiquing B.F. Skinner's behaviourist account.",
       difficulty: "warmup",
       guideRef: "chomsky-nativist-lad",
       hints: [
@@ -659,7 +659,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "language-development-p2-q01",
           question:
-            "In **Berko's (1958) Wug Test**, **76%** of 25 preschoolers pluralised *'wug'* accurately. How many **individual preschoolers** out of 25 answered *'wugs'*?",
+            "In **Berko's (1958) Wug Test**, **76%** of preschoolers pluralised *'wug'* accurately. If a group of 25 preschoolers performed at exactly this rate, how many **individual preschoolers** out of 25 would answer *'wugs'*?",
           answer: { type: "number", value: 19 },
           traps: [
             {

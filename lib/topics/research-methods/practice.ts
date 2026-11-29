@@ -284,7 +284,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "research-methods-p1-q03",
           question:
-            "In Latané & Darley's bystander seizure experiment, **85%** of participants who believed they were **alone** reported the seizure within 2 minutes. If **20 participants** were in that condition, how many individuals reported the seizure?",
+            "In Darley & Latané's bystander seizure experiment, **85%** of participants who believed they were **alone** reported the seizure within 2 minutes. If **20 participants** were in that condition, how many individuals reported the seizure?",
           answer: { type: "number", value: 17 },
           solution: [
             "Convert 85% to a decimal: {{0.85}}.",
@@ -469,7 +469,7 @@ export const practice: TopicPractice = {
           kind: "written",
           id: "research-methods-p1-q10",
           question:
-            "Explain **one strength** and **one limitation** of using a **laboratory experiment** rather than a **field experiment** to study bystander helping (such as Latané & Darley's intercom study vs Piliavin's subway study). [4 marks]",
+            "Explain **one strength** and **one limitation** of using a **laboratory experiment** rather than a **field experiment** to study bystander helping (such as Darley & Latané's intercom study vs Piliavin's subway study). [4 marks]",
           marks: 4,
           modelAnswer:
             "A key strength of a laboratory experiment is strict control over extraneous situational variables (such as pre-recorded intercom voices and isolated booths), giving high internal validity and allowing researchers to establish a clear cause-and-effect link between group size and helping. Furthermore, standardised scripts make replication straightforward. However, a major limitation is low ecological validity: sitting in an artificial university cubicle lacks mundane realism, so participants may spot demand characteristics or react differently than commuters facing a real street emergency.",
@@ -925,7 +925,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "research-methods-p2-q11",
           question:
-            "Seven students complete a test twice (Monday and Friday) to check **test-retest reliability**. Look at one student's scores across 6 sub-scales on Monday: **11, 14, 14, 15, 17, 49** (a computer glitch added 30 points to Sub-scale 6!). Which measure of central tendency (**mean**, **median**, or **mode**) best represents typical sub-scale performance without distortion by the `49`?",
+            "Seven students complete a test twice (Monday and Friday) to check **test-retest reliability**. Look at one student's scores across 6 sub-scales on Monday: **12, 13, 14, 15, 17, 49** (a computer glitch added 30 points to Sub-scale 6!). Which measure of central tendency (**mean**, **median**, or **mode**) best represents typical sub-scale performance without distortion by the `49`?",
           answer: {
             type: "text",
             accept: ["median"],

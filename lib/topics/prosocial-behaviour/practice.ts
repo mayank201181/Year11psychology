@@ -28,7 +28,7 @@ export const practice: TopicPractice = {
       kind: "short",
       id: "prosocial-behaviour-quiz-q02",
       question:
-        "In **Latané & Darley's (1968)** intercom seizure study, what **percentage** of participants reported the emergency within 6 minutes when they believed **4 other bystanders** were also listening?",
+        "In **Latané & Darley's (1968)** intercom seizure study, what **percentage** of participants reported the emergency before the end of the seizure when they believed **4 other bystanders** were also listening?",
       answer: { type: "number", value: 31 },
       solution: [
         "Helping rates across perceived group sizes were 85% (0 other bystanders), 62% (1 other bystander), and **31%** (4 other bystanders).",
@@ -192,7 +192,7 @@ export const practice: TopicPractice = {
         accept: ["singapore", "republic of singapore"],
       },
       solution: [
-        "Study 1 surveyed 11,783 youths across 7 countries, while Study 2 tracked **3,034 youths in Singapore** across 3 waves over 2 years.",
+        "Study 1 surveyed 2,202 adolescents and young adults across 7 countries, while Study 2 tracked **3,034 youths in Singapore** across 3 waves over 2 years.",
       ],
       commonError: "Naming Japan or the USA (Study 1 cross-sectional countries) instead of Singapore, where Prot et al. (2014) ran their 2-year longitudinal Study 2.",
       difficulty: "warmup",
@@ -675,7 +675,7 @@ export const practice: TopicPractice = {
             "In **Batson et al.'s (1981)** 'Elaine' electric-shock experiment, what **percentage** of **low-empathy** participants volunteered to take Elaine's shocks when **escape was easy**?",
           answer: { type: "number", value: 18 },
           solution: [
-            "In the low-empathy (personal distress) group, helping dropped from 64% in difficult escape to just **18%** in easy escape (whereas high-empathy stayed at 82%).",
+            "In the low-empathy (personal distress) group, helping dropped from 64% in difficult escape to just **18%** in easy escape (whereas high-empathy helping was 91% with easy escape).",
           ],
           traps: [
             {
@@ -701,7 +701,7 @@ export const practice: TopicPractice = {
             "Explain how **Batson et al.'s (1981)** 2 × 2 design (manipulating **empathy level** and **ease of escape**) tested whether human helping can be genuinely **altruistic**. [4 marks]",
           marks: 4,
           modelAnswer:
-            "If all helping were egoistically motivated to stop the bystander's own unpleasant distress, observers should walk out whenever escape is easy rather than taking painful shocks themselves. In the low-empathy condition (personal distress), helping indeed plunged from 64% in difficult escape to 18% in easy escape, confirming egoistic escape. Crucially, in the high-empathy condition (empathic concern via similarity to Elaine), 82% still volunteered to take shocks even when escape was effortless (compared with 91% in difficult escape). Because walking away could not satisfy their concern for Elaine's welfare, this supports genuine other-focused altruism.",
+            "If all helping were egoistically motivated to stop the bystander's own unpleasant distress, observers should walk out whenever escape is easy rather than taking painful shocks themselves. In the low-empathy condition (personal distress), helping indeed plunged from 64% in difficult escape to 18% in easy escape, confirming egoistic escape. Crucially, in the high-empathy condition (empathic concern via similarity to Elaine), 91% still volunteered to take shocks even when escape was effortless (compared with 82% in difficult escape). Because walking away could not satisfy their concern for Elaine's welfare, this supports genuine other-focused altruism.",
           markScheme: [
             {
               point: "Explains the logic of easy escape: egoistic helpers should leave when exit is cost-free rather than take shocks",
@@ -712,7 +712,7 @@ export const practice: TopicPractice = {
               keywords: ["18%", "64%", "personal distress", "dropped", "plunged"],
             },
             {
-              point: "Cites high-empathy persistence even in easy escape (82% vs 91%)",
+              point: "Cites high-empathy persistence even in easy escape (91% easy vs 82% difficult)",
               keywords: ["82%", "91%", "stayed", "effortless", "similar"],
             },
             {
@@ -725,7 +725,7 @@ export const practice: TopicPractice = {
           guideRef: "empathy-social-learning",
           hints: [
             "Ask: What would a purely selfish distress-avoider do when told 'you can leave right now'?",
-            "Contrast 18% (low empathy, easy escape) against 82% (high empathy, easy escape).",
+            "Contrast 18% (low empathy, easy escape) against 91% (high empathy, easy escape).",
           ],
           strategy: "Explain experimental logic + quote 2×2 figures",
         },
@@ -804,21 +804,21 @@ export const practice: TopicPractice = {
           id: "prosocial-behaviour-p2-q07",
           question:
             "In **Prot et al. (2014)** Study 1, how many youths in total (**exact number**) were surveyed across Australia, China, Croatia, Germany, Japan, Romania, and the USA?",
-          answer: { type: "number", value: 11783 },
+          answer: { type: "number", value: 2202 },
           solution: [
-            "Prot et al. (2014) Study 1 surveyed **11,783** adolescents and young adults across 7 countries (while Study 2 tracked 3,034 youths in Singapore).",
+            "Prot et al. (2014) Study 1 surveyed **2,202** adolescents and young adults across 7 countries (while Study 2 tracked 3,034 youths in Singapore).",
           ],
           traps: [
             {
               spec: { type: "number", value: 3034 },
-              feedback: "3,034 was the Singapore longitudinal sample in Study 2 — give Study 1's 7-country sample size (11,783).",
+              feedback: "3,034 was the Singapore longitudinal sample in Study 2 — give Study 1's 7-country sample size (2,202).",
             },
           ],
           difficulty: "core",
           guideRef: "media-parental-influences",
           hints: [
-            "Just under twelve thousand participants across the 7 countries.",
-            "Exact five-digit figure: 11,78_.",
+            "Just over two thousand participants across the 7 countries.",
+            "Exact four-digit figure: 2,20_.",
           ],
         },
         {
@@ -847,11 +847,11 @@ export const practice: TopicPractice = {
             "Describe the findings of **both** Study 1 and Study 2 of **Prot et al. (2014)** and explain **one limitation** of the research. [4 marks]",
           marks: 4,
           modelAnswer:
-            "In Study 1 (11,783 youths across 7 Eastern and Western countries), prosocial media exposure positively correlated with trait empathy and prosocial helping across all cultures, whereas violent media correlated negatively with empathy. In Study 2 (3,034 Singaporean youths followed across 3 waves over 2 years), Wave 1 prosocial video-game play predicted higher empathy at Wave 2, which mediated increased helping at Wave 3 even after controlling for baseline helping. However, a limitation is that both studies relied on non-experimental self-report questionnaires: participants may have exaggerated their empathy and helpfulness due to social desirability bias, and lack of random IV manipulation prevents 100% certainty of causation.",
+            "In Study 1 (2,202 adolescents and young adults across 7 Eastern and Western countries), prosocial media exposure positively correlated with trait empathy and prosocial helping across all cultures, whereas violent media correlated negatively with empathy. In Study 2 (3,034 Singaporean youths followed across 3 waves over 2 years), Wave 1 prosocial video-game play predicted higher empathy at Wave 2, which mediated increased helping at Wave 3 even after controlling for baseline helping. However, a limitation is that both studies relied on non-experimental self-report questionnaires: participants may have exaggerated their empathy and helpfulness due to social desirability bias, and lack of random IV manipulation prevents 100% certainty of causation.",
           markScheme: [
             {
-              point: "Study 1 finding: across 7 countries (11,783 youths), prosocial media linked to higher empathy & helping universally",
-              keywords: ["7 countries", "seven countries", "11,783", "11783", "cultures", "correlated"],
+              point: "Study 1 finding: across 7 countries (2,202 youths), prosocial media linked to higher empathy & helping universally",
+              keywords: ["7 countries", "seven countries", "2,202", "2202", "cultures", "correlated"],
             },
             {
               point: "Study 2 finding: in Singapore (3,034 youths, 2 years / 3 waves), Wave 1 prosocial gaming → Wave 2 empathy → Wave 3 helping",
@@ -870,7 +870,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "media-parental-influences",
           hints: [
-            "Include Study 1 (7 countries, 11,783) AND Study 2 (Singapore, 3,034, 3 waves).",
+            "Include Study 1 (7 countries, 2,202) AND Study 2 (Singapore, 3,034, 3 waves).",
             "Critique self-report social desirability bias and lack of experimental manipulation.",
           ],
           strategy: "Study 1 + Study 2 + developed critique",
@@ -941,13 +941,13 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "prosocial-behaviour-p2-q12",
           question:
-            "In **Prot et al. (2014)**, Study 1 sampled **11,783** youths and Study 2 sampled **3,034** youths. Calculate the **combined total number of participants** across both studies.",
-          answer: { type: "number", value: 14817 },
-          solution: ["11,783 + 3,034 = **14,817 participants**."],
-          commonError: "Subtracting the two samples instead of adding Study 1 (11,783) + Study 2 (3,034) = 14,817 participants.",
+            "In **Prot et al. (2014)**, Study 1 sampled **2,202** youths and Study 2 sampled **3,034** youths. Calculate the **combined total number of participants** across both studies.",
+          answer: { type: "number", value: 5236 },
+          solution: ["2,202 + 3,034 = **5,236 participants**."],
+          commonError: "Subtracting the two samples (3,034 − 2,202 = 832) instead of adding them: 2,202 + 3,034 = 5,236 participants.",
           difficulty: "warmup",
           guideRef: "media-parental-influences",
-          hints: ["Add 11,783 and 3,034 carefully."],
+          hints: ["Add 2,202 and 3,034 carefully."],
         },
         {
           kind: "written",
@@ -1151,11 +1151,11 @@ export const practice: TopicPractice = {
         "Evaluate the debate between **Batson's Empathy–Altruism Hypothesis** and **egoistic explanations** (Piliavin's Cost–Reward Model and Cialdini's Negative-State Relief Model). Can psychology ever prove pure altruism exists? [4 marks]",
       marks: 4,
       modelAnswer:
-        "Batson's (1981) Elaine experiment strongly challenged simple arousal-escape egoism (Piliavin): while low-empathy observers escaped when exit was easy (only 18% helped), 82% of high-empathy observers still endured shocks despite having an effortless physical exit. However, Cialdini's (1987) Negative-State Relief Model counters that perspective-taking induces lingering personal sadness that physical escape cannot cure — meaning high-empathy helpers might still help egoistically to repair their own mood or avoid internal self-censure. Conversely, Batson showed that empathetic participants feel distressed if *someone else* fails to save the victim, proving their goal is genuinely the victim's recovery rather than personal credit. Ultimately, because internal neural reward ('warm glow' dopamine) always accompanies compassionate acts, pure behavioural outcomes rarely isolate motive completely without converging affective measures.",
+        "Batson's (1981) Elaine experiment strongly challenged simple arousal-escape egoism (Piliavin): while low-empathy observers escaped when exit was easy (only 18% helped), 91% of high-empathy observers still endured shocks despite having an effortless physical exit. However, Cialdini's (1987) Negative-State Relief Model counters that perspective-taking induces lingering personal sadness that physical escape cannot cure — meaning high-empathy helpers might still help egoistically to repair their own mood or avoid internal self-censure. Conversely, Batson showed that empathetic participants feel distressed if *someone else* fails to save the victim, proving their goal is genuinely the victim's recovery rather than personal credit. Ultimately, because internal neural reward ('warm glow' dopamine) always accompanies compassionate acts, pure behavioural outcomes rarely isolate motive completely without converging affective measures.",
       markScheme: [
         {
-          point: "Supports Batson using easy-escape evidence (82% high empathy vs 18% low empathy refutes physical distress-escape)",
-          keywords: ["82%", "18%", "easy escape", "elaine", "shocks"],
+          point: "Supports Batson using easy-escape evidence (91% high empathy vs 18% low empathy refutes physical distress-escape)",
+          keywords: ["91%", "18%", "easy escape", "elaine", "shocks"],
         },
         {
           point: "Presents Cialdini's Negative-State Relief / egoistic mood-repair or guilt-avoidance counter-explanation",
@@ -1173,7 +1173,7 @@ export const practice: TopicPractice = {
       difficulty: "challenge",
       guideRef: "empathy-social-learning",
       hints: [
-        "Pit **Batson's 82% easy-escape result** directly against **Piliavin's distress-escape** prediction.",
+        "Pit **Batson's 91% easy-escape result** directly against **Piliavin's distress-escape** prediction.",
         "Bring in **Cialdini's Negative-State Relief** mood-repair critique.",
         "Distinguish an *ultimate goal* (saving Elaine) from an emotional *by-product* (warm glow).",
       ],

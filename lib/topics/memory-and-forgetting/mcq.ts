@@ -226,7 +226,7 @@ export const mcqPapers: Paper[] = [
           "In **retroactive interference** (*retro* = acting backwards), **new** learning interferes with recalling **old** memories. When **old** learning disrupts **new** recall, that is **proactive interference**; memory loss from physical brain trauma is **retrograde amnesia**, not cognitive interference.",
         difficulty: "warmup",
         guideRef: "explanations-forgetting",
-        hints: ["Use the P.O.R.N. mnemonic: Proactive = Old blocks new; Retroactive = New blocks old."],
+        hints: ["Remember: Proactive = Old blocks new; Retroactive = New blocks old."],
         strategy: "Use mnemonic P.O.R.N.",
       },
       {
@@ -327,7 +327,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "In the **Sensory Register**, **iconic memory** holds raw visual images for roughly **0.5 seconds**, while **echoic memory** holds raw acoustic sounds for roughly **2 seconds** (both under 1–2 seconds overall). Students often swap the two durations or confuse sensory duration with STM's **18–30 second** window.",
+          "In the **Sensory Register**, **iconic memory** holds raw visual images for roughly **0.5 seconds**, while **echoic memory** holds raw acoustic sounds for roughly **2 seconds** (both lasting only a few seconds at most). Students often swap the two durations or confuse sensory duration with STM's **18–30 second** window.",
         difficulty: "warmup",
         guideRef: "processes-and-msm",
         hints: ["Link *icon* to sight (briefest flash) and *echo* to sound (lingers slightly longer)."],
@@ -576,7 +576,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "memory-and-forgetting-m2-q08",
         question:
-          "In January of Year 11, Ethan moves from Classroom 3B to Classroom 4D, yet for the first two weeks of term he keeps accidentally walking to **Classroom 3B** and writing **'10B'** instead of **'11B'** at the top of his worksheets. Which type of forgetting is Ethan experiencing?",
+          "At the start of Year 11, Ethan moves from Classroom 3B to Classroom 4D, yet for the first two weeks of term he keeps accidentally walking to **Classroom 3B** and writing **'10B'** instead of **'11B'** at the top of his worksheets. Which type of forgetting is Ethan experiencing?",
         options: [
           "Retroactive interference",
           "Context-dependent amnesia",
@@ -802,7 +802,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "In **Loftus & Palmer (1974)**, the severe verb *'smashed'* raised mean speed estimates from **31.8 mph** (*'contacted'*) to **40.8 mph** and doubled false recall of broken glass because the post-event verb activated a **severe-crash schema**, leading to **confabulation**. Thinking memory replays like a video recording is the exact misconception Bartlett and Loftus refuted.",
+          "In **Loftus & Palmer (1974)**, the severe verb *'smashed'* raised mean speed estimates from **31.8 mph** (*'contacted'*) to **40.8 mph** and (compared with *'hit'*) roughly doubled false recall of broken glass because the post-event verb activated a **severe-crash schema**, leading to **confabulation**. Thinking memory replays like a video recording is the exact misconception Bartlett and Loftus refuted.",
         difficulty: "core",
         guideRef: "reconstructive-schemas",
         hints: [
@@ -1104,7 +1104,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "memory-and-forgetting-m3-q12",
         question:
-          "A researcher tests **state-dependent forgetting** by giving 30 adults caffeinated coffee or decaf coffee during encoding and recall. Across four equal groups (`Caff–Caff`, `Decaf–Decaf`, `Caff–Decaf`, `Decaf–Caff`), mean recall out of 25 words is **19, 18, 12, and 11** respectively. What is the **mean recall** across the two **matched-state** groups combined?",
+          "A researcher tests **state-dependent forgetting** by giving 32 adults caffeinated coffee or decaf coffee during encoding and recall. Across four equal groups (`Caff–Caff`, `Decaf–Decaf`, `Caff–Decaf`, `Decaf–Caff`), mean recall out of 25 words is **19, 18, 12, and 11** respectively. What is the **mean recall** across the two **matched-state** groups combined?",
         options: [
           "11.5 words",
           "18.5 words",
@@ -1923,7 +1923,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "explanations-forgetting",
         hints: [
           "Check *which* code failed on Tuesday (new code) versus *which* code failed on Friday (old code).",
-          "Apply P.O.R.N. separately to Tuesday and to Friday.",
+          "Apply 'Proactive = Old blocks new; Retroactive = New blocks old' separately to Tuesday and to Friday.",
         ],
         strategy: "Trace interference direction separately at each test point",
       },

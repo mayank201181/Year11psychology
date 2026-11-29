@@ -266,7 +266,7 @@ export const morePapers: Paper[] = [
           "Explain how **Loftus & Palmer's (1974)** car-crash findings support **Bartlett's Theory of Reconstructive Memory**, and evaluate **one** practical strength of reconstructive memory research for the criminal justice system. [4 marks]",
         marks: 4,
         modelAnswer:
-          "Loftus & Palmer (1974) found that asking witnesses how fast cars were going when they 'smashed' rather than 'contacted' inflated mean speed estimates from 31.8 mph to 40.8 mph and doubled false reports of broken glass. This directly supports Bartlett's theory because the leading post-event verb activated a severe-crash schema that blended with fragmented visual memory, producing honest confabulation rather than accurate playback. A major real-world strength is improving forensic practice: reconstructive memory research shaped modern police Cognitive Interviews to eliminate leading questions and alerted courts that confident eyewitnesses can still be genuinely mistaken.",
+          "Loftus & Palmer (1974) found that asking witnesses how fast cars were going when they 'smashed' rather than 'contacted' inflated mean speed estimates from 31.8 mph to 40.8 mph, and in a follow-up experiment 'smashed' roughly doubled false reports of broken glass compared with 'hit'. This directly supports Bartlett's theory because the leading post-event verb activated a severe-crash schema that blended with fragmented visual memory, producing honest confabulation rather than accurate playback. A major real-world strength is improving forensic practice: reconstructive memory research shaped modern police Cognitive Interviews to eliminate leading questions and alerted courts that confident eyewitnesses can still be genuinely mistaken.",
         markScheme: [
           {
             point: "Cites Loftus & Palmer's (1974) speed-estimate finding ('smashed' 40.8 mph vs 'contacted' 31.8 mph)",
@@ -405,10 +405,10 @@ export const morePapers: Paper[] = [
         kind: "written",
         id: "memory-and-forgetting-p4-q03",
         question:
-          "Every Tuesday evening, Farah learns 30 new Japanese hiragana symbols. In Week 1 she scores 90% on Wednesday's quiz, but by Week 6 — after learning 150 similar-looking symbols in previous weeks — she scores only 45% on her newest set and keeps writing symbols from Weeks 1–3 by mistake. Identify the exact type of **interference** Farah experiences, explain **why** it is so severe, and suggest **one** practical strategy to reduce it. [4 marks]",
+          "Every Tuesday evening, Farah learns 30 new Japanese kanji characters. In Week 1 she scores 90% on Wednesday's quiz, but by Week 6 — after learning 150 similar-looking symbols in previous weeks — she scores only 45% on her newest set and keeps writing symbols from Weeks 1–3 by mistake. Identify the exact type of **interference** Farah experiences, explain **why** it is so severe, and suggest **one** practical strategy to reduce it. [4 marks]",
         marks: 4,
         modelAnswer:
-          "Farah is experiencing proactive interference because her previously learned older symbols from Weeks 1–3 are intruding forward to disrupt recall of her newly learned Week 6 symbols. This interference is especially severe because all the hiragana sets are highly similar material competing for overlapping associations in Long-Term Memory (just as McGeoch & McDonald, 1931 showed similarity intensifies interference). To reduce interference, Farah could link each new symbol to a distinctive semantic story or visual mnemonic — or interleave dissimilar subjects between Japanese sessions — to make new traces more distinct.",
+          "Farah is experiencing proactive interference because her previously learned older symbols from Weeks 1–3 are intruding forward to disrupt recall of her newly learned Week 6 symbols. This interference is especially severe because all the kanji sets are highly similar material competing for overlapping associations in Long-Term Memory (just as McGeoch & McDonald, 1931 showed similarity intensifies interference). To reduce interference, Farah could link each new symbol to a distinctive semantic story or visual mnemonic — or interleave dissimilar subjects between Japanese sessions — to make new traces more distinct.",
         markScheme: [
           {
             point: "Correctly identifies proactive interference",
@@ -419,7 +419,7 @@ export const morePapers: Paper[] = [
             keywords: ["old", "weeks 1", "disrupt", "new", "week 6"],
           },
           {
-            point: "Explains similarity factor (competing similar hiragana characters in LTM increase interference)",
+            point: "Explains similarity factor (competing similar kanji characters in LTM increase interference)",
             keywords: ["similar", "competing", "overlap", "mcgeoch"],
           },
           {
@@ -505,7 +505,7 @@ export const morePapers: Paper[] = [
           "Describe the **clinical background**, **research methods**, and **key findings** of **Milner et al.'s (1968) / Scoville & Milner's (1957)** case study of patient **H.M.** [4 marks]",
         marks: 4,
         modelAnswer:
-          "In 1953 at age 27, Henry Molaison (H.M.) underwent an experimental bilateral medial temporal lobectomy removing ~8 cm of tissue — including two-thirds of both hippocampi and parts of his amygdala — to relieve severe epileptic seizures. Over 50+ years, researchers conducted a longitudinal clinical case study using methodological triangulation: IQ tests, digit-span tasks, Corkin's (1968) star mirror-drawing experiment, clinical interviews, observations, and later structural MRI and post-mortem brain histology. H.M. showed profound permanent anterograde amnesia for new declarative episodic and semantic memories alongside temporally graded retrograde amnesia for 1–11 years before surgery (keeping distant childhood memories). Crucially, his IQ rose from 104 to 118, undistracted STM stayed intact, and his errors dropped steeply across three days of mirror-drawing despite zero episodic recall of ever practising it.",
+          "In 1953 at age 27, Henry Molaison (H.M.) underwent an experimental bilateral medial temporal lobectomy removing ~8 cm of tissue — including two-thirds of both hippocampi and parts of his amygdala — to relieve severe epileptic seizures. Over 50+ years, researchers conducted a longitudinal clinical case study using methodological triangulation: IQ tests, digit-span tasks, the star mirror-drawing task (Milner, 1962), clinical interviews, observations, and later structural MRI and post-mortem brain histology. H.M. showed profound permanent anterograde amnesia for new declarative episodic and semantic memories alongside temporally graded retrograde amnesia for 1–11 years before surgery (keeping distant childhood memories). Crucially, his IQ rose from 104 to 118, undistracted STM stayed intact, and his errors dropped steeply across three days of mirror-drawing despite zero episodic recall of ever practising it.",
         markScheme: [
           {
             point: "States background: 1953 / age 27 bilateral medial temporal lobectomy removing ~2/3 of hippocampi for severe epilepsy",

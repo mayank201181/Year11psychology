@@ -225,7 +225,7 @@ export const practice: TopicPractice = {
           id: "sleep-and-dreams-p1-q03",
           question:
             "What two-word physiological term names the near-total **brainstem paralysis of skeletal muscles** during REM sleep that stops dreamers from physically acting out dreams?",
-          answer: { type: "text", accept: ["muscle atonia", "atonia", "sleep paralysis", "rem atonia"] },
+          answer: { type: "text", accept: ["muscle atonia", "atonia", "rem atonia", "rem muscle atonia"] },
           solution: ["**Muscle atonia** is the temporary inhibition of spinal motor neurons during REM sleep."],
           commonError: "Writing insomnia or somnambulism instead of muscle atonia (the normal protective brainstem paralysis during REM sleep).",
           difficulty: "core",
@@ -628,7 +628,7 @@ export const practice: TopicPractice = {
           id: "sleep-and-dreams-p2-q06",
           question:
             "What term distinguishes insomnia that arises **on its own** (e.g. learned bedtime hyperarousal with no other illness) from *secondary* insomnia caused by pain or medical illness?",
-          answer: { type: "text", accept: ["primary", "primary insomnia", "idiopathic"] },
+          answer: { type: "text", accept: ["primary", "primary insomnia"] },
           traps: [
             { spec: { type: "text", accept: ["comorbid", "secondary"] }, feedback: "Secondary/comorbid insomnia is caused by another medical or psychiatric condition; standalone insomnia is primary insomnia." },
           ],
@@ -795,7 +795,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "dream-theories",
           hints: [
-            "South African-born neuropsychologist who studied stroke patients with forebrain vs pons lesions in 2000.",
+            "South African neuropsychologist who studied stroke patients with forebrain vs pons lesions in 2000.",
             "5-letter surname starting with 'S' (`Mark S____`).",
           ],
         },

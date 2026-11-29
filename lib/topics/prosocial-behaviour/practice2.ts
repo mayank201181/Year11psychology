@@ -44,7 +44,7 @@ export const morePapers: Paper[] = [
           "Describe the **procedure** (including the **independent variable** and **dependent variables**) of **Latané & Darley's (1968)** intercom seizure experiment, and explain why non-helpers' post-interview reactions challenged the view that bystanders are simply cold and indifferent. [4 marks]",
         marks: 4,
         modelAnswer:
-          "Each male Columbia University student sat alone in a soundproof cubicle speaking via headphones and a turn-limited microphone (two-minute turns) about adjusting to city university life, so participants could neither see nor coordinate with one another when a pre-recorded male confederate choked and pleaded for help during a simulated epileptic seizure. The independent variable was perceived group size: 2-person (0 other bystanders), 3-person (1 other bystander), or 6-person (4 other bystanders). The two dependent variables were the percentage leaving their cubicle to report the emergency within 6 minutes (85%, 62%, 31%) and response latency in seconds (52 s, 93 s, 166 s). During debriefing interviews, non-helpers had sweaty palms, trembling hands, and high anxiety, proving they suffered acute moral conflict rather than callous apathy.",
+          "Each New York University student (59 female, 13 male) sat alone in a soundproof cubicle speaking via headphones and a turn-limited microphone (two-minute turns) about adjusting to city university life, so participants could neither see nor coordinate with one another when a pre-recorded male confederate choked and pleaded for help during a simulated epileptic seizure. The independent variable was perceived group size: 2-person (0 other bystanders), 3-person (1 other bystander), or 6-person (4 other bystanders). The two dependent variables were the percentage leaving their cubicle to report the emergency before the end of the seizure (85%, 62%, 31%) and response latency in seconds (52 s, 93 s, 166 s). During debriefing interviews, non-helpers had sweaty palms, trembling hands, and high anxiety, proving they suffered acute moral conflict rather than callous apathy.",
         markScheme: [
           {
             point: "Describes core cubicle/intercom procedure: isolated soundproof cubicles, turn-limited microphones, pre-recorded simulated epileptic seizure",
@@ -55,8 +55,8 @@ export const morePapers: Paper[] = [
             keywords: ["group size", "2-person", "3-person", "6-person", "4 other"],
           },
           {
-            point: "Correctly states both DVs: percentage reporting within 6 minutes and response latency in seconds",
-            keywords: ["percentage", "6 minutes", "latency", "seconds", "85%", "31%"],
+            point: "Correctly states both DVs: percentage reporting before the end of the seizure and response latency in seconds",
+            keywords: ["percentage", "end of the seizure", "latency", "seconds", "85%", "31%"],
           },
           {
             point: "Explains post-interview evidence: sweaty palms, trembling hands, and anxiety proved intense moral conflict rather than cold indifference",
@@ -189,15 +189,15 @@ export const morePapers: Paper[] = [
           "Using findings from **Levine, Norenzayan & Philbrick (2001)** and **Darley & Batson (1973)**, explain how **cultural norms**, **economic pace of life**, and **immediate time pressure** influence helping toward strangers. [4 marks]",
         marks: 4,
         modelAnswer:
-          "In Levine et al.'s (2001) field study staging three non-emergency tests (dropped pen, leg-brace magazines, blind pedestrian at traffic lights) across 23 large cities, cultural scripts of Latin American simpatía — valuing warmth, politeness, and interpersonal harmony — predicted the highest stranger helping in cities like Rio de Janeiro (~93%) and San José (~91%). Conversely, cities with high economic productivity (GDP/purchasing power) and fast pedestrian walking pace showed far lower helping, such as Kuala Lumpur (~40%), New York (~45%), and Singapore (~48%). Similarly, at the individual situational level, Darley & Batson (1973) showed that immediate time pressure dramatically suppressed helping among seminary students walking past a slumped coughing stranger: 63% helped when unhurried and 45% in moderate hurry, plummeting to just 10% when running late — even when preparing a talk on the Good Samaritan parable.",
+          "In Levine et al.'s (2001) field study staging three non-emergency tests (dropped pen, leg-brace magazines, blind pedestrian at traffic lights) across 23 large cities, cultural scripts of Latin American simpatía — valuing warmth, politeness, and interpersonal harmony — predicted the highest stranger helping in cities like Rio de Janeiro (~93%) and San José (~91%). Conversely, helping was lower in countries with high economic productivity (GDP/purchasing power), and the lowest rates were in cities such as Kuala Lumpur (~40%), New York (~45%), and Singapore (~48%). Similarly, at the individual situational level, Darley & Batson (1973) showed that immediate time pressure dramatically suppressed helping among seminary students walking past a slumped coughing stranger: 63% helped when unhurried and 45% in moderate hurry, plummeting to just 10% when running late — even when preparing a talk on the Good Samaritan parable.",
         markScheme: [
           {
             point: "Links Levine et al. (2001) 23-city study to cultural simpatía norms boosting warmth/helping (e.g. Rio ~93%, San José ~91%, Lilongwe ~86%)",
             keywords: ["simpatía", "simpatia", "rio", "san josé", "san jose", "23", "warmth"],
           },
           {
-            point: "Explains negative effect of high economic productivity (GDP) and fast pedestrian walking pace (e.g. KL ~40%, NYC ~45%, Singapore ~48%)",
-            keywords: ["walking pace", "walking speed", "gdp", "purchasing power", "singapore", "kuala lumpur", "new york"],
+            point: "Explains negative link between high economic productivity (GDP/purchasing power) and helping (e.g. KL ~40%, NYC ~45%, Singapore ~48%)",
+            keywords: ["economic productivity", "gdp", "purchasing power", "singapore", "kuala lumpur", "new york"],
           },
           {
             point: "Describes Darley & Batson (1973) seminary Good Samaritan hurry results (63% low hurry, 45% medium, 10% high hurry)",
@@ -385,7 +385,7 @@ export const morePapers: Paper[] = [
           "Distinguish between **empathic concern** and **personal distress** in **Batson's Empathy–Altruism Hypothesis**, and state the different behavioural prediction each makes when escaping an emergency is **easy**. [3 marks]",
         marks: 3,
         modelAnswer:
-          "Empathic concern is an other-focused emotional state of sympathy, compassion, and warmth triggered by perspective-taking and perceived similarity, generating genuine altruistic motivation aimed at relieving the victim's suffering. Personal distress is a self-focused state of anxiety, alarm, and unease that generates egoistic motivation aimed at ending one's own discomfort. Consequently, when escape is easy, bystanders feeling high personal distress walk away to relieve their anxiety cheaply (only 18% helped Elaine), whereas bystanders feeling high empathic concern still stay to help (82% helped Elaine) because leaving does not relieve the victim's pain.",
+          "Empathic concern is an other-focused emotional state of sympathy, compassion, and warmth triggered by perspective-taking and perceived similarity, generating genuine altruistic motivation aimed at relieving the victim's suffering. Personal distress is a self-focused state of anxiety, alarm, and unease that generates egoistic motivation aimed at ending one's own discomfort. Consequently, when escape is easy, bystanders feeling high personal distress walk away to relieve their anxiety cheaply (only 18% helped Elaine), whereas bystanders feeling high empathic concern still stay to help (91% helped Elaine) because leaving does not relieve the victim's pain.",
         markScheme: [
           {
             point: "Defines empathic concern as other-focused sympathy/compassion/warmth producing genuine altruistic motivation",
@@ -396,8 +396,8 @@ export const morePapers: Paper[] = [
             keywords: ["self-focused", "self-oriented", "anxiety", "alarm", "unease", "egoistic"],
           },
           {
-            point: "Contrasts easy-escape behaviour: personal distress leads to walking away/escaping (18%), whereas empathic concern still produces helping (82%)",
-            keywords: ["walk away", "leave", "leaving", "18%", "82%", "stay"],
+            point: "Contrasts easy-escape behaviour: personal distress leads to walking away/escaping (18%), whereas empathic concern still produces helping (91%)",
+            keywords: ["walk away", "leave", "leaving", "18%", "91%", "stay"],
           },
         ],
         commonError:
@@ -417,11 +417,11 @@ export const morePapers: Paper[] = [
           "Explain how **Cialdini et al.'s (1987) Negative-State Relief Model** challenges **Batson et al.'s (1981)** conclusion from the 'Elaine' electric-shock experiment, and identify **one** methodological limitation of Batson's experiment itself. [4 marks]",
         marks: 4,
         modelAnswer:
-          "Batson et al. (1981) concluded that because 82% of high-empathy observers volunteered to take Elaine's shocks even in the easy-escape condition, their motivation must be genuinely altruistic. Cialdini et al. (1987) challenged this via the Negative-State Relief Model, arguing that perspective-taking induces personal sadness rather than purely unselfish care. Because walking out the laboratory door does not erase that sad mood from memory, staying to help Elaine is still an egoistic mood-repair strategy designed to make the observer feel better. Methodologically, Batson et al.'s (1981) experiment suffered from low ecological validity and gender/population bias: female university undergraduates responding to artificial laboratory shocks may not generalise to men or real-world public emergencies (plus ethical deception and distress).",
+          "Batson et al. (1981) concluded that because 91% of high-empathy observers volunteered to take Elaine's shocks even in the easy-escape condition, their motivation must be genuinely altruistic. Cialdini et al. (1987) challenged this via the Negative-State Relief Model, arguing that perspective-taking induces personal sadness rather than purely unselfish care. Because walking out the laboratory door does not erase that sad mood from memory, staying to help Elaine is still an egoistic mood-repair strategy designed to make the observer feel better. Methodologically, Batson et al.'s (1981) experiment suffered from low ecological validity and gender/population bias: female university undergraduates responding to artificial laboratory shocks may not generalise to men or real-world public emergencies (plus ethical deception and distress).",
         markScheme: [
           {
-            point: "Summarises Batson's altruistic claim (high-empathy observers stayed to take Elaine's shocks at 82% despite easy escape)",
-            keywords: ["82%", "easy-escape", "easy escape", "altruistic", "volunteered"],
+            point: "Summarises Batson's altruistic claim (high-empathy observers stayed to take Elaine's shocks at 91% despite easy escape)",
+            keywords: ["91%", "easy-escape", "easy escape", "altruistic", "volunteered"],
           },
           {
             point: "Explains Cialdini's core mechanism: high empathy creates personal sadness that persists even if the bystander physically leaves",
@@ -489,7 +489,7 @@ export const morePapers: Paper[] = [
           "Outline **Bandura's (1977)** four mediational cognitive processes of **Social Learning Theory** in their correct sequence, and cite **two** empirical studies showing how **role-model imitation** and **reinforcement** increase prosocial helping. [4 marks]",
         marks: 4,
         modelAnswer:
-          "In Bandura's (1977) Social Learning Theory, acquiring a helpful behaviour passes through four sequential cognitive mediational steps: (1) Attention — noticing a prosocial role model's act; (2) Retention — encoding and storing the helping script in memory; (3) Motor reproduction — possessing the physical/practical ability to perform the behaviour; and (4) Motivation — expecting direct or vicarious reinforcement for helping. Empirical support for role-model imitation comes from Bryan & Test (1967), who found Los Angeles motorists were ~50% more likely to stop for a woman with a flat tyre after passing a helpful model changing another tyre 400 metres earlier (and shoppers donated more to a Salvation Army kettle after seeing a confederate donate). For reinforcement and durable modelling, Moss & Page (1972) showed direct positive reinforcement (praise and gratitude) strengthens subsequent helping, while Rushton & Teachman (1978) found children who watched a generous adult model donate tokens to 'Bobby' donated significantly more themselves even weeks later.",
+          "In Bandura's (1977) Social Learning Theory, acquiring a helpful behaviour passes through four sequential cognitive mediational steps: (1) Attention — noticing a prosocial role model's act; (2) Retention — encoding and storing the helping script in memory; (3) Motor reproduction — possessing the physical/practical ability to perform the behaviour; and (4) Motivation — expecting direct or vicarious reinforcement for helping. Empirical support for role-model imitation comes from Bryan & Test (1967), who found Los Angeles motorists were ~65% more likely to stop for a woman with a flat tyre after passing a helpful model changing another tyre 400 metres earlier (and shoppers donated more to a Salvation Army kettle after seeing a confederate donate). For reinforcement and durable modelling, Moss & Page (1972) showed direct positive reinforcement (praise and gratitude) strengthens subsequent helping, while Rushton & Teachman (1978) found children who watched a generous adult model donate tokens to 'Bobby' donated significantly more themselves even weeks later.",
         markScheme: [
           {
             point: "States all four mediational processes in exact sequence: Attention → Retention → Motor reproduction → Motivation",
@@ -500,7 +500,7 @@ export const morePapers: Paper[] = [
             keywords: ["script", "memory", "ability", "skill", "expecting"],
           },
           {
-            point: "Cites role-model imitation study accurately: Bryan & Test (1967) flat-tyre highway model (~50% increase, 400 m) and/or Salvation Army kettle",
+            point: "Cites role-model imitation study accurately: Bryan & Test (1967) flat-tyre highway model (~65% increase, 400 m) and/or Salvation Army kettle",
             keywords: ["bryan", "flat tyre", "flat tire", "400", "salvation army", "kettle"],
           },
           {
@@ -561,7 +561,7 @@ export const morePapers: Paper[] = [
           "Contrast **Hoffman's love withdrawal** with **inductive reasoning**, and explain what **Whiting & Whiting's (1975) Six Cultures Study** revealed about everyday childhood responsibilities and altruism. [3 marks]",
         marks: 3,
         modelAnswer:
-          "Hoffman's love withdrawal involves cold silence and refusing affection when a child misbehaves, which breeds high self-focused anxiety over losing parental approval rather than genuine empathy. By contrast, inductive reasoning calmly explains how the child's actions affected another person's feelings, nurturing perspective-taking, healthy empathy-based guilt, and intrinsic prosocial values. Cross-culturally, Whiting & Whiting's (1975) Six Cultures Study showed that children in rural Kenya, Mexico, and the Philippines — who routinely cared for younger siblings and performed vital household chores — acted altruistically on 90%–100% of observations, compared with only ~8% in individualistic middle-class US Orchard Town, demonstrating that guided everyday caregiving practice builds habitual altruism.",
+          "Hoffman's love withdrawal involves cold silence and refusing affection when a child misbehaves, which breeds high self-focused anxiety over losing parental approval rather than genuine empathy. By contrast, inductive reasoning calmly explains how the child's actions affected another person's feelings, nurturing perspective-taking, healthy empathy-based guilt, and intrinsic prosocial values. Cross-culturally, Whiting & Whiting's (1975) Six Cultures Study showed that children in rural Kenya, Mexico, and the Philippines — who routinely cared for younger siblings and performed vital household chores — scored high in altruism (100% of Kenyan children), compared with only 8% in individualistic middle-class US Orchard Town, demonstrating that guided everyday caregiving practice builds habitual altruism.",
         markScheme: [
           {
             point: "Explains love withdrawal accurately: cold silence / withholding affection breeds high anxiety rather than empathy",
@@ -572,8 +572,8 @@ export const morePapers: Paper[] = [
             keywords: ["feelings", "perspective-taking", "intrinsic", "internalised", "internalized", "guilt"],
           },
           {
-            point: "Explains Whiting & Whiting (1975): sibling care / family duties led to 90%–100% altruism in rural Kenya/Mexico/Philippines vs ~8% in US Orchard Town",
-            keywords: ["90%", "100%", "8%", "kenya", "mexico", "philippines", "orchard town", "siblings"],
+            point: "Explains Whiting & Whiting (1975): sibling care / family duties led to high altruism in rural Kenya (100%)/Mexico/Philippines vs 8% in US Orchard Town",
+            keywords: ["100%", "8%", "kenya", "mexico", "philippines", "orchard town", "siblings"],
           },
         ],
         commonError:
@@ -582,7 +582,7 @@ export const morePapers: Paper[] = [
         guideRef: "media-parental-influences",
         hints: [
           "Define love withdrawal precisely (cold silence / refusing affection → high anxiety) and contrast with inductive reasoning.",
-          "Quote Whiting & Whiting's exact rural vs US Orchard Town gap (90%–100% vs ~8%) and explain why (sibling care/household duties).",
+          "Quote Whiting & Whiting's exact rural vs US Orchard Town gap (100% in Kenya vs 8%) and explain why (sibling care/household duties).",
         ],
         strategy: "Contrast two Hoffman styles + link Whiting & Whiting data",
       },
@@ -629,11 +629,11 @@ export const morePapers: Paper[] = [
           "Evaluate the research methodology of **Prot et al. (2014)** by explaining **two methodological strengths** (covering both Study 1 and Study 2), **two methodological limitations**, and the statistical role played by **empathy** in their model. [5 marks]",
         marks: 5,
         modelAnswer:
-          "First, Study 1 achieved exceptional cross-cultural population validity by surveying 11,783 adolescents and young adults across seven diverse individualist and collectivist nations (Australia, China, Croatia, Germany, Japan, Romania, and the USA), showing the prosocial media link is not restricted to Western WEIRD samples. Second, Study 2's 3-wave longitudinal design tracking 3,034 Singaporean youths over 2 years established temporal direction by controlling for Wave 1 baseline helping, gender, violent game play, and parental involvement — refuting pure reverse causation (selection effect). Crucially, across both studies, trait empathy acted as a statistical mediator: prosocial media exposure increased empathy, which in turn drove higher prosocial helping. However, a key limitation is that both studies remained non-experimental surveys without random allocation to game conditions, so unmeasured third variables prevent strict causal proof. Additionally, relying on self-report questionnaires exposes media-use, empathy, and helping scores to social desirability bias and inaccurate recall.",
+          "First, Study 1 achieved exceptional cross-cultural population validity by surveying 2,202 adolescents and young adults across seven diverse individualist and collectivist nations (Australia, China, Croatia, Germany, Japan, Romania, and the USA), showing the prosocial media link is not restricted to Western WEIRD samples. Second, Study 2's 3-wave longitudinal design tracking 3,034 Singaporean youths over 2 years established temporal direction by controlling for Wave 1 baseline helping, gender, violent game play, and total video-game time — refuting pure reverse causation (selection effect). Crucially, across both studies, trait empathy acted as a statistical mediator: prosocial media exposure increased empathy, which in turn drove higher prosocial helping. However, a key limitation is that both studies remained non-experimental surveys without random allocation to game conditions, so unmeasured third variables prevent strict causal proof. Additionally, relying on self-report questionnaires exposes media-use, empathy, and helping scores to social desirability bias and inaccurate recall.",
         markScheme: [
           {
-            point: "Strength 1 (Study 1): huge cross-cultural population validity (11,783 youths across 7 Eastern & Western nations)",
-            keywords: ["11,783", "11783", "seven", "7", "cross-cultural", "population validity"],
+            point: "Strength 1 (Study 1): huge cross-cultural population validity (2,202 youths across 7 Eastern & Western nations)",
+            keywords: ["2,202", "2202", "seven", "7", "cross-cultural", "population validity"],
           },
           {
             point: "Strength 2 (Study 2): 3-wave 2-year Singapore longitudinal panel (3,034 youths) established temporal direction while controlling Wave 1 baseline helping/confounds",
@@ -669,7 +669,7 @@ export const morePapers: Paper[] = [
           "Evaluate **Latané & Darley's (1968)** intercom seizure experiment by explaining **one methodological strength**, **two methodological limitations** (ecological validity and population bias), and **two ethical considerations** (harm/deception and how the researchers mitigated it). [5 marks]",
         marks: 5,
         modelAnswer:
-          "A major methodological strength is high internal validity: playing an identical pre-recorded seizure tape inside isolated soundproof cubicles standardised the emergency across every participant and eliminated visual facial cues, cleanly isolating diffusion of responsibility from pluralistic ignorance. However, the study suffers from low ecological validity because hearing a disembodied recorded voice through headphones in a university cubicle lacks the visual reality and face-to-face urgency of witnessing a real collapse in public. It also exhibits population bias (androcentrism and ethnocentrism) because the sample consisted solely of male introductory psychology undergraduates at Columbia University, limiting generalisation to women, older adults, or non-Western cultures. Ethically, the experiment breached protection from harm and informed consent by deceiving students into believing a peer was having a life-threatening seizure, inducing acute distress such as trembling hands and sweaty palms. Nevertheless, the researchers partially mitigated this ethical harm by conducting a thorough post-experiment debriefing revealing the recording and ensuring every participant left reassured.",
+          "A major methodological strength is high internal validity: playing an identical pre-recorded seizure tape inside isolated soundproof cubicles standardised the emergency across every participant and eliminated visual facial cues, cleanly isolating diffusion of responsibility from pluralistic ignorance. However, the study suffers from low ecological validity because hearing a disembodied recorded voice through headphones in a university cubicle lacks the visual reality and face-to-face urgency of witnessing a real collapse in public. It also exhibits population bias (ethnocentrism) because the sample consisted solely of 72 introductory psychology undergraduates at New York University (59 female, 13 male), limiting generalisation to older adults, non-students, or non-Western cultures. Ethically, the experiment breached protection from harm and informed consent by deceiving students into believing a peer was having a life-threatening seizure, inducing acute distress such as trembling hands and sweaty palms. Nevertheless, the researchers partially mitigated this ethical harm by conducting a thorough post-experiment debriefing revealing the recording and ensuring every participant left reassured.",
         markScheme: [
           {
             point: "Strength: high internal validity from standardised pre-recorded tape and soundproof cubicles isolating diffusion of responsibility from visual cues/pluralistic ignorance",
@@ -680,8 +680,8 @@ export const morePapers: Paper[] = [
             keywords: ["disembodied", "headphones", "audio", "cubicle", "face-to-face", "artificial"],
           },
           {
-            point: "Limitation 2 (Population bias): male US introductory psychology students at Columbia University (androcentric/ethnocentric) limit generalisability",
-            keywords: ["male", "columbia", "androcentr", "ethnocentr", "undergraduates", "generalis"],
+            point: "Limitation 2 (Population bias): US introductory psychology students at a single New York university (ethnocentric/student sample) limit generalisability",
+            keywords: ["new york", "single university", "ethnocentr", "undergraduates", "generalis"],
           },
           {
             point: "Ethical issue: deception and acute psychological distress/harm (sweaty palms, trembling hands) thinking a classmate was dying",
@@ -698,7 +698,7 @@ export const morePapers: Paper[] = [
         guideRef: "bystander-apathy",
         hints: [
           "Link internal validity directly to the pre-recorded tape and isolated cubicles.",
-          "Link ecological validity to headphones/disembodied voice, and population bias to male Columbia psychology students.",
+          "Link ecological validity to headphones/disembodied voice, and population bias to New York University psychology students.",
           "Cover both the ethical breach (deception + distress) AND the mitigation (debriefing).",
         ],
         strategy: "1 linked strength + 2 linked limitations + 2 linked ethics",

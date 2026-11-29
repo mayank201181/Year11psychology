@@ -909,7 +909,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "First sort all 9 scores in ascending order: `6, 7, 9, 11, 12, 12, 12, 15, 18`. The middle (5th) score is **12** (median), and **12** appears three times — more than any other score (mode = 12). Picking `12` from the unsorted middle or `9` at index 4 unsorted is a classic trap!",
+          "First sort all 9 scores in ascending order: `6, 7, 9, 11, 12, 12, 12, 15, 18`. The middle (5th) score is **12** (median), and **12** appears three times — more than any other score (mode = 12). Picking `9` (the 4th score before sorting) or `11` (the 4th sorted score) instead of the 5th sorted score is a classic trap!",
         difficulty: "core",
         guideRef: "data-analysis-graphs",
         hints: [
@@ -1812,20 +1812,20 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "research-methods-m5-q05",
         question:
-          "In Ainsworth's Strange Situation, mothers and infants interact inside a specially arranged laboratory playroom while trained observers record attachment behaviours silently from behind a one-way mirror. How is this observation classified on **setting** and **awareness**?",
+          "In Ainsworth's Strange Situation, mothers who have agreed to take part interact with their infants inside a specially arranged laboratory playroom while trained observers record attachment behaviours silently from behind a one-way mirror. How is this observation classified on **setting** and **awareness**?",
         options: [
           "Naturalistic, overt observation",
           "Naturalistic, covert observation",
           "Controlled, overt observation",
           "Controlled, covert observation",
         ],
-        answerIndex: 3,
+        answerIndex: 2,
         explanation:
-          "A structured playroom engineered by researchers is a **controlled** observation (replicable, though less natural than home), and watching silently through a hidden one-way mirror is **covert** with respect to live observer visibility during the episode (curbing Hawthorne acting). Students commonly misclassify the Strange Situation as naturalistic simply because toys are present in the room.",
+          "A structured playroom set up by researchers is a **controlled** observation (replicable, though less natural than home). Because the mothers agreed to take part and knew they were being observed, it is **overt**. The one-way mirror only reduces how intrusive the observers are. Students commonly misclassify it as covert because the observers are hidden, or as naturalistic because toys are present.",
         difficulty: "warmup",
         guideRef: "non-experimental-methods",
-        hints: ["Check two dimensions: structured lab room (controlled vs naturalistic) and hidden behind a one-way mirror (covert vs overt)."],
-        strategy: "Structured playroom = controlled; one-way mirror = covert",
+        hints: ["Check two dimensions: structured lab room (controlled vs naturalistic), and whether the people being watched KNOW they are being observed (overt vs covert). A hidden observer is not the same as a covert observation."],
+        strategy: "Structured playroom = controlled; consenting participants = overt",
       },
       {
         kind: "mcq",
