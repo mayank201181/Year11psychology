@@ -9,7 +9,7 @@ const nunito = Nunito({ subsets: ["latin"], variable: "--font-nunito", display: 
 
 export const metadata: Metadata = {
   title: { default: "Year 11 IGCSE Psychology (0266)", template: "%s · Year 11 IGCSE Psychology (0266)" },
-  description: "Cambridge IGCSE Psychology (0266) interactive study guide, mark-scheme traps, explorables, procedural drills, mock exams and narrated sitcoms for Vanishree.",
+  description: "Cambridge IGCSE Psychology (0266) interactive study guide, mark-scheme traps, explorables, procedural drills, mock exams and narrated sitcoms.",
   applicationName: "IGCSE Psychology (0266)",
   appleWebApp: { capable: true, statusBarStyle: "default", title: "Y11 Psychology" },
   formatDetection: { telephone: false },

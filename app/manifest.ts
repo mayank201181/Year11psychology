@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-// Web app manifest: makes Vanishree's Year 11 IGCSE Psychology Lab installable ("Add to Home Screen").
+// Web app manifest: makes the Year 11 IGCSE Psychology Lab installable ("Add to Home Screen").
 export default function manifest(): MetadataRoute.Manifest {
   return {
     id: "/",

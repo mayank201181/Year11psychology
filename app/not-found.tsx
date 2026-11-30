@@ -7,7 +7,7 @@ export default function NotFound() {
         🧠
       </div>
       <h1 className="mt-2 text-2xl font-extrabold">We couldn&apos;t find that page</h1>
-      <p className="mt-2 text-ink-2">It may have moved in Vanishree&apos;s Year 11 IGCSE Psychology Lab.</p>
+      <p className="mt-2 text-ink-2">It may have moved in your Year 11 IGCSE Psychology Lab.</p>
       <Link href="/" className="btn btn-primary mt-6">
         Back to IGCSE Psychology (0266)
       </Link>

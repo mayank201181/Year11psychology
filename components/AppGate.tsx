@@ -7,12 +7,16 @@ import { AuthGate } from "./AuthGate";
 import { ProfilePicker } from "./ProfilePicker";
 import { SiteHeader, MobileNav } from "./SiteHeader";
 import { ErrorBoundary } from "./ErrorBoundary";
+import { NameGate, useVisitorName } from "./NameGate";
+
+/** Repo name, reported with the visit log. */
+const APP_NAME = "Year11psychology";
 
 function Loading() {
   return (
     <div className="flex min-h-[60vh] flex-col items-center justify-center gap-3 text-ink-2" role="status">
       <div className="h-10 w-10 animate-spin rounded-full border-4 border-brand-soft border-t-brand" aria-hidden />
-      <span>Opening Vanishree&apos;s Psychology Lab…</span>
+      <span>Opening your Psychology Lab…</span>
     </div>
   );
 }
@@ -45,6 +49,7 @@ function LoadError() {
 
 export function AppGate({ children }: { children: ReactNode }) {
   const { status, startGuest } = useStore();
+  const who = useVisitorName();
   const path = usePathname();
   // The parent dashboard works without choosing a learner (it has its own PIN gate).
   const parentRoute = path?.startsWith("/parent");
@@ -55,7 +60,14 @@ export function AppGate({ children }: { children: ReactNode }) {
   else body = children;
   const showChrome = status === "ready" || status === "anon" || (status === "no-profile" && parentRoute);
   return (
-    <>
+    <NameGate
+      app={APP_NAME}
+      fallback={
+        <main className="mx-auto w-full max-w-5xl px-4 pt-4 pb-12">
+          <Loading />
+        </main>
+      }
+    >
       {showChrome ? (
         <ErrorBoundary silent>
           <SiteHeader />
@@ -68,7 +80,7 @@ export function AppGate({ children }: { children: ReactNode }) {
             <div className="mb-2 flex items-center justify-between">
               <span className="text-xs font-bold uppercase tracking-wider text-ink-2">Optional Cloud Sync</span>
               <button type="button" className="btn btn-ghost text-sm" onClick={startGuest}>
-                ✕ Keep studying locally as Vanishree
+                ✕ Keep studying locally{who ? ` as ${who}` : ""}
               </button>
             </div>
             <AuthGate />
@@ -80,6 +92,6 @@ export function AppGate({ children }: { children: ReactNode }) {
           <MobileNav />
         </ErrorBoundary>
       ) : null}
-    </>
+    </NameGate>
   );
 }

@@ -138,7 +138,7 @@ export function ProgressView({ summaries }: { summaries: TopicSummary[] }) {
     return { bars, minutes, activeDays };
   }, [a.days]);
 
-  const name = activeProfile?.name ?? "Vanishree";
+  const name = activeProfile?.name ?? "";
   // streak.count only resets on the next activity, so check it is still alive.
   const streakLast = data.streak.last;
   const currentStreak = streakLast === todayISO() || streakLast === addDaysISO(-1) ? data.streak.count : 0;
