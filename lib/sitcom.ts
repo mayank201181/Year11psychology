@@ -59,7 +59,7 @@ export const SITCOM_EPISODES: SitcomEpisode[] = [
     "topicShort": "Motivation & Needs",
     "title": "Tokens Of Affection",
     "logline": "Dad launches a household 'Gold Star Token Economy' paying Vani fifty cents per chore and study page, accidentally triggering the overjustification effect. Dr. Synapse, Vani, and Examiner Chen unpack Boniecki and Moore, Maslow's pyramid, Self-Determination Theory and Calvo, Hull's drive-reduction, Merchant's nostalgic ads, and SMART goals.",
-    "durationSec": 464,
+    "durationSec": 469,
     "src": "/videos/motivation-and-needs.mp4",
     "poster": "/videos/posters/motivation-and-needs.jpg"
   },
@@ -69,7 +69,7 @@ export const SITCOM_EPISODES: SitcomEpisode[] = [
     "topicShort": "Language Development",
     "title": "Wugs In The Hawker Centre",
     "logline": "Dad babysits toddler cousin Aarav at Uncle Hock's hawker stall and panics when the child shouts 'two foots goed fast!', while Vani celebrates textbook grammatical overregularisation. Dr. Synapse, Vani, and Examiner Chen unpack language stages, Berko's wug test, Chomsky and Senghas, Skinner and Goldstein, Piaget, Hewitt, Bruner's LASS, and Hockett's animal features.",
-    "durationSec": 452,
+    "durationSec": 450,
     "src": "/videos/language-development.mp4",
     "poster": "/videos/posters/language-development.jpg"
   },
