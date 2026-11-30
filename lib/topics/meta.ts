@@ -180,7 +180,7 @@ export const TOPIC_META: TopicMeta[] = [
       {
         id: "gregory-constructivist",
         heading: "Gregory's Constructivist Theory of Perception (Top-Down)",
-        covers: "Conceptually driven top-down processing: perception as active hypothesis testing using stored schemas and past experience; misplaced size-constancy scaling in Müller-Lyer & Ponzo illusions; Haber & Levin (2001) object familiarity and distance perception.",
+        covers: "Conceptually driven top-down processing: perception as active hypothesis testing using stored schemas and past experience; misplaced size-constancy scaling in Müller-Lyer & Ponzo illusions; Haber & Levin (2001) object familiarity and size perception.",
       },
       {
         id: "perceptual-set-culture",

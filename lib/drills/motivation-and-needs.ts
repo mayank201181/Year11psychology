@@ -535,8 +535,8 @@ export const drills: Drill[] = [
           {
             accept: ["nostalgia", "nostalgic motivation", "psychodynamic", "personal nostalgia"],
             trap: "incentive",
-            stem: `donates generously after a charity poster showing 1990s family board games awakens warm childhood memories (**Merchant et al. 2013**)`,
-            exp: "Warm longing for an idealised personal past buffering negative thoughts and lifting empathy/giving is **nostalgia** (Merchant et al. 2013).",
+            stem: `buys a board-game brand after its print advert showing 1990s family game nights awakens warm childhood memories (**Merchant et al. 2013**)`,
+            exp: "Warm longing for an idealised personal past, evoked by an advert and lifting brand attitudes and purchase intentions, is **nostalgia** (Merchant et al. 2013).",
           },
         ] as const;
 

@@ -288,7 +288,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "visual-perception-m1-q14",
         question:
-          "A white school shirt reflects warm orange-heavy wavelengths under tungsten bedroom bulbs at 7 a.m. and cool blue-heavy wavelengths in outdoor shade at noon — yet Vanishree perceives the shirt as **white** in both places. This illustrates:",
+          "A white school shirt reflects warm orange-heavy wavelengths under tungsten bedroom bulbs at 7 a.m. and cool blue-heavy wavelengths in outdoor shade at noon — yet a student perceives the shirt as **white** in both places. This illustrates:",
         options: [
           "Retinal disparity",
           "Colour constancy",
@@ -598,7 +598,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "visual-perception-m2-q08",
         question:
-          "In **Haber & Levin's (2001)** outdoor field experiments, participants judged the sizes (`n = 109`) and distances up to 100 m (`n = 9`) of **45 real objects** split into three categories. Which category yielded the **highest accuracy and lowest variability**?",
+          "In **Haber & Levin's (2001)** Experiment 2, 9 participants judged the sizes of **45 real objects** staked across an open field and split into three categories. Which category yielded the **highest size accuracy and lowest variability**?",
         options: [
           "15 unfamiliar black geometric cardboard cut-outs (circles, triangles, rectangles)",
           "15 familiar variant-sized objects (such as Christmas trees and teddy bears)",
@@ -607,7 +607,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Haber & Levin (2001) found that familiar invariant-sized objects (whose real size is tightly stored in long-term memory schemas) produced the most accurate size estimates (even from memory alone!) and significantly more accurate distance estimates than unfamiliar cut-outs.",
+          "Haber & Levin (2001) found that familiar invariant-sized objects (whose real size is tightly stored in long-term memory schemas) produced the most accurate size estimates (just as accurate as estimates made from memory alone!), whereas unfamiliar cut-outs of unknown size were judged much less accurately.",
         difficulty: "core",
         guideRef: "gregory-constructivist",
         hints: [
@@ -914,17 +914,17 @@ export const mcqPapers: Paper[] = [
         options: [
           "50% of letter-primed participants and 50% of number-primed participants reported 'B', showing prior context had no measurable effect on ambiguous symbols.",
           "92% of both letter-primed and number-primed participants reported '13', showing numerical schemas override alphabetical context regardless of priming.",
-          "92% of letter-primed participants reported '13' (drawing the gap wider), whereas 83% of number-primed participants reported 'B' (drawing the gap closed).",
-          "83% of letter-primed participants reported 'B' (drawing the gap closed), whereas 92% of number-primed participants reported '13' (drawing the gap wider).",
+          "83% of letter-primed participants reported '13' (drawing the gap wider), whereas 92% of number-primed participants reported 'B' (drawing the gap closed).",
+          "92% of letter-primed participants reported 'B' (drawing the gap closed), whereas 83% of number-primed participants reported '13' (drawing the gap wider).",
         ],
         answerIndex: 3,
         explanation:
-          "Expectation induced by preceding letters led 83% to assimilate the ambiguous shape into 'B', whereas preceding numbers led 92% to perceive '13' — even distorting their reproduction drawings to match their expectation!",
+          "At the briefest exposure, expectation induced by preceding letters led 92% to assimilate the ambiguous shape into 'B', whereas preceding numbers led 83% to perceive '13' — even distorting their reproduction drawings to match their expectation!",
         difficulty: "core",
         guideRef: "perceptual-set-culture",
         hints: [
           "Match letter priming → 'B' and number priming → '13'.",
-          "Check the high percentages: 83% and 92%!",
+          "Check the high percentages: 92% ('B') and 83% ('13')!",
         ],
         strategy: "Match prime direction to exact %",
       },
@@ -932,7 +932,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "visual-perception-m3-q03",
         question:
-          "In **Gilchrist & Nesberg's (1952)** motivation study, **26 students who fasted for 20 hours** adjusted dimmed projector slides of meals (steak, fried chicken) **brighter** than the original slide compared with 20 fed controls. Why did setting the projector *brighter* show food looked *brighter* to hungry participants?",
+          "In **Gilchrist & Nesberg's (1952)** motivation study, **hungry students who had fasted for 20 hours** set projector slides of meals (steak, fried chicken) **brighter** than the original slide, while fed controls stayed accurate. Why did setting the projector *brighter* show food looked *brighter* to hungry participants?",
         options: [
           "Because hunger heightened perceptual salience so the original food slide was perceived and remembered as extra bright, requiring more physical projector light to match that remembered brightness.",
           "Because fasting for 20 hours dilated their pupils and hypersensitised retinal rods to all light, causing every slide—both food and non-food—to look painfully dazzling.",
@@ -985,7 +985,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Segall et al. (1966) showed across 15 societies that habitual exposure to rectangular ('carpentered') architecture builds learned top-down 3D-corner schemas that trigger misplaced size-constancy scaling on 2D fin drawings.",
+          "Segall et al. (1966) showed across 17 societies that habitual exposure to rectangular ('carpentered') architecture builds learned top-down 3D-corner schemas that trigger misplaced size-constancy scaling on 2D fin drawings.",
         difficulty: "core",
         guideRef: "perceptual-set-culture",
         hints: [
@@ -1019,23 +1019,23 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "visual-perception-m3-q07",
         question:
-          "What was the **developmental trajectory** discovered by **Bremner et al. (2016)** across ages **3 to 10 years and adulthood** in the UK versus rural Namibia?",
+          "What was the **developmental trajectory** discovered by **Bremner et al. (2016)** across ages **3 to 17 years and adulthood** in the UK versus rural Namibia?",
         options: [
-          "At ages 3–4, both UK and rural Himba children showed low susceptibility; with age, UK participants grew strongly susceptible (global processing), while rural Himba stayed largely immune (local processing).",
-          "At ages 3–4, UK children already showed peak illusion susceptibility while rural Himba showed none; by adulthood, both groups converged to equally low error through visual maturation.",
-          "At ages 3–4, both UK and rural Himba children showed strong susceptibility; with age, UK adults outgrew the illusion through formal schooling, while rural Himba adults grew more susceptible.",
-          "At ages 3–4, rural Himba children showed stronger susceptibility than UK toddlers; across ages 5–10, both cultural groups maintained virtually identical high global-processing error into adulthood.",
+          "At ages 3–6, neither UK nor rural Himba children showed a significant illusion; with age, UK participants grew strongly susceptible (global processing), while rural Himba stayed far less susceptible (local processing).",
+          "At ages 3–6, UK children already showed peak illusion susceptibility while rural Himba showed none; by adulthood, both groups converged to equally low error through visual maturation.",
+          "At ages 3–6, both UK and rural Himba children showed strong susceptibility; with age, UK adults outgrew the illusion through formal schooling, while rural Himba adults grew more susceptible.",
+          "At ages 3–6, rural Himba children showed stronger susceptibility than UK children; across later childhood, both cultural groups maintained virtually identical high global-processing error into adulthood.",
         ],
         answerIndex: 0,
         explanation:
-          "Young toddlers (3–4 years) in both London and rural Namibia judged central circle size accurately with minimal context interference; strong Ebbinghaus susceptibility emerged across ages 5–10 only in urbanised UK participants learning global contextual integration.",
+          "The youngest children (3–6 years) in both the UK and rural Namibia judged central circle size accurately, with no significant illusion; a robust Ebbinghaus illusion emerged from 7–8 years in UK children learning global contextual integration, whereas traditional Himba showed none up to age 9–10 and only a much weaker one from 11–12.",
         difficulty: "core",
         guideRef: "perceptual-set-culture",
         hints: [
-          "Start at ages 3–4: did the two cultures start apart or start together?",
+          "Start at ages 3–6: did the two cultures start apart or start together?",
           "Which group stayed locally accurate into adulthood, and which group grew globally susceptible?",
         ],
-        strategy: "Trace developmental divergence from age 3–4",
+        strategy: "Trace developmental divergence from age 3–6",
       },
       {
         kind: "mcq",
@@ -1046,7 +1046,7 @@ export const mcqPapers: Paper[] = [
           "To prove a genetic origin for local processing: urban Namibians in Opuwo showed zero shift toward UK susceptibility, confirming a fixed Namibian origin rather than town environment drives the effect.",
           "To separate visual environment from Namibian origin: because urban Namibians from the same region showed significantly stronger illusion than rural Himba, town visual experience (and schooling) rather than a fixed origin drives global contextual processing.",
           "To test binocular depth perception under artificial lighting: Opuwo offered darkened laboratories with tachistoscopes that were unavailable in traditional rural compounds.",
-          "To act as a longitudinal follow-up group: the same rural Himba toddlers tested at ages 3–4 were relocated to Opuwo and retested ten years later to measure individual change.",
+          "To act as a longitudinal follow-up group: the same rural Himba children tested at ages 3–6 were relocated to Opuwo and retested ten years later to measure individual change.",
         ],
         answerIndex: 1,
         explanation:
@@ -1067,8 +1067,8 @@ export const mcqPapers: Paper[] = [
         options: [
           "Because the dependent variable was collected through unstructured interviews rather than objective quantitative accuracy scores.",
           "Because participants completed the Ebbinghaus circle task in outdoor village settings rather than a standardised laboratory room.",
-          "Because researchers cannot randomly allocate infants at birth to grow up as British Londoners versus rural Namibian Himba.",
-          "Because the study used a repeated-measures design in which every individual participant was tested in both London and Namibia.",
+          "Because researchers cannot randomly allocate infants at birth to grow up as British town-dwellers versus rural Namibian Himba.",
+          "Because the study used a repeated-measures design in which every individual participant was tested in both the UK and Namibia.",
         ],
         answerIndex: 2,
         explanation:
@@ -1195,14 +1195,14 @@ export const mcqPapers: Paper[] = [
         question:
           "Taken together, **Gibson & Walk (1960)**, **Haber & Levin (2001)**, and **Bremner et al. (2016)** support which overarching conclusion about human visual perception?",
         options: [
-          "Basic depth avoidance emerges early by locomotion onset (nature / bottom-up foundation), while object familiarity and cultural environments progressively tune size and distance perception across childhood (nurture / top-down).",
+          "Basic depth avoidance emerges early by locomotion onset (nature / bottom-up foundation), while object familiarity and cultural environments progressively tune size perception and context sensitivity across childhood (nurture / top-down).",
           "Visual perception is 100% innate and hard-wired at birth across all human societies, meaning neither familiarity with everyday objects nor urban versus rural visual environments alters size or depth judgements.",
           "Visual perception is 100% learned through formal schooling after age 10, meaning crawling human infants and newborn precocial animals possess zero depth perception until they acquire cultural schemas.",
           "Cultural experience dominates infancy while innate reflexes emerge in adulthood, causing traditional rural Himba adults to show much stronger Ebbinghaus illusion susceptibility than urban British adults.",
         ],
         answerIndex: 0,
         explanation:
-          "All three CIE 0266 core studies fit an interactionist developmental arc: Gibson & Walk demonstrates early biological readiness for cliff avoidance, Haber & Levin proves learned object schemas sharpen adult distance/size accuracy outdoors, and Bremner et al. shows cultural visual environments sculpt global vs local context sensitivity between age 4 and adulthood.",
+          "All three CIE 0266 core studies fit an interactionist developmental arc: Gibson & Walk demonstrates early biological readiness for cliff avoidance, Haber & Levin shows learned object schemas sharpen adult size accuracy outdoors, and Bremner et al. shows cultural visual environments sculpt global vs local context sensitivity between early childhood and adulthood.",
         difficulty: "challenge",
         guideRef: "perceptual-set-culture",
         hints: [
@@ -1237,7 +1237,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "visual-perception-m3-q17",
         question:
-          "In **Gilchrist & Nesberg's (1952)** fasting experiment, **20 normally fed control students** completed the exact same meal-slide brightness adjustments at 0 h, 6 h and 20 h alongside the 26 hungry volunteers. What methodological purpose did this control group serve?",
+          "In **Gilchrist & Nesberg's (1952)** fasting experiment, **a normally fed control group** completed the exact same meal-slide brightness adjustments at 0 h, 6 h and 20 h alongside the hungry volunteers. What methodological purpose did this control group serve?",
         options: [
           "To test whether drinking water alone without food increases retinal rod sensitivity across a 20-hour period.",
           "To measure whether fed students preferred viewing neutral landscapes rather than slides of steak and fried chicken.",
@@ -1246,12 +1246,12 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Because the 20 normally fed controls remained accurate across all three sessions (0 h, 6 h, 20 h) while the 26 fasting students turned slides progressively brighter, the control group ruled out practice, fatigue, or projector-drift confounds and isolated physiological hunger as the cause. A frequent trap is confusing Gilchrist & Nesberg's food-slide controls with McGinnies's GSR emotion study or thinking controls viewed non-food slides.",
+          "Because the normally fed controls remained accurate across all three sessions (0 h, 6 h, 20 h) while the fasting students turned slides progressively brighter, the control group ruled out practice, fatigue, or projector-drift confounds and isolated physiological hunger as the cause. A frequent trap is confusing Gilchrist & Nesberg's food-slide controls with McGinnies's GSR emotion study or thinking controls viewed non-food slides.",
         difficulty: "core",
         guideRef: "perceptual-set-culture",
         hints: [
-          "Ask what alternative explanation would exist if Gilchrist & Nesberg had tested *only* the 26 hungry students.",
-          "How did the steady accuracy of the 20 fed students prove hunger caused the brightness shift?",
+          "Ask what alternative explanation would exist if Gilchrist & Nesberg had tested *only* the hungry students.",
+          "How did the steady accuracy of the fed students prove hunger caused the brightness shift?",
         ],
         strategy: "Identify role of baseline control group",
       },
@@ -1262,13 +1262,13 @@ export const mcqPapers: Paper[] = [
           "In **McGinnies's (1949)** tachistoscope study of emotion and perceptual defence, how were the sample and word list structured?",
         options: [
           "16 students (8 male, 8 female) viewed 11 neutral words (e.g. apple, river) mixed with 7 taboo words (e.g. raped, whore) while GSR was recorded.",
-          "26 fasting students and 20 fed controls viewed 4 meal slides mixed with 15 unfamiliar geometric shapes while adjusting a brightness dial.",
+          "26 hungry and fed student volunteers viewed 4 meal slides mixed with 15 unfamiliar geometric shapes while adjusting a brightness dial.",
           "24 students split into two independent groups viewed either four capital letters or four two-digit numbers before drawing an ambiguous figure.",
           "36 infants and day-old chicks viewed 18 taboo words projected directly beneath clear safety glass while heart-rate electrodes recorded fear.",
         ],
         answerIndex: 0,
         explanation:
-          "McGinnies (1949) tested 16 university students (8 male, 8 female) on a mixed list of 11 neutral words (*apple, child, music, river*) and 7 emotionally taboo words (*raped, whore, bitch, belly*) at increasing exposure durations while electrodes recorded Galvanic Skin Response (GSR). Students commonly lose marks by mixing up sample sizes and stimuli across McGinnies (16 students; 11 neutral + 7 taboo), Bruner & Minturn (`n = 24`), and Gilchrist & Nesberg (`n = 26 + 20`).",
+          "McGinnies (1949) tested 16 university students (8 male, 8 female) on a mixed list of 11 neutral words (*apple, child, music, river*) and 7 emotionally taboo words (*raped, whore, bitch, belly*) at increasing exposure durations while electrodes recorded Galvanic Skin Response (GSR). Students commonly lose marks by mixing up sample sizes and stimuli across McGinnies (16 students; 11 neutral + 7 taboo), Bruner & Minturn (`n = 24`), and Gilchrist & Nesberg (`n = 26`).",
         difficulty: "core",
         guideRef: "perceptual-set-culture",
         hints: [
@@ -1306,20 +1306,20 @@ export const mcqPapers: Paper[] = [
           "A student claims: 'Bremner et al. (2016) proved that rural Namibian Himba people are born with genetically sharper eyes than British people.' Which pair of findings from **Bremner et al. (2016)** directly refutes this genetic claim?",
         options: [
           "Rural Himba adults showed much higher Ebbinghaus illusion error than UK adults, and UK toddlers refused to touch the screen.",
-          "Both UK and rural Himba 3–4-year-olds started with equally low illusion susceptibility, and urban Namibians from nearby Opuwo showed stronger illusion than rural Himba.",
+          "Neither UK nor rural Himba 3–6-year-olds showed a significant illusion, and urban Namibians from nearby Opuwo showed a stronger illusion than rural Himba.",
           "Day-old Namibian chicks crossed the shallow side 100% of the time, and urban UK adults judged unfamiliar cardboard shapes accurately at 100 metres.",
-          "Traditional rural Zulu villagers lived in circular huts with curved doors, and British students adjusted meal slides progressively dimmer after fasting.",
+          "Traditional rural Zulu villagers lived in circular huts with curved doors, and hungry students set meal slides progressively brighter after fasting.",
         ],
         answerIndex: 1,
         explanation:
-          "Two findings in Bremner et al. (2016) directly disprove a genetic explanation: (1) 3–4-year-olds in BOTH London and rural Namibia showed equally low Ebbinghaus error initially, and (2) urban Namibians from the nearby town of Opuwo were more susceptible than rural Himba — proving cultural and urban visual environment drives global vs local processing. A frequent exam trap is citing Segall et al.'s Zulu villagers instead of Bremner et al.'s actual findings.",
+          "Two findings in Bremner et al. (2016) directly disprove a genetic explanation: (1) 3–6-year-olds in BOTH the UK and rural Namibia showed no significant Ebbinghaus illusion, and (2) urban Namibians from the nearby town of Opuwo were more susceptible than rural Himba — proving cultural and urban visual environment drives global vs local processing. A frequent exam trap is citing Segall et al.'s Zulu villagers instead of Bremner et al.'s actual findings.",
         difficulty: "core",
         guideRef: "perceptual-set-culture",
         hints: [
-          "Check how BOTH cultural groups performed at ages **3–4** before years of urban vs rural exposure.",
+          "Check how BOTH cultural groups performed at ages **3–6** before years of urban vs rural exposure.",
           "Then check how urban Namibians living in nearby **Opuwo** town compared with rural Himba!",
         ],
-        strategy: "Use age 3–4 baseline + Opuwo town group to refute genetics",
+        strategy: "Use age 3–6 baseline + Opuwo town group to refute genetics",
       },
     ],
   },
@@ -2012,16 +2012,16 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "visual-perception-m5-q12",
         question:
-          "In **Haber & Levin's (2001)** Experiment 2, why did distance judgements for **unfamiliar black cardboard shapes** suffer the **largest errors** at long viewing ranges approaching **100 metres**?",
+          "In **Haber & Levin's (2001)** Experiment 2, why did size judgements for **unfamiliar cardboard shapes of unknown size** turn out **less accurate** than those for familiar invariant-sized objects, in a field where objects stood up to about **100 metres** away?",
         options: [
           "Because binocular convergence and retinal disparity grew overwhelmingly strong at 100 metres, distorting flat cardboard edges.",
           "Because flat black cardboard absorbed all sunlight so rods and cones could not transduce any light beyond 20 metres.",
           "Because binocular cues fail beyond ~10 metres, and without stored standard-size schemas for arbitrary cut-outs, participants lacked top-down familiar-size anchors.",
-          "Because unfamiliar shapes triggered perceptual defence, raising GSR arousal and blocking verbal distance estimates.",
+          "Because unfamiliar shapes triggered perceptual defence, raising GSR arousal and blocking verbal size estimates.",
         ],
         answerIndex: 2,
         explanation:
-          "At distances approaching 100 m, binocular cues (retinal disparity and convergence) are completely ineffective; for familiar invariant objects, stored size schemas combine with retinal image size to compute distance accurately, whereas arbitrary cardboard shapes have no known real-world size stored in memory! Students often misattribute far-range error to binocular cues getting *stronger* at 100 m when binocular cues actually fade beyond ~6–10 m.",
+          "At distances approaching 100 m, binocular cues (retinal disparity and convergence) are completely ineffective; for familiar invariant objects, stored size schemas supply the object's size directly, whereas arbitrary cardboard shapes have no known real-world size stored in memory, so their size must be worked out from uncertain distance cues! Students often misattribute far-range error to binocular cues getting *stronger* at 100 m when binocular cues actually fade beyond ~6–10 m.",
         difficulty: "core",
         guideRef: "gregory-constructivist",
         hints: [
@@ -2039,18 +2039,18 @@ export const mcqPapers: Paper[] = [
           "Experiment 1 tested 9 students indoors on Müller-Lyer illusions; Experiment 2 tested 109 infants outdoors on a visual cliff.",
           "Experiment 1 tested distance estimation up to 100 m (`n = 109`); Experiment 2 tested size estimation from memory alone (`n = 9`).",
           "Experiment 1 tested 45 rural Himba adults in Namibia; Experiment 2 tested 45 British undergraduates in London.",
-          "Experiment 1 tested size estimation near, far, and from memory alone (`n = 109`); Experiment 2 tested outdoor distance estimation up to 100 m (`n = 9`).",
+          "Experiment 1 tested size estimation from memory alone (`n = 109`); Experiment 2 tested outdoor size and distance estimation up to 100 m (`n = 9`).",
         ],
         answerIndex: 3,
         explanation:
-          "In Haber & Levin (2001), Experiment 1 (`n = 109` male US undergraduates) measured height/size estimates of all 45 objects viewed near, far, or from memory alone, while Experiment 2 (`n = 9` students) measured outdoor distance estimates up to 100 m under rich vs restricted depth cues. A common exam slip is swapping the sample sizes (`109` vs `9`) or tasks between the two experiments.",
+          "In Haber & Levin (2001), Experiment 1 (`n = 109` male US undergraduates) collected height/size estimates of 50 familiar objects from memory alone, without seeing them, while Experiment 2 (`n = 9` different students) collected size and distance estimates of 45 objects in an open field up to 100 m. A common exam slip is swapping the sample sizes (`109` vs `9`) or tasks between the two experiments.",
         difficulty: "core",
         guideRef: "gregory-constructivist",
         hints: [
-          "Remember the larger sample (`n = 109`) did **size** estimation in Experiment 1!",
-          "The much smaller sample (`n = 9`) did outdoor **distance** estimation up to 100 m in Experiment 2.",
+          "Remember the larger sample (`n = 109`) did **size** estimation from memory in Experiment 1!",
+          "The much smaller sample (`n = 9`) judged the 45 real objects **outdoors** up to 100 m in Experiment 2.",
         ],
-        strategy: "Lock Exp. 1 (size, 109) vs Exp. 2 (distance, 9)",
+        strategy: "Lock Exp. 1 (memory, 109) vs Exp. 2 (field, 9)",
       },
       {
         kind: "mcq",
@@ -2065,7 +2065,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Testing just nine male American undergraduates in Experiment 2 leaves distance accuracy averages vulnerable to individual anomalies and severely restricts generalisation to women, older adults, and non-Western populations. A common trap is confusing *population validity* (small/biased sample) with *ecological validity* (the 100 m grassy field setting remained highly ecologically valid!).",
+          "Testing just nine male American undergraduates in Experiment 2 leaves accuracy averages vulnerable to individual anomalies and severely restricts generalisation to women, older adults, and non-Western populations. A common trap is confusing *population validity* (small/biased sample) with *ecological validity* (the 100 m grassy field setting remained highly ecologically valid!).",
         difficulty: "challenge",
         guideRef: "gregory-constructivist",
         hints: [
@@ -2080,10 +2080,10 @@ export const mcqPapers: Paper[] = [
         question:
           "Which empirical finding poses the **strongest challenge** to **Gregory's purely nurture/constructivist view** that depth perception must be learned through past experience?",
         options: [
-          "In Bruner & Minturn (1955), 92% of number-primed adults perceived the broken figure `I3` as `13`.",
+          "In Bruner & Minturn (1955), 83% of number-primed adults perceived the broken figure `I3` as `13`.",
           "In Segall et al. (1966), urban Westerners showed much greater Müller-Lyer illusion error than rural Zulu villagers.",
           "In Gibson & Walk (1960), precocial chicks (<24 hours old) and 1-day-old goat kids showed 0% deep-side cliff crossings right after birth.",
-          "In Haber & Levin (2001), US students judged distances to familiar basketballs more accurately than to black cardboard shapes.",
+          "In Haber & Levin (2001), US students judged the sizes of familiar basketballs more accurately than those of unfamiliar cardboard shapes.",
         ],
         answerIndex: 2,
         explanation:
@@ -2268,7 +2268,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Participants did not merely label `I3` differently — their reproduced drawings physically assimilated the broken shape toward their category expectation, with 83% of letter-primed students closing the gap into `'B'` and 92% of number-primed students widening it into `'13'`. A common trap is reversing which group closed vs widened the gap.",
+          "Participants did not merely label `I3` differently — their reproduced drawings physically assimilated the broken shape toward their category expectation, with 92% of letter-primed students naming it `'B'` and 83% of number-primed students naming it `'13'` at the briefest exposure. A common trap is reversing which group closed vs widened the gap.",
         difficulty: "core",
         guideRef: "perceptual-set-culture",
         hints: [
@@ -2283,18 +2283,18 @@ export const mcqPapers: Paper[] = [
         question:
           "Which combined **ethical and methodological evaluation** accurately applies to **Gilchrist & Nesberg's (1952)** hunger study?",
         options: [
-          "Fasting for 20 hours risked mild physical discomfort/fatigue, and adjusting dimmer knobs on 15-second meal slides lacks mundane realism compared with real food choices.",
+          "Fasting for 20 hours risked mild physical discomfort/fatigue, and adjusting brightness dials on 15-second meal slides lacks mundane realism compared with real food choices.",
           "Fasting students were secretly starved without informed consent, and the study lacked any fed control group for baseline comparison.",
           "Testing 26 children aged 3–4 raised parental-consent issues, and using outdoor fields reduced internal control over lighting.",
           "Measuring GSR sweat responses invaded physiological privacy, and using taboo food names triggered social embarrassment.",
         ],
         answerIndex: 0,
         explanation:
-          "Although the 26 university students volunteered and drank water freely, 20 hours of food deprivation risked physical discomfort/fatigue, and judging projected colour slides of meals for 15 seconds via a brightness dial is an artificial task low in mundane realism. Traps include falsely claiming Gilchrist & Nesberg had no control group (they tested 20 fed controls!) or confusing it with McGinnies's GSR study.",
+          "Although the 26 university students volunteered and drank water freely, 20 hours of food deprivation risked physical discomfort/fatigue, and judging projected colour slides of meals for 15 seconds via a brightness dial is an artificial task low in mundane realism. Traps include falsely claiming Gilchrist & Nesberg had no control group (they tested a fed control group!) or confusing it with McGinnies's GSR study.",
         difficulty: "core",
         guideRef: "perceptual-set-culture",
         hints: [
-          "Check who volunteered (26 university students fasting 20 h with water) and what task they performed (dial-adjusting 15-second meal slides).",
+          "Check who volunteered (26 university student volunteers; the hungry group fasted 20 h with water) and what task they performed (dial-adjusting 15-second meal slides).",
           "Eliminate statements belonging to Bremner (children), McGinnies (GSR/taboo), or false claims of 'no control group'!",
         ],
         strategy: "Pair ethical discomfort with low mundane realism",
@@ -2305,19 +2305,19 @@ export const mcqPapers: Paper[] = [
         question:
           "In **Gilchrist & Nesberg (1952)**, participants adjusted the brightness of meal slides repeatedly at **0 h, 6 h and 20 h**. What pattern emerged across those three time points?",
         options: [
-          "Both the 26 fasting students and the 20 fed controls turned meal slides progressively brighter over the 20-hour period.",
+          "Both the fasting students and the fed controls turned meal slides progressively brighter over the 20-hour period.",
           "Hungry students adjusted slides dimmer at 0 hours and then returned to exact baseline accuracy by 20 hours.",
           "Fed control students dimmed the slides more strongly after eating lunch, while fasting students stayed completely accurate.",
           "While fed controls stayed accurate all day, fasting students adjusted meal slides progressively brighter as food deprivation increased toward 20 hours.",
         ],
         answerIndex: 3,
         explanation:
-          "As fasting lengthened across 0 h, 6 h and 20 h, food-deprived students turned the test projector progressively brighter (meaning food slides looked increasingly bright to their hungry perceptual systems), whereas the 20 normally fed controls remained accurate throughout. A classic trap is claiming hungry students turned the projector *dimmer*!",
+          "As fasting lengthened across 0 h, 6 h and 20 h, food-deprived students turned the test projector progressively brighter (meaning food slides looked increasingly bright to their hungry perceptual systems), whereas the normally fed controls remained accurate throughout. A classic trap is claiming hungry students turned the projector *dimmer*!",
         difficulty: "core",
         guideRef: "perceptual-set-culture",
         hints: [
           "Food *looked* brighter to hungry brains, so to match the remembered slide they turned the physical projector **brighter**!",
-          "Did this dimming effect grow stronger or fade as fasting reached 20 hours?",
+          "Did this brightening effect grow stronger or fade as fasting reached 20 hours?",
         ],
         strategy: "Track dose-response trend across 0 → 20 h fasting",
       },
@@ -2371,21 +2371,21 @@ export const mcqPapers: Paper[] = [
         question:
           "Across how many societies did **Segall, Campbell & Herskovits (1966)** investigate geometric illusion susceptibility to build the **Carpentered-World Hypothesis**?",
         options: [
-          "3 societies (London, rural Himba compounds, and Opuwo town)",
+          "3 societies (UK towns, rural Himba compounds, and Opuwo town)",
           "45 societies (15 urban, 15 suburban, and 15 nomadic)",
-          "15 societies (including Western urban dwellers and rural Zulu villagers in South Africa)",
+          "17 societies (including Western urban dwellers and rural Zulu villagers in South Africa)",
           "24 societies (12 Western industrial cities and 12 Pacific islands)",
         ],
         answerIndex: 2,
         explanation:
-          "Segall, Campbell & Herskovits (1966) gathered cross-cultural data across 15 societies worldwide, finding far stronger Müller-Lyer illusion error in Western urban populations than in rural South African Zulu villagers. A frequent exam slip is confusing Segall et al.'s 15 societies with Bremner et al.'s 3 groups (London, rural Himba, Opuwo) or Haber & Levin's 45 objects.",
+          "Segall, Campbell & Herskovits (1966) gathered cross-cultural data across 17 societies worldwide, finding far stronger Müller-Lyer illusion error in Western urban populations than in rural South African Zulu villagers. A frequent exam slip is confusing Segall et al.'s 17 societies with Bremner et al.'s 3 groups (UK, rural Himba, Opuwo) or Haber & Levin's 45 objects.",
         difficulty: "core",
         guideRef: "perceptual-set-culture",
         hints: [
           "Check the exact count in the guide's Carpentered-World section (Segall et al., 1966)!",
           "Do not confuse this with Bremner's 3 UK/Namibia groups or Haber & Levin's 45 objects.",
         ],
-        strategy: "Keep study numbers distinct (15 societies vs 3 groups vs 45 objects)",
+        strategy: "Keep study numbers distinct (17 societies vs 3 groups vs 45 objects)",
       },
       {
         kind: "mcq",
@@ -2435,21 +2435,21 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "visual-perception-m6-q11",
         question:
-          "In **Bremner et al. (2016)**, how did perceptual processing style diverge between ages **3–4** and ages **5–10+** in **London (UK)** compared with **rural Himba compounds (Namibia)**?",
+          "In **Bremner et al. (2016)**, how did perceptual processing style diverge between ages **3–6** and **later childhood** in the **UK** compared with **rural Himba compounds (Namibia)**?",
         options: [
           "UK children shifted from global contextual bias toward local detail accuracy, whereas rural Himba shifted from local toward global context.",
           "Both UK and rural Himba children began with severe global context error at age 3 and converged on local accuracy by age 10.",
-          "Both started locally accurate at ages 3–4; UK children shifted to global context processing (high error), while rural Himba stayed local.",
+          "Both started locally accurate at ages 3–6; UK children shifted to global context processing (high error), while rural Himba stayed local.",
           "Rural Himba toddlers showed strong global context bias at age 3, whereas UK toddlers showed zero Ebbinghaus distortion into adulthood.",
         ],
         answerIndex: 2,
         explanation:
-          "At ages 3–4, both British and rural Himba children judged central orange circles accurately using local processing; from ages 5–10 into adulthood, UK participants adopted a learned global/contextual style (making them strongly fooled by surrounding inducer rings), whereas rural Himba sustained local detail-focused processing (~half UK error or less). A frequent exam trap is reversing 'global' (UK) and 'local' (rural Himba).",
+          "At ages 3–6, both British and rural Himba children judged central orange circles accurately, with no significant illusion; from 7–8 years into adulthood, UK participants adopted a learned global/contextual style (making them strongly fooled by surrounding inducer rings), whereas rural Himba sustained local detail-focused processing (no illusion up to age 9–10, and a much weaker one than UK afterwards). A frequent exam trap is reversing 'global' (UK) and 'local' (rural Himba).",
         difficulty: "core",
         guideRef: "perceptual-set-culture",
         hints: [
           "Which processing style pays attention to the **surrounding rings** (global context) vs isolating the **central circle alone** (local detail)?",
-          "Start at age 3–4 (both low error!) and trace which group *grew* susceptible.",
+          "Start at age 3–6 (no significant illusion in either group!) and trace which group *grew* susceptible.",
         ],
         strategy: "Global = UK growth; Local = Rural Himba sustained",
       },
@@ -2457,11 +2457,11 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "visual-perception-m6-q12",
         question:
-          "Based on **Bremner et al.'s (2016)** findings across rural compounds, **Opuwo** town, and London, what is the **most accurate prediction** for a child who relocates from a rural non-carpentered village into a cluttered town during mid-childhood?",
+          "Based on **Bremner et al.'s (2016)** findings across rural compounds, **Opuwo** town, and UK towns, what is the **most accurate prediction** for a child who relocates from a rural non-carpentered village into a cluttered town during mid-childhood?",
         options: [
           "Her Ebbinghaus illusion susceptibility should rise toward an intermediate urban level as cluttered visual scenes foster global contextual processing.",
           "Her Ebbinghaus susceptibility will remain permanently locked at near zero because contextual size bias is genetically fixed at birth.",
-          "Her Ebbinghaus susceptibility will immediately exceed London adults' error while her binocular depth cues vanish indoors.",
+          "Her Ebbinghaus susceptibility will immediately exceed UK adults' error while her binocular depth cues vanish indoors.",
           "Her Ebbinghaus susceptibility will fall even lower because cluttered town scenery reinforces a strict local detail-focused style.",
         ],
         answerIndex: 0,
@@ -2470,7 +2470,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "perceptual-set-culture",
         hints: [
-          "Recall where **urban Namibians in Opuwo** scored compared with rural Himba and UK Londoners!",
+          "Recall where **urban Namibians in Opuwo** scored compared with rural Himba and UK participants!",
           "Does cluttered town living push perception toward **global context** (more fooled) or **local detail** (less fooled)?",
         ],
         strategy: "Apply Opuwo intermediate shift to a novel developmental prediction",
@@ -2479,12 +2479,12 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "visual-perception-m6-q13",
         question:
-          "Because **Bremner et al. (2016)** compared separate age groups (3–10-year-olds and adults) tested at one point in time rather than tracking the same infants for 15 years, which **developmental research limitation** applies?",
+          "Because **Bremner et al. (2016)** compared separate age groups (children from age 3 through the teenage years, and adults) tested at one point in time rather than tracking the same infants for 15 years, which **developmental research limitation** applies?",
         options: [
           "Severe longitudinal participant attrition over 15 years biased the surviving adult follow-up scores.",
           "Cohort effects — adults and toddlers may differ in generational town or screen exposure, not purely age maturation.",
           "Repeated-measures order and practice effects from retesting the same 3-year-olds annually until adulthood.",
-          "Random allocation failure because toddlers aged 3–4 could not be randomly assigned to become 10 years old.",
+          "Random allocation failure because children aged 3–6 could not be randomly assigned to become 10 years old.",
         ],
         answerIndex: 1,
         explanation:

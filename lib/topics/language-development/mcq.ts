@@ -237,16 +237,16 @@ export const mcqPapers: Paper[] = [
           "Controlled laboratory experiment using wireless headphones and a yoked control group to test whether silent contingent maternal smiles accelerate infant babbling",
           "Cross-cohort natural experiment comparing early-exposed and late-exposed deaf school children in Managua to track the spontaneous emergence of spatial sign grammar",
           "Quantitative laboratory picture-card test presenting cartoon nonsense creatures like 'wugs' to preschoolers to measure productive English plural and past-tense rules",
-          "Naturalistic qualitative case studies observing how young children's repetitive play action schemas (such as transporting and enveloping) scaffold conceptual language",
+          "Qualitative case studies of four nursery children, using observations plus parent and nursery-worker interviews, linking their schemas to the words they were learning",
         ],
         answerIndex: 3,
         explanation:
-          "**Hewitt (2022)** conducted rich **naturalistic qualitative case studies** in early childhood, documenting how toddlers' repetitive sensorimotor **action schemas** (transporting, trajectory, rotation, enveloping) underpin emerging relational words.",
+          "**Hewitt (2022)** reported **qualitative case studies** of four children in a nursery (Ethan, Robert, James and Annie), using observations plus interviews with each child's parents and nursery worker, and concluded that children actively build understanding as they **accommodate** new vocabulary into their **schemas** — supporting Piaget's cognitive theory.",
         difficulty: "core",
         guideRef: "piaget-bruner-cognitive",
         hints: [
           "Hewitt (2022) sits inside the Piagetian cognitive-schema section.",
-          "Match the method: qualitative early-years case studies of play schemas.",
+          "Match the method: qualitative case studies of four nursery children.",
         ],
         strategy: "Recall compulsory named study",
       },
@@ -504,7 +504,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "language-development-m2-q03",
         question:
-          "Why does a toddler's utterance *'Mummy isn't boy, he girl'* — followed by the mother smiling and replying *'That's right, darling!'* (**Brown & Hanlon, 1970**) — challenge **Skinner's Behaviourist Theory**?",
+          "Why does a toddler's utterance *'Mummy isn't boy, he a girl'* — followed by the mother smiling and replying *'That's right, darling!'* (**Brown & Hanlon, 1970**) — challenge **Skinner's Behaviourist Theory**?",
         options: [
           "It shows parents positively reinforce **factual truth** even when grammar is wrong, so operant reinforcement cannot explain how children eliminate grammatical errors",
           "It shows caregivers systematically punish every minor pronoun or syntax slip with scolding, leaving toddlers too anxious to attempt novel multi-word sentences",
@@ -513,11 +513,11 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "If operant reinforcement stamped in grammar, praising *'he girl'* with *'That's right!'* should **strengthen** ungrammatical speech! Because parents reinforce truth rather than syntax yet children still master syntax, Chomsky's **poverty of the stimulus** critique gains support.",
+          "If operant reinforcement stamped in grammar, praising *'he a girl'* with *'That's right!'* should **strengthen** ungrammatical speech! Because parents reinforce truth rather than syntax yet children still master syntax, Chomsky's **poverty of the stimulus** critique gains support.",
         difficulty: "challenge",
         guideRef: "learning-behaviourist",
         hints: [
-          "Look at what the mother rewarded: was 'he girl' grammatically right, or factually true?",
+          "Look at what the mother rewarded: was 'he a girl' grammatically right, or factually true?",
           "What would operant conditioning predict happens to an error when you praise it?",
         ],
         strategy: "Trace reinforcement contingency on grammar vs truth",
@@ -573,17 +573,17 @@ export const mcqPapers: Paper[] = [
           "In a nursery playroom, 20-month-old Amir spends twenty minutes wrapping toy cars inside silk scarves and peeking underneath while his key-worker narrates: *'Under the scarf… gone! Look, inside!'* Within days, Amir uses *'under'* and *'gone'* spontaneously. Which pair of theorists/studies **together** best explain Amir's rapid learning?",
         options: [
           "Skinner's operant conditioning shaping isolated phonemes + Goldstein, King & West (2003) on silent non-verbal maternal smiling",
-          "Piaget / Hewitt (2022) on enveloping action schemas building concepts + Bruner's LASS adult scaffolding mapping words onto play",
+          "Piaget / Hewitt (2022) on children's schemas building concepts + Bruner's LASS adult scaffolding mapping words onto play",
           "Chomsky's strict innate LAD activating grammar automatically + Senghas (1995) showing adult language models are unnecessary",
           "Hockett's semantic displacement for absent events + von Frisch (1967) on genetically fixed spatial foraging signals in hives",
         ],
         answerIndex: 1,
         explanation:
-          "Amir's repetitive wrapping play exemplifies an **enveloping/object-permanence schema** (**Piaget** & **Hewitt 2022**), while the practitioner's joint-attention narration provides **Bruner's LASS scaffolding** to attach relational vocabulary (*'under'*, *'gone'*) at the exact moment the concept is active!",
+          "Amir's repetitive wrapping play exemplifies an **enveloping/object-permanence schema** (**Piaget**; compare the nursery case studies of **Hewitt 2022**), while the practitioner's joint-attention narration provides **Bruner's LASS scaffolding** to attach relational vocabulary (*'under'*, *'gone'*) at the exact moment the concept is active!",
         difficulty: "core",
         guideRef: "piaget-bruner-cognitive",
         hints: [
-          "Identify the repetitive wrapping play first: enveloping action schema (Piaget / Hewitt 2022).",
+          "Identify the repetitive wrapping play first: a repeated action schema (Piaget / Hewitt 2022).",
           "Identify the adult's responsive play narration: Bruner's LASS scaffolding.",
         ],
         strategy: "Combine Piagetian schema + Brunerian LASS",
@@ -1262,7 +1262,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "language-development-m3-q17",
         question:
-          "In **Senghas's (1995)** study of Nicaraguan Sign Language, why did researchers ask signers across **Cohort 1** and **Cohort 2** to retell the **exact same *Canary Row* cartoon** on video?",
+          "In **Senghas's (1995)** study of Nicaraguan Sign Language, why did researchers ask signers across **Cohort 1** and **Cohort 2** to retell the **exact same 2-minute animated cartoon** on video?",
         options: [
           "Standardising the narrative stimulus controlled topic differences so spatial verb inflections could be compared reliably across cohorts and ages",
           "Showing an animated cartoon ensured deaf participants read Spanish subtitles aloud before producing homesign gestures",
@@ -1271,7 +1271,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Giving every participant the **same cartoon narrative (*Canary Row*)** standardised the story events and spatial motions being described, controlling extraneous topic differences so researchers could objectively compare **spatial verb inflections** across cohorts and entry ages. A common trap is thinking a standardised stimulus turns a **natural/quasi-experiment** into a randomly allocated lab experiment.",
+          "Giving every participant the **same 2-minute cartoon narrative** standardised the story events and spatial motions being described, controlling extraneous topic differences so researchers could objectively compare **spatial verb inflections** across cohorts and entry ages. A common trap is thinking a standardised stimulus turns a **natural/quasi-experiment** into a randomly allocated lab experiment.",
         difficulty: "core",
         guideRef: "chomsky-nativist-lad",
         hints: [
@@ -1621,7 +1621,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "language-development-m4-q13",
         question:
-          "In an early-years nursery (**Hewitt, 2022**), 19-month-old Zain spends fifteen minutes spinning pram wheels, rolling wooden spools, and turning saucepan lids while excitedly repeating *'round!'*. Which specific **sensorimotor action schema** is Zain enacting?",
+          "In an early-years nursery (**Hewitt, 2022** style observation), 19-month-old Zain spends fifteen minutes spinning pram wheels, rolling wooden spools, and turning saucepan lids while excitedly repeating *'round!'*. Which specific **sensorimotor action schema** is Zain enacting?",
         options: [
           "Rotation schema",
           "Transporting schema",
@@ -1630,13 +1630,13 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Spinning wheels, spools, and lids while mapping the relational word *'round'* exemplifies **Hewitt's (2022)** **rotation schema**. A common trap is confusing **rotation** (spinning/turning) with **transporting** (carrying items from place to place), **trajectory** (dropping/throwing paths), or **enveloping** (wrapping/covering objects).",
+          "Spinning wheels, spools, and lids while mapping the relational word *'round'* exemplifies a **rotation schema** — the kind of repeated play pattern that Piaget's theory (and nursery case studies such as **Hewitt, 2022**) links to children's emerging words. A common trap is confusing **rotation** (spinning/turning) with **transporting** (carrying items from place to place), **trajectory** (dropping/throwing paths), or **enveloping** (wrapping/covering objects).",
         difficulty: "warmup",
         guideRef: "piaget-bruner-cognitive",
         hints: [
-          "Match spinning wheels and the word 'round' to the exact circular motion schema named in Hewitt (2022).",
+          "Match spinning wheels and the word 'round' to the circular-motion play schema.",
         ],
-        strategy: "Match physical play pattern to Hewitt (2022) action schema",
+        strategy: "Match physical play pattern to its action schema",
       },
       {
         kind: "mcq",
@@ -2066,7 +2066,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "language-development-m5-q13",
         question:
-          "During nursery free play (**Hewitt, 2022**), 22-month-old Mia repeatedly loads wooden blocks into a wicker basket, carries them across the room to an empty tub, dumps them out, and walks back for more while her teacher narrates *'Carry… in the tub… all out!'*. Which **action schema** is Mia enacting?",
+          "During nursery free play (**Hewitt, 2022** style observation), 22-month-old Mia repeatedly loads wooden blocks into a wicker basket, carries them across the room to an empty tub, dumps them out, and walks back for more while her teacher narrates *'Carry… in the tub… all out!'*. Which **action schema** is Mia enacting?",
         options: [
           "Rotation schema",
           "Transporting schema",
@@ -2075,13 +2075,13 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Repeatedly carrying objects from one container or area to another (*blocks from basket to tub*) exemplifies **Hewitt's (2022)** **transporting schema**, providing embodied conceptual grounding for relational words like *'in'*, *'out'*, and *'more'*. A common trap is confusing **transporting** (moving items from place to place) with **enveloping** (wrapping/covering toys under cloths).",
+          "Repeatedly carrying objects from one container or area to another (*blocks from basket to tub*) exemplifies a **transporting schema** (compare the nursery case studies of **Hewitt, 2022**), providing embodied conceptual grounding for relational words like *'in'*, *'out'*, and *'more'*. A common trap is confusing **transporting** (moving items from place to place) with **enveloping** (wrapping/covering toys under cloths).",
         difficulty: "warmup",
         guideRef: "piaget-bruner-cognitive",
         hints: [
           "Think of the everyday word for moving cargo from one spot to another (like carrying blocks in a basket).",
         ],
-        strategy: "Match carrying-items play to Hewitt's transporting schema",
+        strategy: "Match carrying-items play to the transporting schema",
       },
       {
         kind: "mcq",
@@ -2511,7 +2511,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "language-development-m6-q13",
         question:
-          "What primary **type of data** did **Hewitt (2022)** collect during naturalistic early-years case studies of toddler play schemas, and what is its main strength?",
+          "What primary **type of data** did **Hewitt (2022)** collect during the case studies of four nursery children, and what is its main strength?",
         options: [
           "Quantitative reaction times in milliseconds; allows rapid calculation of inferential p-values across thousands of babies",
           "Quantitative spectrogram frequencies; isolates consonant-vowel transitions inside a soundproofed booth",
@@ -2520,11 +2520,11 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "**Hewitt (2022)** gathered rich **qualitative naturalistic case-study data** — detailed contextual narratives of toddlers enacting transporting, trajectory, rotation, and enveloping schemas alongside emerging relational words — excelling at **ecological validity** and developmental insight. A common trap is confusing Hewitt's qualitative case studies with **Goldstein et al.'s (2003)** quantitative lab spectrograms.",
+          "**Hewitt (2022)** gathered rich **qualitative naturalistic case-study data** — detailed observations of four children's talk and play (e.g. Ethan's *'my heaby!'*, Robert's *'more water'*), plus interviews with their parents and nursery workers — excelling at **ecological validity** and developmental insight. A common trap is confusing Hewitt's qualitative case studies with **Goldstein et al.'s (2003)** quantitative lab spectrograms.",
         difficulty: "warmup",
         guideRef: "piaget-bruner-cognitive",
         hints: [
-          "Recall how Hewitt (2022) observed toddlers in free play: rich words and play descriptions = qualitative or quantitative?",
+          "Recall how Hewitt (2022) observed four children in their nursery: rich descriptions of words and play = qualitative or quantitative?",
         ],
         strategy: "Match Hewitt (2022) to qualitative descriptive strength",
       },

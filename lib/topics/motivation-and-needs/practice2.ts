@@ -370,7 +370,7 @@ export const morePapers: Paper[] = [
           "Describe the **sample**, **A-B-A procedure**, and **quantitative results** of **Boniecki & Moore's (2003)** classroom token-economy study. [4 marks]",
         marks: 4,
         modelAnswer:
-          "Boniecki and Moore (2003) studied 63 undergraduate students enrolled in an introductory university psychology course across 11 class meetings using a single-group A-B-A reversal field design. A confederate seated at the back recorded how many students raised their hands and how quickly: Phase A1 (meetings 1–4) had no rewards; Phase B (meetings 5–8) awarded a wooden token worth 1 point of extra exam credit to the first student who raised a hand and answered; Phase A2 (meetings 9–11) removed tokens. During Phase B, directed participation more than doubled from roughly 48% to 98–100% (with spontaneous questions also rising), and mean response latency dropped sharply from about 4.4 seconds to 1.5 seconds. Once tokens ceased in Phase A2, participation returned to baseline levels, although the faster response latency persisted.",
+          "Boniecki and Moore (2003) studied 63 undergraduate students enrolled in an introductory university psychology course across 11 class meetings using a single-group A-B-A reversal field design. A confederate seated at the back recorded how many students raised their hands and how quickly: Phase A1 (meetings 1–4) had no rewards; Phase B (meetings 5–8) awarded a wooden token worth 1 point of extra exam credit to the first student who raised a hand and answered; Phase A2 (meetings 9–11) removed tokens. During Phase B, directed participation more than doubled compared with baseline (with spontaneous questions also rising), and students responded faster to the instructor's questions. Once tokens ceased in Phase A2, participation returned to baseline levels.",
         markScheme: [
           {
             point: "States accurate sample & duration (63 psychology undergraduates across 11 class meetings)",
@@ -381,20 +381,20 @@ export const morePapers: Paper[] = [
             keywords: ["a1", "phase b", "a2", "token", "extra", "credit", "first"],
           },
           {
-            point: "Reports quantitative Phase B surge (directed answers ~48% to ~98–100% / doubled AND latency ~4.4 s to ~1.5 s)",
-            keywords: ["48%", "98", "100%", "doubled", "4.4", "1.5", "latency"],
+            point: "Reports quantitative Phase B surge (directed participation more than doubled AND response latency fell)",
+            keywords: ["doubled", "more than double", "twice", "latency", "faster", "quicker"],
           },
           {
-            point: "Reports Phase A2 withdrawal finding (participation reverted to baseline; faster latency persisted)",
+            point: "Reports Phase A2 withdrawal finding (participation reverted to baseline)",
             keywords: ["baseline", "reverted", "returned", "dropped back", "ceased"],
           },
         ],
-        commonError: "Writing vaguely that 'students participated more with rewards' without citing 63 undergrads, wooden +1 credit tokens, ~48%→98–100%, ~4.4 s→1.5 s, and Phase A2 reversal.",
+        commonError: "Writing vaguely that 'students participated more with rewards' without citing 63 undergrads, wooden +1 credit tokens, the doubling of participation, faster responding, and the Phase A2 reversal.",
         difficulty: "core",
         guideRef: "intrinsic-extrinsic-reinforcement",
         hints: [
           "Include exact figures: `63` undergraduates, `11` class meetings (`4` baseline, `4` token, `3` withdrawal), wooden token = `+1` exam credit.",
-          "Report BOTH quantitative DVs (participation % AND response latency in seconds) across Phase B and Phase A2.",
+          "Report BOTH quantitative DVs (amount of participation AND response latency) across Phase B and Phase A2.",
         ],
         strategy: "Sample → A1/B/A2 Procedure → Exact % & Latency → Reversal",
       },

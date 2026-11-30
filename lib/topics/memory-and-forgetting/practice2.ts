@@ -169,7 +169,7 @@ export const morePapers: Paper[] = [
           "Describe the **procedure** and **findings** of **Craik & Tulving's (1975)** Levels of Processing study. [4 marks]",
         marks: 4,
         modelAnswer:
-          "In key laboratory trials, 24 university students viewed 60 target words flashed briefly for 200 ms each on a tachistoscope. Before every word, participants answered a Yes/No orienting question designed to trigger structural processing (capital letters), phonemic processing (rhyme with a word), or semantic processing (fitting meaningfully into a sentence), without knowing a memory test would follow (incidental learning). Afterwards, they completed an unexpected recognition test selecting the 60 targets from 180 words. Recognition rose sharply with processing depth — roughly 18% for structural, 57% for phonemic, and 81% (up to 96% on 'Yes' semantic trials) for semantic encoding.",
+          "In key laboratory trials, 24 university students viewed 60 target words flashed briefly for 200 ms each on a tachistoscope. Before every word, participants answered a Yes/No orienting question designed to trigger structural processing (capital letters), phonemic processing (rhyme with a word), or semantic processing (fitting meaningfully into a sentence), without knowing a memory test would follow (incidental learning). Afterwards, they completed an unexpected recognition test selecting the 60 targets from 180 words. Recognition rose sharply with processing depth — on 'Yes' trials roughly 15% for structural, 48% for phonemic, and 81% for semantic encoding.",
         markScheme: [
           {
             point: "States sample and presentation controls (24 university students, 60 words flashed for 200 ms on a tachistoscope)",
@@ -184,8 +184,8 @@ export const morePapers: Paper[] = [
             keywords: ["incidental", "unexpected", "recognition", "180"],
           },
           {
-            point: "Reports clear depth gradient findings (~18% structural, ~57% phonemic, ~81% / 96% semantic; Yes > No)",
-            keywords: ["18%", "57%", "81%", "96%", "yes"],
+            point: "Reports clear depth gradient findings (~15% structural, ~48% phonemic, ~81% semantic on 'Yes' trials; Yes > No)",
+            keywords: ["15%", "48%", "81%", "yes"],
           },
         ],
         commonError: "Writing that Craik & Tulving used a free-recall test rather than an unexpected 180-word recognition test, or omitting the 200 ms exposure and approximate percentages.",
@@ -193,7 +193,7 @@ export const morePapers: Paper[] = [
         guideRef: "working-memory-levels",
         hints: [
           "Include exact study details: `24` students, `60` words at `200 ms`, three Yes/No question types, and an unexpected `180`-word recognition test.",
-          "Quote the approximate recognition percentages (`18%`, `57%`, `81%` / up to `96%` for 'Yes' semantic).",
+          "Quote the approximate recognition percentages (`15%`, `48%`, `81%` on 'Yes' trials).",
         ],
       },
       {
@@ -505,7 +505,7 @@ export const morePapers: Paper[] = [
           "Describe the **clinical background**, **research methods**, and **key findings** of **Milner et al.'s (1968) / Scoville & Milner's (1957)** case study of patient **H.M.** [4 marks]",
         marks: 4,
         modelAnswer:
-          "In 1953 at age 27, Henry Molaison (H.M.) underwent an experimental bilateral medial temporal lobectomy removing ~8 cm of tissue — including two-thirds of both hippocampi and parts of his amygdala — to relieve severe epileptic seizures. Over 50+ years, researchers conducted a longitudinal clinical case study using methodological triangulation: IQ tests, digit-span tasks, the star mirror-drawing task (Milner, 1962), clinical interviews, observations, and later structural MRI and post-mortem brain histology. H.M. showed profound permanent anterograde amnesia for new declarative episodic and semantic memories alongside temporally graded retrograde amnesia for 1–11 years before surgery (keeping distant childhood memories). Crucially, his IQ rose from 104 to 118, undistracted STM stayed intact, and his errors dropped steeply across three days of mirror-drawing despite zero episodic recall of ever practising it.",
+          "In 1953 at age 27, Henry Molaison (H.M.) underwent an experimental bilateral medial temporal lobectomy removing ~8 cm of tissue — including two-thirds of both hippocampi and parts of his amygdala — to relieve severe epileptic seizures. Over 50+ years, researchers conducted a longitudinal clinical case study using methodological triangulation: IQ tests, digit-span tasks, the star mirror-drawing task (Milner, 1962), clinical interviews, observations, and later structural MRI and post-mortem brain histology. H.M. showed profound permanent anterograde amnesia for new declarative episodic and semantic memories alongside temporally graded retrograde amnesia for roughly the 1–2 years before surgery (keeping distant childhood memories). Crucially, his IQ rose from 104 to 118, undistracted STM stayed intact, and his errors dropped steeply across three days of mirror-drawing despite zero episodic recall of ever practising it.",
         markScheme: [
           {
             point: "States background: 1953 / age 27 bilateral medial temporal lobectomy removing ~2/3 of hippocampi for severe epilepsy",
@@ -516,8 +516,8 @@ export const morePapers: Paper[] = [
             keywords: ["longitudinal", "triangulation", "digit", "mirror", "mri", "interview"],
           },
           {
-            point: "Reports declarative deficits: profound anterograde amnesia + graded retrograde amnesia (1–11 years; childhood intact)",
-            keywords: ["anterograde", "retrograde", "1–11", "childhood", "declarative", "episodic"],
+            point: "Reports declarative deficits: profound anterograde amnesia + graded retrograde amnesia (roughly 1–2 years; childhood intact)",
+            keywords: ["anterograde", "retrograde", "1–2", "childhood", "declarative", "episodic"],
           },
           {
             point: "Reports preserved abilities: intact STM, IQ rose 104 → 118, and intact procedural motor learning on mirror-drawing",

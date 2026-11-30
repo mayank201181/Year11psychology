@@ -679,8 +679,8 @@ export const practice: TopicPractice = {
           ],
           traps: [
             {
-              spec: { type: "number", value: 82 },
-              feedback: "82% was the *high-empathy* easy-escape rate — give the *low-empathy* easy-escape percentage!",
+              spec: { type: "number", value: 91 },
+              feedback: "91% was the *high-empathy* easy-escape rate — give the *low-empathy* easy-escape percentage!",
             },
             {
               spec: { type: "number", value: 64 },

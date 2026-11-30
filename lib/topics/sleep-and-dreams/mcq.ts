@@ -1679,7 +1679,7 @@ export const mcqPapers: Paper[] = [
           "Rule out 100% (environment matters too) and rule out general baseline rates (`1–4%` adults, `10–15%` children).",
           "Roughly 60% of children develop somnambulism when *both* parents had a history of it (about 45% with one parent).",
         ],
-        strategy: "Distinguish adult rate (~1–4%), child rate (~10–15%), and two-parent risk (~45–60%)",
+        strategy: "Distinguish adult rate (~1–4%), child rate (~10–15%), and family risk (~45% one parent, ~60% both parents)",
       },
       {
         kind: "mcq",

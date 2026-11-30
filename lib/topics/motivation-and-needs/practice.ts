@@ -140,7 +140,7 @@ export const practice: TopicPractice = {
       difficulty: "core",
       guideRef: "self-determination-theory",
       hints: [
-        "Eliminate 4.4 s and 11 class meetings — those belong to Boniecki & Moore (2003).",
+        "Eliminate the seconds-long latency and the 11 class meetings — those belong to Boniecki & Moore (2003).",
         "How long is one youth football season cycle?",
       ],
     },
@@ -260,7 +260,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "motivation-and-needs-p1-q01",
           question:
-            "In **Boniecki & Moore (2003)**, mean response latency fell from **4.4 seconds** in Baseline A1 to **1.5 seconds** in Token Phase B. Calculate the **decrease** in response latency, in seconds.",
+            "In a classroom replication of **Boniecki & Moore (2003)**, mean response latency fell from **4.4 seconds** in Baseline A1 to **1.5 seconds** in Token Phase B. Calculate the **decrease** in response latency, in seconds.",
           answer: { type: "number", value: 2.9, tolerance: 0.01 },
           traps: [
             {

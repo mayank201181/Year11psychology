@@ -496,7 +496,7 @@ export const practice: TopicPractice = {
               keywords: ["independently", "encoding and retrieval", "cannot measure", "cannot easily be measured"],
             },
           ],
-          commonError: "Describing the 18%, 57%, 81% results again instead of giving genuine methodological and theoretical evaluation.",
+          commonError: "Describing the 15%, 48%, 81% results again instead of giving genuine methodological and theoretical evaluation.",
           difficulty: "challenge",
           guideRef: "working-memory-levels",
           hints: [
@@ -705,7 +705,7 @@ export const practice: TopicPractice = {
             "Compare **anterograde amnesia** and **retrograde amnesia**, and state which **both** patterns appeared in patient **H.M.** (`Milner et al., 1968`). [4 marks]",
           marks: 4,
           modelAnswer:
-            "Anterograde amnesia is the inability to consolidate new long-term declarative memories after brain damage occurs, whereas retrograde amnesia is the loss of pre-existing memories formed before the brain injury. Patient H.M. suffered profound, permanent anterograde amnesia for all new episodic and semantic events after his 1953 surgery, alongside mild temporally graded retrograde amnesia for events in the 1–11 years just before surgery while keeping his distant childhood memories.",
+            "Anterograde amnesia is the inability to consolidate new long-term declarative memories after brain damage occurs, whereas retrograde amnesia is the loss of pre-existing memories formed before the brain injury. Patient H.M. suffered profound, permanent anterograde amnesia for all new episodic and semantic events after his 1953 surgery, alongside mild temporally graded retrograde amnesia for events in roughly the 1–2 years just before surgery (later testing suggested up to ~11 years) while keeping his distant childhood memories.",
           markScheme: [
             {
               point: "Defines anterograde amnesia accurately (inability to form/consolidate new LTM after damage)",
@@ -901,7 +901,7 @@ export const practice: TopicPractice = {
         "'Structural models of memory (**Multi-Store** and **Working Memory**) are better at explaining everyday memory than **Craik & Tulving's Levels of Processing**.' Evaluate this claim using psychological evidence. [6 marks]",
       marks: 6,
       modelAnswer:
-        "Structural models have strong neuropsychological and experimental support: Murdock (1962) and patient H.M. confirm separate STM and LTM stores, while Baddeley & Hitch's Working Memory Model uses dual-task studies and patient K.F. to explain how we actively juggle verbal and visual tasks in everyday reading or driving. However, Multi-Store overemphasises passive rote repetition, which fails to explain why seeing everyday objects hundreds of times rarely guarantees recall. Levels of Processing (Craik & Tulving, 1975) better explains everyday study retention by showing deep semantic elaboration (~81% recognition) beats shallow structural repetition (~18%). Yet Levels of Processing suffers from circularity in defining 'depth' and ignores retrieval matching (Morris et al., 1977). Overall, Working Memory best captures live short-term processing, while Levels of Processing best explains what actually consolidates durably into LTM.",
+        "Structural models have strong neuropsychological and experimental support: Murdock (1962) and patient H.M. confirm separate STM and LTM stores, while Baddeley & Hitch's Working Memory Model uses dual-task studies and patient K.F. to explain how we actively juggle verbal and visual tasks in everyday reading or driving. However, Multi-Store overemphasises passive rote repetition, which fails to explain why seeing everyday objects hundreds of times rarely guarantees recall. Levels of Processing (Craik & Tulving, 1975) better explains everyday study retention by showing deep semantic elaboration (~81% recognition) beats shallow structural repetition (~15%). Yet Levels of Processing suffers from circularity in defining 'depth' and ignores retrieval matching (Morris et al., 1977). Overall, Working Memory best captures live short-term processing, while Levels of Processing best explains what actually consolidates durably into LTM.",
       markScheme: [
         {
           point: "Supports structural models with empirical/clinical evidence (Murdock 1962, H.M., K.F., or dual-task studies)",

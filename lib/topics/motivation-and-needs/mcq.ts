@@ -65,7 +65,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Boniecki & Moore (2003) tracked 63 undergraduates across an **A-B-A reversal field design** (Baseline A1 → Token Phase B → Withdrawal A2). Participation doubled and response latency fell during Phase B; participation then **reverted to baseline** in A2 once tokens stopped (although the faster responding persisted).",
+          "Boniecki & Moore (2003) tracked 63 undergraduates across an **A-B-A reversal field design** (Baseline A1 → Token Phase B → Withdrawal A2). Participation doubled and response latency fell during Phase B; participation then **reverted to baseline** in A2 once tokens stopped.",
         difficulty: "core",
         guideRef: "intrinsic-extrinsic-reinforcement",
         hints: [
@@ -1053,7 +1053,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Testing real adult donors/consumers rather than only young students strengthens **generalisability (population validity)** to the real consumers that adverts target, who earn incomes and hold decades of personal nostalgic memories.",
+          "Testing real adult consumers rather than only young students strengthens **generalisability (population validity)** to the real consumers that adverts target, who earn incomes and hold decades of personal nostalgic memories.",
         difficulty: "core",
         guideRef: "drive-incentive-psychodynamic",
         hints: [
@@ -1234,7 +1234,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "drive-incentive-psychodynamic",
         hints: [
           "Contrast conscious explicit planning (Locke & Latham) with emotional/unconscious past longing (Merchant et al.).",
-          "Check which theory uses SMART targets versus nostalgic charity imagery.",
+          "Check which theory uses SMART targets versus nostalgic advert imagery.",
         ],
         strategy: "Compare conscious vs unconscious approaches",
       },
@@ -1384,7 +1384,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "motivation-and-needs-m4-q02",
         question:
-          "In **Boniecki & Moore (2003)**, besides doubling directed participation (~48% to ~98–100%) and cutting response latency (~4.4 s to ~1.5 s), what happened to **non-directed spontaneous student questions** during Token Phase B?",
+          "In **Boniecki & Moore (2003)**, besides more than doubling directed participation and cutting response latency, what happened to **non-directed spontaneous student questions** during Token Phase B?",
         options: [
           "Non-directed spontaneous questions also rose during Phase B before returning toward baseline in Phase A2",
           "Non-directed spontaneous questions fell to zero because students only spoke when offered wooden tokens",
@@ -1767,7 +1767,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Calvo et al. (2010) found via path/regression analyses that thwarted **autonomy and relatedness** (competence did not significantly predict persistence) undermined **self-determined (intrinsic) motivation** and fuelled **external regulation and amotivation**, which in turn directly predicted **sport dropout** one season later. Be careful not to mix Calvo et al.'s SDT continuum pathway with Boniecki & Moore's 4.4 s latency data.",
+          "Calvo et al. (2010) found via path/regression analyses that thwarted **autonomy and relatedness** (competence did not significantly predict persistence) undermined **self-determined (intrinsic) motivation** and fuelled **external regulation and amotivation**, which in turn directly predicted **sport dropout** one season later. Be careful not to mix Calvo et al.'s SDT continuum pathway with Boniecki & Moore's hand-raising latency data.",
         difficulty: "core",
         guideRef: "self-determination-theory",
         hints: [

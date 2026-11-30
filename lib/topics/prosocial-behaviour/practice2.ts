@@ -693,7 +693,7 @@ export const morePapers: Paper[] = [
           },
         ],
         commonError:
-          "Writing generic phrases like 'low ecological validity' or 'bad ethics' without anchoring them to the headphone audio recording, male Columbia students, sweating/trembling distress, and post-experiment debriefing.",
+          "Writing generic phrases like 'low ecological validity' or 'bad ethics' without anchoring them to the headphone audio recording, the New York University student sample, sweating/trembling distress, and post-experiment debriefing.",
         difficulty: "challenge",
         guideRef: "bystander-apathy",
         hints: [

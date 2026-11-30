@@ -573,28 +573,28 @@ export const practice: TopicPractice = {
             "Outline how **Hewitt (2022)** investigated young children's **schemas** and explain how those findings support **Piaget's Cognitive Theory** of language. [3 marks]",
           marks: 3,
           modelAnswer:
-            "Hewitt conducted qualitative naturalistic case studies observing toddlers in early-years play settings as they enacted repetitive sensorimotor action schemas such as transporting items in baskets, rotation, or enveloping toys under cloths. Children physically explored and mastered these spatial/action concepts first before mapping relational words like 'inside', 'under' or 'more' onto them, especially when practitioners narrated their active play. This supports Piaget's core claim that sensorimotor cognitive schemas precede and provide the conceptual foundation for linguistic symbols.",
+            "Hewitt carried out qualitative case studies of four children in a nursery (Ethan, 1 year 11 months; Robert, 2 years 2 months; James, 3 years 8 months; Annie, 3 years 9 months), observing them on different days and interviewing each child's parents and nursery worker. The children's talk revealed their developing schemas: Ethan said 'my heaby!' after hearing 'heavy' (imperfect accommodation of a new word), Robert said 'more water' after his nursery worker asked 'more water?' and then refilled his containers, and James shouted 'first one to the gate is the winner' (schemas of movement and numerical order). This supports Piaget's claim that children actively build understanding and accommodate new vocabulary into their schemas, so language reflects cognitive development.",
           markScheme: [
             {
-              point: "Method: Naturalistic qualitative case studies of young children's play",
-              keywords: ["case studies", "case study", "naturalistic", "qualitative", "early-years"],
+              point: "Method: Qualitative case studies of four nursery children (observations plus parent and nursery-worker interviews)",
+              keywords: ["case studies", "case study", "four", "nursery", "observ", "interview", "qualitative"],
             },
             {
-              point: "Observations: Repetitive sensorimotor action schemas (transporting, enveloping, trajectory, rotation) mapped to relational words",
-              keywords: ["transporting", "enveloping", "rotation", "trajectory", "relational", "inside", "under"],
+              point: "Findings: gives at least one child's example showing a schema or the accommodation of new vocabulary (e.g. Ethan's 'my heaby', Robert's 'more water', James's race to the gate)",
+              keywords: ["ethan", "heaby", "robert", "more water", "james", "annie", "accommodat", "schema"],
             },
             {
-              point: "Link to Piaget: Demonstrates physical cognitive concept/schema construction precedes spoken language",
-              keywords: ["precedes", "before", "prerequisite", "foundation", "cognitive"],
+              point: "Link to Piaget: children actively build understanding (schemas) and accommodate new words into it, so language reflects cognitive development",
+              keywords: ["accommodat", "schema", "actively", "build", "foundation", "cognitive"],
             },
           ],
           difficulty: "core",
           guideRef: "piaget-bruner-cognitive",
           hints: [
-            "Name Hewitt's research method (qualitative naturalistic case studies) and give examples of play schemas (transporting, enveloping).",
-            "Connect 'action schema first → relational word second' directly to Piaget's claim that cognition precedes language.",
+            "Name Hewitt's research method (qualitative case studies of four nursery children, with observations and interviews) and give one child's example (e.g. Ethan's 'my heaby!').",
+            "Connect the examples to Piaget: children accommodate new words into the schemas they are actively building.",
           ],
-          strategy: "Method + Concrete schema examples → Link to Piaget",
+          strategy: "Method + One child's example → Link to Piaget",
         },
         {
           kind: "short",
@@ -934,7 +934,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "language-development-p2-q11",
           question:
-            "In **Hewitt (2022)**, what qualitative **research method** was used to study individual young children's repetitive play schemas (such as transporting and enveloping) in rich detail over time?",
+            "In **Hewitt (2022)**, what qualitative **research method** was used to study four individual nursery children in rich detail, through observations and interviews with their parents and nursery workers?",
           answer: {
             type: "text",
             accept: [
@@ -947,9 +947,9 @@ export const practice: TopicPractice = {
             ],
           },
           solution: [
-            "Hewitt (2022) used **in-depth naturalistic qualitative case studies** of young children's play schemas.",
+            "Hewitt (2022) used **in-depth qualitative case studies** of four nursery children.",
           ],
-          commonError: "Writing laboratory experiment instead of naturalistic qualitative case study (Hewitt, 2022 observed toddlers' everyday play).",
+          commonError: "Writing laboratory experiment instead of naturalistic qualitative case study (Hewitt, 2022 observed children's everyday talk and play in their nursery).",
           difficulty: "warmup",
           guideRef: "piaget-bruner-cognitive",
           hints: [
@@ -1208,15 +1208,15 @@ export const practice: TopicPractice = {
         "Contrast **Chomsky's Nativist Theory** and **Piaget's Cognitive Theory** on whether language is a **separate specialised module** or **dependent on general cognitive schemas**, citing **Hewitt (2022)** and **one** clinical/empirical counter-argument. [4 marks]",
       marks: 4,
       modelAnswer:
-        "Chomsky argues language is a domain-specific, biologically autonomous module (the LAD) operating largely independently of general intelligence, whereas Piaget argues language is domain-general and strictly subordinate to cognitive development — toddlers must build sensorimotor schemas first before naming concepts. Supporting Piaget, Hewitt's (2022) naturalistic case studies show toddlers enact physical transporting and enveloping schemas before mapping spatial words like 'inside' or 'gone' onto them. However, challenging strict Piagetian dependence, individuals with Williams syndrome exhibit fluent, complex grammatical syntax despite severe spatial and Piagetian conservation deficits, suggesting grammar is partially modular as Chomsky proposed.",
+        "Chomsky argues language is a domain-specific, biologically autonomous module (the LAD) operating largely independently of general intelligence, whereas Piaget argues language is domain-general and strictly subordinate to cognitive development — toddlers must build sensorimotor schemas first before naming concepts. Supporting Piaget, Hewitt's (2022) case studies of four nursery children show them accommodating new vocabulary into the schemas they are building — for example Ethan's 'my heaby!' after hearing 'heavy', and James's 'first one to the gate is the winner' reflecting schemas of movement and order. However, challenging strict Piagetian dependence, individuals with Williams syndrome exhibit fluent, complex grammatical syntax despite severe spatial and Piagetian conservation deficits, suggesting grammar is partially modular as Chomsky proposed.",
       markScheme: [
         {
           point: "Contrasts Chomsky's domain-specific autonomous LAD module vs Piaget's domain-general cognition-precedes-language view",
           keywords: ["module", "modular", "lad", "subordinate", "precedes", "domain"],
         },
         {
-          point: "Cites Hewitt (2022) play/action schemas (transporting/enveloping) supporting Piaget's schema-before-word sequence",
-          keywords: ["hewitt", "transporting", "enveloping", "action schemas", "case studies"],
+          point: "Cites Hewitt (2022) case studies (children accommodating new words into their schemas, e.g. Ethan's 'my heaby') supporting Piaget",
+          keywords: ["hewitt", "schema", "accommodat", "heaby", "case studies"],
         },
         {
           point: "Cites clinical dissociation (e.g. Williams syndrome fluent grammar despite low IQ/spatial cognition) challenging strict Piaget",
@@ -1231,7 +1231,7 @@ export const practice: TopicPractice = {
       guideRef: "piaget-bruner-cognitive",
       hints: [
         "Contrast 'isolated grammar module' (Chomsky) vs 'thought/schemas come first' (Piaget).",
-        "Support Piaget with Hewitt's (2022) transporting/enveloping schema case studies.",
+        "Support Piaget with Hewitt's (2022) case studies of four nursery children.",
         "Challenge strict Piaget with Williams syndrome (strong syntax despite low non-verbal IQ).",
       ],
       strategy: "Theoretical contrast → Hewitt support → Williams dissociation",

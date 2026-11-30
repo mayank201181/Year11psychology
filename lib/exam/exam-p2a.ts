@@ -108,21 +108,21 @@ export const paper: ExamPaper = {
       guideRef: "gregory-constructivist",
       difficulty: "core",
       question:
-        "How did **Haber & Levin (2001)** provide empirical support for **Gregory's top-down Constructivist Theory** when participants estimated distances to objects in an open field?",
+        "How did **Haber & Levin (2001)** provide empirical support for **Gregory's top-down Constructivist Theory** when participants estimated the sizes of objects in an open field?",
       options: [
-        "Participants estimated distances equally accurately for unfamiliar flat cardboard triangles and familiar everyday objects, showing prior size knowledge played no role outdoors",
-        "Participants estimated distances far more accurately for objects with familiar, invariant sizes (such as bottles and doors) than for unfamiliar cutouts or variable-sized items",
-        "Participants judged outdoor distances accurately only when walking forward to generate radial optic flow across the grass, failing completely whenever they stood stationary",
-        "Participants consistently underestimated distances to familiar objects like basketballs and bicycles because misplaced size-constancy scaling distorted real-world outdoor scenes",
+        "Participants estimated sizes equally accurately for unfamiliar flat cardboard triangles and familiar everyday objects, showing prior size knowledge played no role outdoors",
+        "Participants estimated sizes far more accurately for objects with familiar, invariant sizes (such as bicycles and doors) than for unfamiliar cutouts of unknown size",
+        "Participants judged outdoor sizes accurately only when walking forward to generate radial optic flow across the grass, failing completely whenever they stood stationary",
+        "Participants consistently underestimated the sizes of familiar objects like basketballs and bicycles because misplaced size-constancy scaling distorted real-world outdoor scenes",
       ],
       answerIndex: 1,
       explanation:
-        "Haber & Levin (2001) showed stored **prior knowledge (top-down familiarity with standard object sizes)** directly sharpens real-world distance perception — supporting Gregory's view that stored memory schemas actively construct spatial perception.",
+        "Haber & Levin (2001) showed stored **prior knowledge (top-down familiarity with standard object sizes)** directly sharpens real-world size perception — supporting Gregory's view that stored memory schemas actively construct what we perceive.",
       hints: [
         "Compare everyday objects whose exact size you know from past experience (door, soda bottle) vs random cardboard shapes!",
-        "Stored familiarity improving distance judgement = top-down knowledge!",
+        "Stored familiarity improving size judgement = top-down knowledge!",
       ],
-      strategy: "Haber & Levin (2001) = Object size familiarity sharpens distance perception (supports Gregory)",
+      strategy: "Haber & Levin (2001) = Object familiarity sharpens size perception (supports Gregory)",
     },
     {
       kind: "mcq",
@@ -134,13 +134,13 @@ export const paper: ExamPaper = {
         "In **Bremner et al.'s (2016)** cross-cultural study comparing rural **Himba** participants in Namibia with **urban British** participants on the **Ebbinghaus (Titchener circles) illusion**, what was the key finding?",
       options: [
         "Rural Himba participants were far more susceptible to the surrounding Ebbinghaus context circles than urban British participants, reflecting stronger holistic visual processing",
-        "Urbanised Himba living in Namibian towns remained just as immune to the illusion as rural Himba, proving genetic ethnicity rather than visual environment drives susceptibility",
+        "Urban Namibians living in the town of Opuwo remained just as immune to the illusion as rural Himba, proving genetic ethnicity rather than visual environment drives susceptibility",
         "Both rural Himba and urban British participants showed identical high illusion error from age three into adulthood, supporting Gibson's claim that size perception is purely innate",
         "Rural Himba showed a much weaker Ebbinghaus illusion (more accurate local size judgements) than urban British participants, showing culture and visual environment shape perception",
       ],
       answerIndex: 3,
       explanation:
-        "Bremner et al. (2016) found rural Himba individuals (analytic local focus in open rural landscapes) were far *less* susceptible to the surrounding Ebbinghaus context circles than urban UK participants (and urbanized Himba townspeople shifted closer to the UK pattern!), proving visual environment and culture shape perceptual set.",
+        "Bremner et al. (2016) found rural Himba individuals (analytic local focus in open rural landscapes) were far *less* susceptible to the surrounding Ebbinghaus context circles than urban UK participants (and urban Namibians in the town of Opuwo showed more illusion than rural Himba!), proving visual environment and culture shape perceptual set.",
       hints: [
         "Did rural Himba focus more accurately on the central target circle without being tricked by surrounding circles?",
         "What happened when Himba people moved into urban towns?",
@@ -314,21 +314,21 @@ export const paper: ExamPaper = {
       guideRef: "drive-incentive-psychodynamic",
       difficulty: "core",
       question:
-        "How did **Merchant et al. (2013)** explain why **nostalgic charity advertisements** (*'remember warm childhood moments...'*) motivate adults to donate money?",
+        "How did **Merchant et al. (2013)** explain why **nostalgic print advertisements** (*'remember warm childhood moments...'*) make adults more willing to buy the advertised brand?",
       options: [
-        "Childhood nostalgia lowers physiological arousal into a calm homeostatic state, reducing Hull's primary biological drives so viewers donate out of pure rational calculation",
-        "Evoking personal nostalgia stirs warm longing alongside subtle discomfort or sadness, which donating relieves via emotional recovery (mood repair), boosting donation intentions",
-        "Nostalgic charity adverts work solely by setting specific, measurable SMART fundraising goals with strict deadlines, bypassing unconscious emotions and childhood memories",
-        "Adults only increase charitable giving when nostalgic advertisements pair childhood images with tangible extrinsic cash vouchers, avoiding the overjustification effect",
+        "Childhood nostalgia lowers physiological arousal into a calm homeostatic state, reducing Hull's primary biological drives so viewers buy out of pure rational calculation",
+        "Evoking personal nostalgia stirs past imagery and warm positive emotions, which create more favourable attitudes to the advert and the brand, boosting purchase intentions",
+        "Nostalgic adverts work solely by setting specific, measurable SMART purchase goals with strict deadlines, bypassing unconscious emotions and childhood memories",
+        "Adults only increase purchase intentions when nostalgic advertisements pair childhood images with tangible extrinsic cash vouchers, avoiding the overjustification effect",
       ],
       answerIndex: 1,
       explanation:
-        "Merchant et al. (2013) linked psychodynamic/emotional nostalgia to charitable giving: nostalgic ads stir bittersweet memories and negative affect/guilt that charitable helping resolves via **emotional recovery**, increasing willingness to donate.",
+        "Merchant et al. (2013, Study 3) found that the personal nostalgia evoked by a print advert (past imagery plus positive emotions) predicted more favourable attitudes to the advert and the brand, which in turn predicted stronger **purchase intentions**; negative emotions lowered attitude to the advert.",
       hints: [
-        "Think bittersweet childhood memories + emotional recovery through giving!",
+        "Think warm childhood memories → positive feelings → liking the advert and the brand!",
         "Merchant et al. (2013) sits under unconscious/emotional nostalgic motivation in advertising.",
       ],
-      strategy: "Merchant et al. (2013) = Nostalgia ad → emotional longing/guilt → donation brings emotional recovery",
+      strategy: "Merchant et al. (2013) = Nostalgia ad → past imagery + positive emotion → better ad/brand attitudes → stronger purchase intentions",
     },
     {
       kind: "written",

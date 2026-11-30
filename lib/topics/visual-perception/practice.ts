@@ -133,7 +133,7 @@ export const practice: TopicPractice = {
       kind: "mcq",
       id: "visual-perception-quiz-q07",
       question:
-        "In **Haber & Levin's (2001)** outdoor field study, which type of target object yielded the **most accurate** size and distance judgements?",
+        "In **Haber & Levin's (2001)** outdoor field study, which type of target object yielded the **most accurate** size judgements?",
       options: [
         "Unfamiliar geometric cardboard cut-outs (such as plain flat circles, triangles, and rectangles)",
         "Familiar invariant-sized objects (such as regulation basketballs and 2-litre soda bottles)",
@@ -142,12 +142,12 @@ export const practice: TopicPractice = {
       ],
       answerIndex: 1,
       explanation:
-        "Objects with a standard, invariant real-world size stored in memory schemas anchored both size estimates and outdoor distance judgements up to 100 metres.",
+        "Objects with a standard, invariant real-world size stored in memory schemas anchored accurate size estimates outdoors, whereas cut-outs of unknown size were judged far less accurately.",
       difficulty: "core",
       guideRef: "gregory-constructivist",
       hints: [
         "Compare standard-sized familiar objects against variable-sized objects and arbitrary cardboard shapes.",
-        "Why does knowing an exact standard height help judge distance outdoors?",
+        "Why does knowing an object's exact standard height help you judge its size from far away?",
       ],
     },
     {
@@ -155,21 +155,21 @@ export const practice: TopicPractice = {
       id: "visual-perception-quiz-q08",
       question:
         "In **Bruner & Minturn's (1955)** perceptual set study, what **percentage** of participants primed with two-digit numbers perceived the ambiguous broken symbol `I3` as the number **13**?",
-      answer: { type: "number", value: 92 },
+      answer: { type: "number", value: 83 },
       solution: [
-        "**92%** of number-primed participants reported '13', whereas **83%** of letter-primed participants reported 'B'.",
+        "**83%** of number-primed participants reported '13', whereas **92%** of letter-primed participants reported 'B' (at the briefest exposure).",
       ],
       traps: [
         {
-          spec: { type: "number", value: 83 },
-          feedback: "83% was the letter-primed group reporting 'B' — give the number-primed group percentage reporting '13'!",
+          spec: { type: "number", value: 92 },
+          feedback: "92% was the letter-primed group reporting 'B' — give the number-primed group percentage reporting '13'!",
         },
       ],
       difficulty: "core",
       guideRef: "perceptual-set-culture",
       hints: [
-        "Over nine out of ten number-primed students saw '13'.",
-        "Exact percentage in the low nineties: 9_%.",
+        "Just over eight out of ten number-primed students saw '13'.",
+        "Exact percentage in the low eighties: 8_%.",
       ],
     },
     {
@@ -182,7 +182,7 @@ export const practice: TopicPractice = {
         accept: ["namibia", "republic of namibia"],
       },
       solution: [
-        "Bremner et al. (2016) compared British participants in London against rural Himba compounds and urbanised Opuwo residents in northern **Namibia**.",
+        "Bremner et al. (2016) compared British participants from UK towns against rural Himba compounds and urbanised Opuwo residents in northern **Namibia**.",
       ],
       commonError: "Confusing Namibia (home of the rural Himba in Bremner et al., 2016) with South Africa or Kenya.",
       difficulty: "core",
@@ -619,19 +619,19 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "visual-perception-p2-q01",
           question:
-            "In **Haber & Levin (2001)** Experiment 1, how many male US college students (**exact sample size**) estimated the sizes of the 45 objects?",
+            "In **Haber & Levin (2001)** Experiment 1, how many male US college students (**exact sample size**) estimated the sizes of familiar objects from memory?",
           answer: { type: "number", value: 109 },
           solution: [
-            "Experiment 1 (size estimation) tested **109** male college students, while Experiment 2 (outdoor distance estimation up to 100 m) tested **9** students.",
+            "Experiment 1 (size estimation from memory) tested **109** male college students, while Experiment 2 (judging 45 objects in an outdoor field up to 100 m) tested **9** students.",
           ],
           traps: [
             {
               spec: { type: "number", value: 45 },
-              feedback: "45 was the number of *target objects* (15 invariant + 15 variant + 15 unfamiliar), not participants!",
+              feedback: "45 was the number of *target objects* in Experiment 2 (15 invariant + 15 variant + 15 unfamiliar), not participants!",
             },
             {
               spec: { type: "number", value: 9 },
-              feedback: "9 was the sample size in Experiment 2 (distance estimation) — Experiment 1 had 109 students!",
+              feedback: "9 was the sample size in Experiment 2 (the outdoor field task) — Experiment 1 had 109 students!",
             },
           ],
           difficulty: "core",
@@ -665,15 +665,15 @@ export const practice: TopicPractice = {
             "Describe the three object categories used by **Haber & Levin (2001)** and explain how their findings support **Gregory's Constructivist Theory** while overcoming a classic criticism of laboratory perception studies. [4 marks]",
           marks: 4,
           modelAnswer:
-            "Haber & Levin compared 15 familiar invariant-sized objects (e.g. basketball, 2-litre soda bottle), 15 familiar variant-sized objects (e.g. Christmas tree, teddy bear), and 15 unfamiliar geometric cardboard cut-outs. Participants estimated both object size (even without sight) and outdoor distance up to 100 m significantly more accurately for familiar invariant-sized objects than for unfamiliar cut-outs. This supports Gregory's top-down theory by proving stored memory schemas of standard object sizes anchor real-world spatial perception. Crucially, conducting the study outdoors in a natural grassy field gave high ecological validity, overcoming Gibson's criticism that top-down effects only happen with impoverished 2D laboratory flashes.",
+            "Haber & Levin compared 15 familiar invariant-sized objects (e.g. basketball, 2-litre soda bottle), 15 familiar variant-sized objects (e.g. Christmas tree, teddy bear), and 15 unfamiliar geometric cardboard cut-outs. Participants estimated object size far more accurately for familiar invariant-sized objects (as accurately as estimates made from memory alone) than for unfamiliar cut-outs viewed up to 100 m away. This supports Gregory's top-down theory by proving stored memory schemas of standard object sizes anchor real-world spatial perception. Crucially, conducting the study outdoors in a natural grassy field gave high ecological validity, overcoming Gibson's criticism that top-down effects only happen with impoverished 2D laboratory flashes.",
           markScheme: [
             {
               point: "Correctly distinguishes the 3 object tiers: familiar invariant-sized, familiar variant-sized, and unfamiliar geometric shapes",
               keywords: ["invariant", "variant", "unfamiliar", "cardboard", "basketball"],
             },
             {
-              point: "States key finding: highest size & distance accuracy for familiar invariant-sized objects vs worst for unfamiliar shapes",
-              keywords: ["accurate", "accuracy", "highest", "distance"],
+              point: "States key finding: highest size accuracy for familiar invariant-sized objects vs worst for unfamiliar shapes",
+              keywords: ["accurate", "accuracy", "highest", "size"],
             },
             {
               point: "Links to Gregory: top-down stored schemas / prior familiarity actively guide spatial perception",
@@ -697,15 +697,15 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "visual-perception-p2-q04",
           question:
-            "In **Gilchrist & Nesberg (1952)**, for how many **hours** did the experimental group of 26 students fast without food (drinking only water)?",
+            "In **Gilchrist & Nesberg (1952)**, for how many **hours** did the hungry group (drawn from the 26 student volunteers) fast without food (drinking only water)?",
           answer: { type: "number", value: 20 },
           solution: [
-            "The food-deprived group fasted for **20 hours** (tested at intervals up to 20 h against 20 normally fed controls).",
+            "The food-deprived group fasted for **20 hours** (tested at 0 h, 6 h and 20 h against normally fed controls).",
           ],
           traps: [
             {
               spec: { type: "number", value: 26 },
-              feedback: "26 was the number of *hungry participants* — they fasted for 20 hours!",
+              feedback: "26 was the total number of *student volunteers* — the hungry group fasted for 20 hours!",
             },
           ],
           difficulty: "core",
@@ -747,7 +747,7 @@ export const practice: TopicPractice = {
             "Chef Nadia has skipped breakfast and lunch during a busy catering shift; driving home at 4 p.m., a red-and-yellow hardware shop sign reading **BURNERS** catches her eye from 80 metres away and she momentarily reads it as **BURGERS**! Explain Nadia's misreading using **perceptual set** and **one supporting research study**. [4 marks]",
           marks: 4,
           modelAnswer:
-            "Nadia's misreading is driven by perceptual set — a top-down state of readiness driven by physiological motivation (hunger) that acts as both a selector (drawing attention to food-coloured signage) and an interpreter (biasing ambiguous distant letters 'RN' into 'RG' for 'BURGERS'). Because 80 metres degrades bottom-up letter sharpness, top-down hunger schemas dominate. This is supported by Gilchrist & Nesberg (1952), who found 26 students fasting for 20 hours perceived colour slides of meals (including hamburgers) as significantly brighter than 20 fed controls (and Sanford, 1936, who showed hungry participants completed ambiguous word stems as food words twice as often).",
+            "Nadia's misreading is driven by perceptual set — a top-down state of readiness driven by physiological motivation (hunger) that acts as both a selector (drawing attention to food-coloured signage) and an interpreter (biasing ambiguous distant letters 'RN' into 'RG' for 'BURGERS'). Because 80 metres degrades bottom-up letter sharpness, top-down hunger schemas dominate. This is supported by Gilchrist & Nesberg (1952), who found students fasting for 20 hours set colour slides of meals brighter than fed controls did (remembering the food as brighter than it really was) (and Sanford, 1936, who showed hungry participants completed ambiguous word stems as food words twice as often).",
           markScheme: [
             {
               point: "Defines perceptual set as top-down cognitive readiness (selector/interpreter) shaped here by physiological motivation (hunger)",
@@ -830,15 +830,15 @@ export const practice: TopicPractice = {
             "Describe the sample, procedure, and key developmental & cultural findings of **Bremner et al. (2016)**, and explain **one methodological limitation** of this cross-cultural study. [4 marks]",
           marks: 4,
           modelAnswer:
-            "Bremner et al. (2016) compared children (aged 3–10 years) and adults from traditional rural Himba compounds in Namibia and London (UK), alongside urban Namibian children and adults living in the town of Opuwo. Participants viewed two orange central target circles surrounded by rings of larger or smaller inducer circles (Ebbinghaus illusion) and indicated which orange circle looked larger. At ages 3–4, both UK and rural Himba toddlers showed very low illusion susceptibility; across ages 5–10 into adulthood, UK participants became strongly fooled (global contextual set), rural Himba stayed highly accurate (local set), and urban Opuwo participants showed more illusion than rural Himba. A limitation is its quasi-experimental design: because culture and town residence cannot be randomly allocated, confounding factors such as formal Western schooling or screen familiarity could co-vary with visual environment.",
+            "Bremner et al. (2016) compared children (age bands from 3–6 up to 15–17 years) and adults from traditional rural Himba compounds in Namibia and from UK towns, alongside urban Namibian children and adults living in the town of Opuwo. Participants viewed two orange central target circles surrounded by rings of larger or smaller inducer circles (Ebbinghaus illusion) and indicated which orange circle looked larger. At ages 3–6, neither UK nor rural Himba children showed a significant illusion; from 7–8 years into adulthood, UK participants became strongly fooled (global contextual set), rural Himba stayed far more accurate (local set; no illusion up to age 9–10), and urban Opuwo participants showed more illusion than rural Himba. A limitation is its quasi-experimental design: because culture and town residence cannot be randomly allocated, confounding factors such as formal Western schooling or screen familiarity could co-vary with visual environment.",
           markScheme: [
             {
-              point: "Sample & procedure: rural Namibian Himba, urban Opuwo Namibians, and UK children (3–10 yrs) & adults judging Ebbinghaus target circles",
+              point: "Sample & procedure: rural Namibian Himba, urban Opuwo Namibians, and UK children (3–17 yrs) & adults judging Ebbinghaus target circles",
               keywords: ["himba", "opuwo", "namibia", "ebbinghaus", "inducer", "orange"],
             },
             {
-              point: "Age 3–4 baseline + UK developmental rise in global context susceptibility",
-              keywords: ["3–4", "3 to 4", "both", "global", "grew", "increased"],
+              point: "Age 3–6 baseline + UK developmental rise in global context susceptibility",
+              keywords: ["3–6", "3 to 6", "both", "global", "grew", "increased"],
             },
             {
               point: "Rural Himba local immunity vs urban Opuwo Namibians shifting toward UK levels",
@@ -849,11 +849,11 @@ export const practice: TopicPractice = {
               keywords: ["quasi", "random", "schooling", "education", "confound", "literacy"],
             },
           ],
-          commonError: "Omitting the **urbanised Himba** group in Opuwo or forgetting the **age 3–4 developmental baseline**.",
+          commonError: "Omitting the **urban Namibian** group in Opuwo or forgetting the **age 3–6 developmental baseline**.",
           difficulty: "core",
           guideRef: "perceptual-set-culture",
           hints: [
-            "Include all **3 groups** (UK, rural Himba, urban Opuwo Namibians) and the **age 3–4 → adult** curve.",
+            "Include all **3 groups** (UK, rural Himba, urban Opuwo Namibians) and the **age 3–6 → adult** curve.",
             "Critique **quasi-experimental** confounds (e.g. Western classroom schooling vs rural pastoral life).",
           ],
           strategy: "3 groups + age curve + quasi-experiment critique",
@@ -862,7 +862,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "visual-perception-p2-q10",
           question:
-            "In **Bruner & Minturn (1955)**, **83%** of letter-primed participants reported `'B'` while **92%** of number-primed participants reported `'13'`. Calculate the **percentage-point difference** between these two priming rates.",
+            "In **Bruner & Minturn (1955)**, **92%** of letter-primed participants reported `'B'` while **83%** of number-primed participants reported `'13'`. Calculate the **percentage-point difference** between these two priming rates.",
           answer: { type: "number", value: 9 },
           solution: ["92% − 83% = **9 percentage points**."],
           commonError: "Giving 92 or 83 individually instead of the percentage-point difference (92% − 83% = 9 percentage points).",
@@ -940,14 +940,14 @@ export const practice: TopicPractice = {
             "Explain **one strength** and **one limitation** of laboratory experiments on **perceptual set** (such as **Bruner & Minturn, 1955** or **McGinnies, 1949**). [4 marks]",
           marks: 4,
           modelAnswer:
-            "A major strength is high internal validity and replicability: using a calibrated tachistoscope allowed Bruner & Minturn to standardise exposure duration to exact milliseconds and randomly allocate students to letter vs number primes, isolating expectation as the cause of seeing 'B' (83%) vs '13' (92%). Conversely, a major limitation is low ecological validity (mundane realism) and response bias: peering motionless at isolated 2D symbols flashed for 30 ms bears little resemblance to Gibson's continuous moving everyday vision, and in McGinnies (1949) verbal delays for taboo words may reflect social embarrassment rather than genuine perceptual defence.",
+            "A major strength is high internal validity and replicability: using a calibrated tachistoscope allowed Bruner & Minturn to standardise exposure duration to exact milliseconds and randomly allocate students to letter vs number primes, isolating expectation as the cause of seeing 'B' (92%) vs '13' (83%). Conversely, a major limitation is low ecological validity (mundane realism) and response bias: peering motionless at isolated 2D symbols flashed for 30 ms bears little resemblance to Gibson's continuous moving everyday vision, and in McGinnies (1949) verbal delays for taboo words may reflect social embarrassment rather than genuine perceptual defence.",
           markScheme: [
             {
               point: "Strength: high internal validity / standardised millisecond control via tachistoscope",
               keywords: ["internal validity", "standardis", "tachistoscope", "milliseconds", "replicab"],
             },
             {
-              point: "Develops strength: random allocation / isolated IV establishes cause-and-effect (e.g. 83% B vs 92% 13)",
+              point: "Develops strength: random allocation / isolated IV establishes cause-and-effect (e.g. 92% B vs 83% 13)",
               keywords: ["random", "cause", "83%", "92%", "isolat"],
             },
             {
@@ -1026,7 +1026,7 @@ export const practice: TopicPractice = {
         "'**Bremner et al. (2016)** proves that **Gregory** is completely right and **Gibson** is completely wrong about human visual perception.' Critically evaluate this statement. [5 marks]",
       marks: 5,
       modelAnswer:
-        "I only partially agree: Bremner et al. (2016) strongly supports Gregory's top-down nurture framework for contextual illusions, yet does not refute Gibson's bottom-up account of everyday ecological action. Supporting Gregory, Bremner et al. showed that British adults are strongly deceived by the Ebbinghaus illusion (global contextual schemas), rural Namibian Himba remain largely immune (local style), and urban Namibians in nearby Opuwo show more illusion than rural Himba — proving learned cultural visual environments sculpt top-down perception. However, notice that 3–4-year-olds in BOTH London and rural Namibia initially perceived central circle sizes accurately with minimal illusion error, demonstrating an early veridical bottom-up baseline consistent with Gibson! Moreover, Bremner tested static 2D screen circles rather than moving 3D locomotion; when rural Himba or Londoners sprint across uneven ground, both rely identically on Gibson's optic flow and affordances (as shown in Gibson & Walk, 1960). Thus, Bremner refines *how culture tunes top-down context* atop a shared Gibsonian foundation.",
+        "I only partially agree: Bremner et al. (2016) strongly supports Gregory's top-down nurture framework for contextual illusions, yet does not refute Gibson's bottom-up account of everyday ecological action. Supporting Gregory, Bremner et al. showed that British adults are strongly deceived by the Ebbinghaus illusion (global contextual schemas), rural Namibian Himba remain largely immune (local style), and urban Namibians in nearby Opuwo show more illusion than rural Himba — proving learned cultural visual environments sculpt top-down perception. However, notice that 3–6-year-olds in BOTH the UK and rural Namibia perceived central circle sizes accurately with no significant illusion, demonstrating an early veridical bottom-up baseline consistent with Gibson! Moreover, Bremner tested static 2D screen circles rather than moving 3D locomotion; when rural Himba or British children sprint across uneven ground, both rely identically on Gibson's optic flow and affordances (as shown in Gibson & Walk, 1960). Thus, Bremner refines *how culture tunes top-down context* atop a shared Gibsonian foundation.",
       markScheme: [
         {
           point: "Balanced thesis: supports Gregory on cultural context illusions without overturning Gibson on ecological movement",
@@ -1037,8 +1037,8 @@ export const practice: TopicPractice = {
           keywords: ["opuwo", "urbanised", "urbanized", "global", "local", "top-down"],
         },
         {
-          point: "Points out age 3–4 low-illusion baseline in BOTH cultures aligns with accurate early bottom-up perception",
-          keywords: ["3–4", "3 to 4", "toddlers", "baseline", "accurate"],
+          point: "Points out age 3–6 no-illusion baseline in BOTH cultures aligns with accurate early bottom-up perception",
+          keywords: ["3–6", "3 to 6", "youngest", "baseline", "accurate"],
         },
         {
           point: "Defends Gibson: static 2D screen circles lack moving optic flow / affordances where Gibson's theory applies",
@@ -1053,10 +1053,10 @@ export const practice: TopicPractice = {
       guideRef: "perceptual-set-culture",
       hints: [
         "First show why Bremner's UK vs rural Himba vs Opuwo town results are a triumph for **Gregory**.",
-        "Then look closely at **3–4-year-olds** in Bremner (both accurate!) and the **static 2D screen** task.",
+        "Then look closely at **3–6-year-olds** in Bremner (both accurate!) and the **static 2D screen** task.",
         "Conclude by uniting Gibson's moving ecological base with Gregory's cultural context tuning!",
       ],
-      strategy: "Use internal study nuance (age 3–4 + 2D task) to build synthesis",
+      strategy: "Use internal study nuance (age 3–6 + 2D task) to build synthesis",
     },
     {
       kind: "short",
@@ -1130,7 +1130,7 @@ export const practice: TopicPractice = {
         "Compare the **research methods and validity trade-offs** of **Gibson & Walk (1960)**, **Haber & Levin (2001)**, and **Bremner et al. (2016)** as Paper 2 perception studies. [4 marks]",
       marks: 4,
       modelAnswer:
-        "Gibson & Walk (1960) used a controlled laboratory apparatus (solid safety glass isolating visual cliff cues from touch), achieving high internal validity over extraneous tactile cues, though testing inside an artificial checkerboard lab lowered mundane realism. Haber & Levin (2001) moved perception testing into a real 100-metre outdoor grassy field, achieving superior ecological validity for everyday spatial distance estimation, but suffered from low population generalisability (an all-male US college sample, with n = 9 in Exp. 2). Finally, Bremner et al. (2016) used a cross-cultural developmental quasi-experiment across London, rural Namibia, and urban Opuwo, achieving outstanding population and cultural insight, though inability to randomly assign participants to cultures means schooling and lifestyle variables could partially confound internal validity.",
+        "Gibson & Walk (1960) used a controlled laboratory apparatus (solid safety glass isolating visual cliff cues from touch), achieving high internal validity over extraneous tactile cues, though testing inside an artificial checkerboard lab lowered mundane realism. Haber & Levin (2001) moved perception testing into a real 100-metre outdoor grassy field, achieving superior ecological validity for everyday size estimation, but suffered from low population generalisability (an all-male US college sample, with n = 9 in Exp. 2). Finally, Bremner et al. (2016) used a cross-cultural developmental quasi-experiment across UK towns, rural Namibia, and urban Opuwo, achieving outstanding population and cultural insight, though inability to randomly assign participants to cultures means schooling and lifestyle variables could partially confound internal validity.",
       markScheme: [
         {
           point: "Gibson & Walk (1960): high lab internal control (solid glass isolated vision from touch) vs artificial checkerboard setting",

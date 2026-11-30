@@ -258,29 +258,36 @@ export const drills: Drill[] = [
         };
       }
 
-      // Tier 3: Haber & Levin (2001) outdoor distance error comparison (familiar invariant vs unfamiliar cut-out)
-      const trueDist = rng.pick([40, 50, 60, 75, 80, 100]);
-      const famEst = clean(trueDist - rng.pick([2, 3, 4, 5]));
-      const unfamEst = clean(trueDist - rng.pick([10, 12, 15, 18, 20, 24]));
-      const famErrPct = roundTo((Math.abs(trueDist - famEst) / trueDist) * 100, 1);
-      const unfamErrPct = roundTo((Math.abs(trueDist - unfamEst) / trueDist) * 100, 1);
+      // Tier 3: Haber & Levin (2001) outdoor size (height) error comparison (familiar invariant vs unfamiliar cut-out)
+      const item = rng.pick([
+        { obj: "traffic cone", h: 50 },
+        { obj: "stop-sign plate", h: 75 },
+        { obj: "dining chair", h: 80 },
+        { obj: "adult bicycle", h: 100 },
+        { obj: "standard door", h: 200 },
+      ]);
+      const trueH = item.h; // true height in cm: familiarity affected size estimates, not distance estimates
+      const famEst = clean(trueH - rng.pick([2, 3, 4, 5]));
+      const unfamEst = clean(trueH - rng.pick([10, 12, 15, 18, 20, 24]));
+      const famErrPct = roundTo((Math.abs(trueH - famEst) / trueH) * 100, 1);
+      const unfamErrPct = roundTo((Math.abs(trueH - unfamEst) / trueH) * 100, 1);
       const advantage = roundTo(unfamErrPct - famErrPct, 1);
-      const obj = rng.pick(["regulation basketball", "2-litre soda bottle", "standard stop sign", "adult bicycle"]);
+      const obj = item.obj;
       return {
-        prompt: `In an outdoor field replication of **Haber & Levin (2001)** at a true distance of **${trueDist} m**, participants' mean distance estimate was **${famEst} m** for a familiar invariant-sized **${obj}** versus **${unfamEst} m** for an **unfamiliar cardboard triangle**. By how many **percentage points** was the percentage distance error smaller for the familiar ${obj} than for the unfamiliar triangle (to **1 d.p.**)?`,
+        prompt: `In an outdoor field replication of **Haber & Levin (2001)**, a familiar invariant-sized **${obj}** and an **unfamiliar cardboard shape** were each truly **${trueH} cm** tall. Participants' mean height estimate was **${famEst} cm** for the ${obj} versus **${unfamEst} cm** for the unfamiliar shape. By how many **percentage points** was the percentage size error smaller for the familiar ${obj} than for the unfamiliar shape (to **1 d.p.**)?`,
         answer: { type: "number", value: advantage, tolerance: 0.15 },
         solution: [
-          `Familiar object error = (|${trueDist} − ${famEst}| ÷ ${trueDist}) × 100 = ${famErrPct}%.`,
-          `Unfamiliar shape error = (|${trueDist} − ${unfamEst}| ÷ ${trueDist}) × 100 = ${unfamErrPct}%.`,
+          `Familiar object error = (|${trueH} − ${famEst}| ÷ ${trueH}) × 100 = ${famErrPct}%.`,
+          `Unfamiliar shape error = (|${trueH} − ${unfamEst}| ÷ ${trueH}) × 100 = ${unfamErrPct}%.`,
           `Top-down familiarity advantage = ${unfamErrPct}% − ${famErrPct}% = **${advantage} percentage points**.`,
         ],
-        hint: "Find each object's absolute error ÷ true distance × 100, then subtract the familiar error % from the unfamiliar error %.",
+        hint: "Find each object's absolute error ÷ true height × 100, then subtract the familiar error % from the unfamiliar error %.",
         traps:
           Math.abs(unfamEst - famEst) !== advantage && Math.abs(Math.abs(unfamEst - famEst) - advantage) > 0.5
             ? [
                 {
                   spec: { type: "number", value: Math.abs(unfamEst - famEst) },
-                  feedback: `That (${Math.abs(unfamEst - famEst)} m) is the raw metre gap — divide by true distance (${trueDist} m) × 100 to express in percentage points!`,
+                  feedback: `That (${Math.abs(unfamEst - famEst)} cm) is the raw centimetre gap — divide by the true height (${trueH} cm) × 100 to express in percentage points!`,
                 },
               ]
             : undefined,
@@ -325,20 +332,20 @@ export const drills: Drill[] = [
       }
 
       if (tier === 2) {
-        // Bremner et al. (2016) UK vs Urban Himba vs Rural Himba Ebbinghaus magnitude
+        // Bremner et al. (2016) UK vs urban Namibians (Opuwo) vs rural Himba Ebbinghaus magnitude
         const uk = rng.pick([20, 22, 24, 25, 26, 28, 30]);
         const rural = rng.pick([4, 5, 6, 7, 8, 9]);
         const urban = rng.int(rural + 3, uk - 4);
         const reductionPct = roundTo(((uk - rural) / uk) * 100, 1);
         const rawGap = uk - rural;
         return {
-          prompt: `In an Ebbinghaus size-contrast test modelled on **Bremner et al. (2016)**, mean illusion magnitude was **${uk}%** in **UK adults**, **${urban}%** in **urbanised Opuwo Himba**, and **${rural}%** in **rural traditional Himba**. By what **percentage** (relative to UK adults) was illusion magnitude lower in **rural Himba** than in **UK adults**, rounded to **1 decimal place**?`,
+          prompt: `In an Ebbinghaus size-contrast test modelled on **Bremner et al. (2016)**, mean illusion magnitude was **${uk}%** in **UK adults**, **${urban}%** in **urban Namibians in Opuwo**, and **${rural}%** in **rural traditional Himba**. By what **percentage** (relative to UK adults) was illusion magnitude lower in **rural Himba** than in **UK adults**, rounded to **1 decimal place**?`,
           answer: { type: "number", value: reductionPct, tolerance: 0.15 },
           solution: [
             `Difference between UK and rural Himba = ${uk}% − ${rural}% = ${rawGap} percentage points.`,
             `Relative percentage lower = (${rawGap} ÷ ${uk}) × 100 ≈ **${reductionPct}%**.`,
           ],
-          hint: "Subtract rural Himba magnitude from UK magnitude, divide by UK magnitude (not urban Himba!), and multiply by 100.",
+          hint: "Subtract rural Himba magnitude from UK magnitude, divide by UK magnitude (not the urban Namibian value!), and multiply by 100.",
           traps:
             Math.abs(rawGap - reductionPct) > 0.5
               ? [
@@ -354,24 +361,24 @@ export const drills: Drill[] = [
       // Tier 3: Gilchrist & Nesberg (1952) brightness dial shift after 20-hour fast
       const baseLux = rng.pick([80, 100, 120, 150, 160, 200]);
       const controlLux = clean(baseLux + rng.pick([-2, -1, 0, 1, 2]));
-      const hungryDrop = rng.pick([12, 15, 18, 20, 24, 28, 30]);
-      const hungryLux = clean(baseLux - hungryDrop);
-      const netShiftPct = roundTo(((controlLux - hungryLux) / baseLux) * 100, 1);
+      const hungryRise = rng.pick([12, 15, 18, 20, 24, 28, 30]);
+      const hungryLux = clean(baseLux + hungryRise);
+      const netShiftPct = roundTo(((hungryLux - controlLux) / baseLux) * 100, 1);
       const food = rng.pick(["grilled steak", "fried chicken", "spaghetti", "cheeseburger"]);
       return {
-        prompt: `In a hunger perceptual-set test modelled on **Gilchrist & Nesberg (1952)**, a colour slide of **${food}** was originally displayed at **${baseLux} lux**. When asked to restore original brightness after **20 hours**, fed controls set the projector to **${controlLux} lux**, whereas fasting hungry participants set it down to **${hungryLux} lux** (because the meal already looked brighter to them). Express the **difference between control and hungry settings** as a **percentage of the ${baseLux} lux baseline** (to **1 d.p.**).`,
+        prompt: `In a hunger perceptual-set test modelled on **Gilchrist & Nesberg (1952)**, a colour slide of **${food}** was originally displayed at **${baseLux} lux**. When asked to restore original brightness after **20 hours**, fed controls set the projector to **${controlLux} lux**, whereas fasting hungry participants turned it up to **${hungryLux} lux** (they remembered the meal as brighter than it really was). Express the **difference between hungry and control settings** as a **percentage of the ${baseLux} lux baseline** (to **1 d.p.**).`,
         answer: { type: "number", value: netShiftPct, tolerance: 0.15 },
         solution: [
-          `Lux gap between fed controls and 20-hour hungry group = ${controlLux} − ${hungryLux} = ${clean(controlLux - hungryLux)} lux.`,
-          `As a percentage of the ${baseLux} lux baseline: (${clean(controlLux - hungryLux)} ÷ ${baseLux}) × 100 = **${netShiftPct}%**.`,
+          `Lux gap between the 20-hour hungry group and fed controls = ${hungryLux} − ${controlLux} = ${clean(hungryLux - controlLux)} lux.`,
+          `As a percentage of the ${baseLux} lux baseline: (${clean(hungryLux - controlLux)} ÷ ${baseLux}) × 100 = **${netShiftPct}%**.`,
         ],
-        hint: "Subtract the hungry lux setting from the control lux setting, then divide by the original baseline lux × 100.",
+        hint: "Subtract the control lux setting from the hungry lux setting, then divide by the original baseline lux × 100.",
         traps:
-          Math.abs(controlLux - hungryLux - netShiftPct) > 0.5
+          Math.abs(hungryLux - controlLux - netShiftPct) > 0.5
             ? [
                 {
-                  spec: { type: "number", value: clean(controlLux - hungryLux) },
-                  feedback: `That (${clean(controlLux - hungryLux)} lux) is the raw lux difference — divide by ${baseLux} lux × 100!`,
+                  spec: { type: "number", value: clean(hungryLux - controlLux) },
+                  feedback: `That (${clean(hungryLux - controlLux)} lux) is the raw lux difference — divide by ${baseLux} lux × 100!`,
                 },
               ]
             : undefined,

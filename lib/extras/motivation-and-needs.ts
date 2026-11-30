@@ -4,10 +4,10 @@ export const extras: TopicExtras = {
   hook:
     "In 1971, Edward Deci paid university students $1 for every Soma block puzzle they solved — and watched them abandon the puzzles during free time while unpaid students kept playing for fun!",
   didYouKnow: [
-    "In Boniecki & Moore's (2003) university token economy, the average silence after a professor asked a question shrank from an awkward **4.4 seconds** to just **1.5 seconds** as hands shot up for wooden chips.",
+    "In Boniecki & Moore's (2003) university token economy, the awkward silence after the professor asked a question shrank as hands shot up for wooden chips — and participation doubled, then fell back to baseline once the tokens were taken away.",
     "A global Gallup poll analysed by **Tay & Diener (2011)** across **123 countries** found that people can still experience strong love and mastery satisfaction even when food and shelter are precarious — showing Maslow's pyramid works more like overlapping waves than locked dungeon doors.",
     "Blood donors in several field studies actually became *less* likely to donate blood when offered small cash payments compared with volunteering unpaid, because payment reframed a proud civic identity into a cheap financial transaction!",
-    "In **Merchant et al. (2013)**, charity adverts using nostalgic cues worked hardest on people who naturally use rosy past memories to soothe present-day stress — turning emotional nostalgia into real charitable generosity.",
+    "In **Merchant et al. (2013)**, print adverts for an amusement park, a food item and a TV channel that stirred personal nostalgia produced warmer attitudes to the advert and the brand — and stronger intentions to buy.",
   ],
   activities: [
     {

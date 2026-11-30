@@ -282,7 +282,7 @@ export const morePapers: Paper[] = [
           "Evaluate **Haber & Levin's (2001)** study of object familiarity and perception in terms of **ecological validity**, **population validity**, and **sample size**. [5 marks]",
         marks: 5,
         modelAnswer:
-          "A major strength of Haber & Levin (2001) is high ecological validity: unlike artificial dark-room tachistoscope illusions criticised by Gibsonians, participants judged 45 real 3D everyday objects (e.g. basketballs, stop signs, Christmas trees) staked outdoors across a natural grassy field up to 100 metres away, mirroring realistic everyday viewing. Conversely, population validity is weak because the sample consisted exclusively of male US college undergraduates — introducing both androcentric (male-only) and ethnocentric (Western/American) bias. Moreover, familiar invariant items such as American stop signs and 2-litre soda bottles depend on US cultural familiarity and may not generalise to non-Western rural groups. Regarding sample size, while Experiment 1 tested a solid n = 109 students on size estimation, Experiment 2 relied on just n = 9 students for 100 m distance estimation, leaving group accuracy highly vulnerable to individual outlier errors. Overall, Haber & Levin provides compelling real-world support for Gregory's top-down schemas, though replication with larger, gender-balanced, cross-cultural samples is required.",
+          "A major strength of Haber & Levin (2001) is high ecological validity: unlike artificial dark-room tachistoscope illusions criticised by Gibsonians, participants judged 45 real 3D everyday objects (e.g. basketballs, stop signs, Christmas trees) staked outdoors across a natural grassy field up to 100 metres away, mirroring realistic everyday viewing. Conversely, population validity is weak because the sample consisted exclusively of male US college undergraduates — introducing both androcentric (male-only) and ethnocentric (Western/American) bias. Moreover, familiar invariant items such as American stop signs and 2-litre soda bottles depend on US cultural familiarity and may not generalise to non-Western rural groups. Regarding sample size, while Experiment 1 tested a solid n = 109 students on size estimation from memory, Experiment 2 relied on just n = 9 students for the outdoor field task, leaving group accuracy highly vulnerable to individual outlier errors. Overall, Haber & Levin provides compelling real-world support for Gregory's top-down schemas, though replication with larger, gender-balanced, cross-cultural samples is required.",
         markScheme: [
           {
             point: "Strength — high ecological validity: 45 real 3D objects tested outdoors in a natural grassy field up to 100 m vs artificial lab peepholes",
@@ -401,7 +401,7 @@ export const morePapers: Paper[] = [
           "Outline the **procedure** and **results** of **Bruner & Minturn's (1955)** laboratory experiment investigating how **expectation** creates perceptual set. [3 marks]",
         marks: 3,
         modelAnswer:
-          "In an independent measures lab experiment with 24 university students, Bruner & Minturn flashed stimuli on a tachistoscope for 30–90 milliseconds. Group 1 viewed four capital letters (L, M, Y, A) while Group 2 viewed four two-digit numbers (16, 17, 10, 12), before both groups viewed the identical ambiguous broken figure (I3) and had to name and draw what they saw. In the results, 83% of the letter-primed group reported seeing 'B' (physically closing the gap in their drawings), whereas 92% of the number-primed group reported seeing '13' (drawing the gap wider apart).",
+          "In an independent measures lab experiment with 24 university students, Bruner & Minturn flashed stimuli on a tachistoscope for 30–90 milliseconds. Group 1 viewed four capital letters (L, M, Y, A) while Group 2 viewed four two-digit numbers (16, 17, 10, 12), before both groups viewed the identical ambiguous broken figure (I3) and had to name and draw what they saw. In the results, 92% of the letter-primed group reported seeing 'B' (physically closing the gap in their drawings), whereas 83% of the number-primed group reported seeing '13' (drawing the gap wider apart).",
         markScheme: [
           {
             point: "Design & apparatus: n = 24 students in an independent measures experiment using a tachistoscope flashing stimuli for 30–90 ms",
@@ -412,18 +412,18 @@ export const morePapers: Paper[] = [
             keywords: ["letters", "numbers", "broken", "i3", "draw"],
           },
           {
-            point: "Exact results: 83% of letter-primed saw 'B' (gap closed) vs 92% of number-primed saw '13' (gap wider)",
+            point: "Exact results: 92% of letter-primed saw 'B' (gap closed) vs 83% of number-primed saw '13' (gap wider)",
             keywords: ["83%", "92%", "closed", "wider"],
           },
         ],
         commonError:
-          "Swapping the two percentages (`83%` belongs to `'B'` and `92%` belongs to `'13'`) or forgetting to mention the tachistoscope and reproduction drawings.",
+          "Swapping the two percentages (`92%` belongs to `'B'` and `83%` belongs to `'13'`) or forgetting to mention the tachistoscope and reproduction drawings.",
         difficulty: "warmup",
         guideRef: "perceptual-set-culture",
         hints: [
-          "Include `n = 24`, **independent measures**, **tachistoscope (30–90 ms)**, the two priming sets, and the exact **83% `'B'` vs 92% `'13'`** results!",
+          "Include `n = 24`, **independent measures**, **tachistoscope (30–90 ms)**, the two priming sets, and the exact **92% `'B'` vs 83% `'13'`** results!",
         ],
-        strategy: "Design/apparatus + two prime lists + 83% vs 92% drawings",
+        strategy: "Design/apparatus + two prime lists + 92% 'B' vs 83% '13'",
       },
       {
         kind: "written",
@@ -432,14 +432,14 @@ export const morePapers: Paper[] = [
           "Describe **Gilchrist & Nesberg's (1952)** experiment on **physiological motivation (hunger)**, and explain carefully why hungry participants turning the projector dial **brighter** showed food images looked **brighter** to them. [4 marks]",
         marks: 4,
         modelAnswer:
-          "Gilchrist & Nesberg tested 26 university student volunteers who fasted without food (drinking water only) for 20 hours against 20 normally fed control students eating regular meals. At 0 h, 6 h and 20 h, both groups viewed four colour slides of meals (steak, fried chicken, hamburgers, spaghetti) for 15 seconds; the projector illumination was then lowered, and participants turned a brightness dial to restore each slide to its original perceived brightness. Whereas the 20 satiated controls stayed accurate all day, the 26 food-deprived participants adjusted the slides progressively brighter as fasting reached 20 hours. Setting the physical projector brighter showed food looked brighter because physiological hunger heightened perceptual salience: the original food slide was perceived and remembered as extra vivid, so more physical projector light was needed to match that remembered standard.",
+          "Gilchrist & Nesberg split 26 university student volunteers by chance into a hungry group who fasted (drinking water only) for 20 hours and a fed control group eating regular meals. At 0 h, 6 h and 20 h, both groups viewed four colour slides of meals (steak, fried chicken, hamburgers, spaghetti) for 15 seconds; after a short blackout each slide returned brighter or dimmer than before, and participants turned a brightness dial to restore each slide to its original perceived brightness. Whereas the satiated controls stayed accurate all day, the food-deprived participants adjusted the slides progressively brighter as fasting reached 20 hours. Setting the physical projector brighter showed food looked brighter because physiological hunger heightened perceptual salience: the original food slide was perceived and remembered as extra vivid, so more physical projector light was needed to match that remembered standard.",
         markScheme: [
           {
-            point: "Sample & IV: 26 volunteering students fasting without food (water only) for 20 hours vs 20 normally fed/satiated controls",
-            keywords: ["26", "20 hours", "water", "20", "control", "satiated"],
+            point: "Sample & IV: 26 volunteering students split into a hungry group fasting (water only) for 20 hours vs normally fed/satiated controls",
+            keywords: ["26", "20 hours", "water", "fed", "control", "satiated"],
           },
           {
-            point: "Procedure: across 0, 6, 20 h viewed 4 meal slides (e.g. steak, chicken) for 15 s, projector dimmed, turned dial to match original brightness",
+            point: "Procedure: across 0, 6, 20 h viewed 4 meal slides (e.g. steak, chicken) for 15 s, slide returned brighter or dimmer after a blackout, turned dial to match original brightness",
             keywords: ["slides", "steak", "15", "dial", "restore", "match"],
           },
           {
@@ -452,14 +452,14 @@ export const morePapers: Paper[] = [
           },
         ],
         commonError:
-          "Writing that hungry students 'turned the projector UP brighter because they wanted food' — the exact opposite of what happened in the psychophysical matching task!",
+          "Writing that hungry students 'turned the projector DOWN dimmer' — the exact opposite of what happened in the psychophysical matching task — or saying only that 'they wanted food' without explaining that they remembered the food slides as brighter than they really were!",
         difficulty: "core",
         guideRef: "perceptual-set-culture",
         hints: [
-          "Quote exact numbers: **26 fasting (20 h, water only)** vs **20 fed controls**, **4 meal slides for 15 seconds**, tested up to **20 h**.",
+          "Quote exact numbers: **26 volunteers** (hungry group fasting **20 h**, water only, vs **fed controls**), **4 meal slides for 15 seconds**, tested up to **20 h**.",
           "The original food slide looked extra bright to hungry viewers, so they turned the real lamp *up* to match it!",
         ],
-        strategy: "Sample → Slide-dial task → Dimmer trend → Psychophysical explanation",
+        strategy: "Sample → Slide-dial task → Brighter trend → Psychophysical explanation",
       },
       {
         kind: "written",
@@ -504,11 +504,11 @@ export const morePapers: Paper[] = [
           "Explain **Segall, Campbell & Herskovits's (1966) Carpentered-World Hypothesis** and discuss how their cross-cultural findings support a **nurture** explanation of geometric illusions. [4 marks]",
         marks: 4,
         modelAnswer:
-          "Segall, Campbell & Herskovits (1966) tested visual illusion susceptibility across 15 societies worldwide and proposed the Carpentered-World Hypothesis to explain cultural differences in the Müller-Lyer illusion. They found that Western urban populations raised amid rectangular rooms, straight corridors, and ubiquitous 90-degree corners showed far stronger Müller-Lyer distortion than traditional rural Zulu villagers in South Africa who lived in round huts with curved doorways and circular kraals. Because urban residents repeatedly learn that angled lines meet at right-angled interior and exterior 3D corners, their visual cortex automatically applies misplaced size-constancy scaling to 2D fin drawings (`>—<` vs `<—>`), whereas rural Zulu dwellers lack dense rectangular corner schemas. This strongly supports a nurture/constructivist (Gregory) account over pure nativism because physical architectural upbringing — rather than fixed innate eye wiring — actively shapes how strongly geometric illusions deceive healthy human eyes.",
+          "Segall, Campbell & Herskovits (1966) tested visual illusion susceptibility across 17 societies worldwide and proposed the Carpentered-World Hypothesis to explain cultural differences in the Müller-Lyer illusion. They found that Western urban populations raised amid rectangular rooms, straight corridors, and ubiquitous 90-degree corners showed far stronger Müller-Lyer distortion than traditional rural Zulu villagers in South Africa who lived in round huts with curved doorways and circular kraals. Because urban residents repeatedly learn that angled lines meet at right-angled interior and exterior 3D corners, their visual cortex automatically applies misplaced size-constancy scaling to 2D fin drawings (`>—<` vs `<—>`), whereas rural Zulu dwellers lack dense rectangular corner schemas. This strongly supports a nurture/constructivist (Gregory) account over pure nativism because physical architectural upbringing — rather than fixed innate eye wiring — actively shapes how strongly geometric illusions deceive healthy human eyes.",
         markScheme: [
           {
-            point: "States scope & core contrast across 15 societies: Western urban dwellers showed far stronger Müller-Lyer error than rural South African Zulu villagers",
-            keywords: ["15", "zulu", "south africa", "müller-lyer", "muller-lyer", "stronger"],
+            point: "States scope & core contrast across 17 societies: Western urban dwellers showed far stronger Müller-Lyer error than rural South African Zulu villagers",
+            keywords: ["17", "zulu", "south africa", "müller-lyer", "muller-lyer", "stronger"],
           },
           {
             point: "Contrasts architectural environments: rectangular rooms / 90-degree corners in cities vs round huts / curved doors / circular kraals",
@@ -524,31 +524,31 @@ export const morePapers: Paper[] = [
           },
         ],
         commonError:
-          "Confusing **Segall et al. (1966)** (15 societies, rural **Zulu** in South Africa, **Müller-Lyer**) with **Bremner et al. (2016)** (rural **Himba** in Namibia, **Ebbinghaus**).",
+          "Confusing **Segall et al. (1966)** (17 societies, rural **Zulu** in South Africa, **Müller-Lyer**) with **Bremner et al. (2016)** (rural **Himba** in Namibia, **Ebbinghaus**).",
         difficulty: "core",
         guideRef: "perceptual-set-culture",
         hints: [
-          "Keep **Segall et al. (1966)** firmly tied to **15 societies**, **rural Zulu round huts/kraals**, and the **Müller-Lyer** illusion!",
+          "Keep **Segall et al. (1966)** firmly tied to **17 societies**, **rural Zulu round huts/kraals**, and the **Müller-Lyer** illusion!",
           "Connect rectangular 90° rooms → learned 3D corner schemas → **nurture / Gregory**.",
         ],
-        strategy: "15 societies contrast + architecture + 3D schema mechanism + nurture link",
+        strategy: "17 societies contrast + architecture + 3D schema mechanism + nurture link",
       },
       {
         kind: "written",
         id: "visual-perception-p4-q06",
         question:
-          "Explain why **Bremner et al. (2016)** included **both 3–4-year-old children** in London and rural Namibia **and urban Namibians living in Opuwo**, rather than simply comparing British adults against rural Himba adults. [4 marks]",
+          "Explain why **Bremner et al. (2016)** included **both 3–6-year-old children** in the UK and rural Namibia **and urban Namibians living in Opuwo**, rather than simply comparing British adults against rural Himba adults. [4 marks]",
         marks: 4,
         modelAnswer:
-          "Comparing only British adults against rural Himba adults would leave a major confound: critics could claim any gap in Ebbinghaus illusion susceptibility resulted from inherited genetic eye differences between ethnic groups rather than environment. Testing 3–4-year-olds in both London and rural Namibia established a developmental baseline: toddlers in both cultures showed equally low illusion error (local processing), proving Western global susceptibility is not innate at birth but emerges across ages 5–10. Adding urban Namibians from Opuwo, the nearest town to the Himba villages, provided a same-region comparison: sharing a northern Namibian background yet living amid cluttered urban scenery (with formal schooling), they showed significantly more illusion than rural Himba, shifting toward UK levels. Together, these two groups decisively ruled out a purely genetic explanation and demonstrated that childhood cultural habits and urban visual environments sculpt global versus local perception.",
+          "Comparing only British adults against rural Himba adults would leave a major confound: critics could claim any gap in Ebbinghaus illusion susceptibility resulted from inherited genetic eye differences between ethnic groups rather than environment. Testing 3–6-year-olds in both the UK and rural Namibia established a developmental baseline: the youngest children in both cultures showed no significant illusion (local processing), proving Western global susceptibility is not innate at birth but emerges later in childhood (from 7–8 years in the UK). Adding urban Namibians from Opuwo, the nearest town to the Himba villages, provided a same-region comparison: sharing a northern Namibian background yet living amid cluttered urban scenery (with formal schooling), they showed significantly more illusion than rural Himba, shifting toward UK levels. Together, these two groups decisively ruled out a purely genetic explanation and demonstrated that childhood cultural habits and urban visual environments sculpt global versus local perception.",
         markScheme: [
           {
             point: "Identifies the confound of an adult-only UK vs rural Himba comparison (could be misattributed to genetics/ethnicity)",
             keywords: ["genetic", "inherited", "ethnic", "confound", "birth"],
           },
           {
-            point: "Explains developmental baseline (3–4-year-olds): BOTH cultures started with equally low Ebbinghaus error, proving global bias emerges across ages 5–10",
-            keywords: ["baseline", "equally low", "low", "5–10", "5 to 10", "emerges"],
+            point: "Explains developmental baseline (3–6-year-olds): NEITHER culture showed a significant Ebbinghaus illusion, proving global bias emerges later in childhood (from 7–8 years in the UK)",
+            keywords: ["baseline", "no significant", "no illusion", "7–8", "later", "emerges"],
           },
           {
             point: "Explains urban Opuwo comparison: same-region urban Namibians showed more illusion than rural Himba, shifting toward UK susceptibility",
@@ -560,14 +560,14 @@ export const morePapers: Paper[] = [
           },
         ],
         commonError:
-          "Describing Bremner et al.'s general results without explicitly explaining the **methodological logic** of *why* the age 3–4 baseline and the genetically matched Opuwo group rule out genetic explanations.",
+          "Describing Bremner et al.'s general results without explicitly explaining the **methodological logic** of *why* the age 3–6 baseline and the same-region Opuwo group rule out genetic explanations.",
         difficulty: "core",
         guideRef: "perceptual-set-culture",
         hints: [
           "Ask: if Bremner had tested *only* UK adults vs rural Himba adults, what biological claim could critics make?",
-          "Show how **age 3–4** checks *innateness at birth*, while the **Opuwo town group** separates *Namibian origin* from *urban visual environment*!",
+          "Show how **age 3–6** checks *innateness at birth*, while the **Opuwo town group** separates *Namibian origin* from *urban visual environment*!",
         ],
-        strategy: "Genetic confound → Age 3–4 baseline → Opuwo ethnic control → Synthesis",
+        strategy: "Genetic confound → Age 3–6 baseline → Opuwo same-region comparison → Synthesis",
       },
       {
         kind: "written",
@@ -684,15 +684,15 @@ export const morePapers: Paper[] = [
           "'Visual perception is shaped far more by **culture and personal experience** than by **innate biology**.' Discuss this statement using empirical evidence from Visual Perception. [6 marks]",
         marks: 6,
         modelAnswer:
-          "Substantial evidence supports the nurture side of this statement, showing how cultural environments and learned experience sculpt perception. Cross-culturally, Bremner et al. (2016) demonstrated that while 3–4-year-olds in both London and rural Namibia start with low Ebbinghaus illusion error, British participants grow strongly susceptible (global processing), rural Himba remain locally accurate, and urban Namibians in nearby Opuwo show more illusion than rural Himba — proving urban culture tunes contextual perception. Similarly, Segall et al. (1966) showed across 15 societies that rectangular carpentered architecture heightens Müller-Lyer illusions compared with circular Zulu huts, while Haber & Levin (2001) proved stored familiarity with invariant-sized objects sharpens outdoor distance estimates up to 100 m, and perceptual set studies (Bruner & Minturn, 1955; Gilchrist & Nesberg, 1952) confirm expectation and hunger bias interpretation. However, claiming culture matters 'far more' than biology understates powerful innate foundations. In Gibson & Walk (1960), 89% of crawling infants (24/27) and 100% of newborn precocial chicks and goat kids (<24 hours old, 0% deep crossings) avoided the deep Visual Cliff before trial-and-error falling experience, while Campos et al. (1970) recorded heart-rate deceleration showing depth detection by just 2 months. Furthermore, even Bremner et al.'s shared age 3–4 local accuracy and universal Gestalt grouping / binocular stereopsis depend on evolved visual biology. In conclusion, rather than culture outweighing biology, visual perception reflects an interactionist partnership: innate biological mechanisms supply rapid foundational depth and grouping early in life, atop which cultural upbringing and personal schemas progressively tune contextual interpretation.",
+          "Substantial evidence supports the nurture side of this statement, showing how cultural environments and learned experience sculpt perception. Cross-culturally, Bremner et al. (2016) demonstrated that while 3–6-year-olds in both the UK and rural Namibia show no significant Ebbinghaus illusion, British participants grow strongly susceptible (global processing), rural Himba remain locally accurate, and urban Namibians in nearby Opuwo show more illusion than rural Himba — proving urban culture tunes contextual perception. Similarly, Segall et al. (1966) showed across 17 societies that rectangular carpentered architecture heightens Müller-Lyer illusions compared with circular Zulu huts, while Haber & Levin (2001) showed stored familiarity with invariant-sized objects sharpens outdoor size estimates up to 100 m, and perceptual set studies (Bruner & Minturn, 1955; Gilchrist & Nesberg, 1952) confirm expectation and hunger bias interpretation. However, claiming culture matters 'far more' than biology understates powerful innate foundations. In Gibson & Walk (1960), 89% of crawling infants (24/27) and 100% of newborn precocial chicks and goat kids (<24 hours old, 0% deep crossings) avoided the deep Visual Cliff before trial-and-error falling experience, while Campos et al. (1970) recorded heart-rate deceleration showing depth detection by just 2 months. Furthermore, even Bremner et al.'s shared age 3–6 local accuracy and universal Gestalt grouping / binocular stereopsis depend on evolved visual biology. In conclusion, rather than culture outweighing biology, visual perception reflects an interactionist partnership: innate biological mechanisms supply rapid foundational depth and grouping early in life, atop which cultural upbringing and personal schemas progressively tune contextual interpretation.",
         markScheme: [
           {
             point: "Culture/nurture evidence 1: Bremner et al. (2016) UK vs rural Himba vs urban Opuwo Namibians Ebbinghaus divergence",
             keywords: ["bremner", "himba", "opuwo", "ebbinghaus", "global", "local"],
           },
           {
-            point: "Culture/nurture evidence 2: Segall et al. (1966) Carpentered-World Hypothesis (15 societies / Zulu round huts vs Müller-Lyer)",
-            keywords: ["segall", "carpentered", "zulu", "15", "müller-lyer", "muller-lyer"],
+            point: "Culture/nurture evidence 2: Segall et al. (1966) Carpentered-World Hypothesis (17 societies / Zulu round huts vs Müller-Lyer)",
+            keywords: ["segall", "carpentered", "zulu", "17", "müller-lyer", "muller-lyer"],
           },
           {
             point: "Personal experience/top-down evidence: Haber & Levin (2001) object familiarity up to 100 m OR perceptual set studies (Bruner & Minturn / Gilchrist & Nesberg / McGinnies)",
@@ -703,8 +703,8 @@ export const morePapers: Paper[] = [
             keywords: ["gibson", "visual cliff", "89%", "0%", "chicks", "goat"],
           },
           {
-            point: "Biological/nature counter-evidence 2: Campos et al. (1970) 2-month depth detection, Bremner age 3–4 shared baseline, or innate Gestalt/binocular wiring",
-            keywords: ["campos", "2 months", "3–4", "3 to 4", "gestalt", "stereopsis", "evolved"],
+            point: "Biological/nature counter-evidence 2: Campos et al. (1970) 2-month depth detection, Bremner age 3–6 shared baseline, or innate Gestalt/binocular wiring",
+            keywords: ["campos", "2 months", "3–6", "3 to 6", "gestalt", "stereopsis", "evolved"],
           },
           {
             point: "Balanced interactionist conclusion explicitly evaluating 'far more' (biological foundation + cultural/experiential tuning)",
@@ -717,7 +717,7 @@ export const morePapers: Paper[] = [
         guideRef: "perceptual-set-culture",
         hints: [
           "Build the **culture & experience** case with **Bremner et al. (2016)**, **Segall et al. (1966)**, and **Haber & Levin (2001) / perceptual set**.",
-          "Counter-balance with **innate biology**: **Gibson & Walk (1960)** (especially day-old chicks/goat kids!) + **Campos et al. (1970)** + Bremner's shared age 3–4 baseline.",
+          "Counter-balance with **innate biology**: **Gibson & Walk (1960)** (especially day-old chicks/goat kids!) + **Campos et al. (1970)** + Bremner's shared age 3–6 baseline.",
           "Conclude with an **interactionist** verdict directly addressing whether culture shapes perception 'far more' than biology!",
         ],
         strategy: "3 Nurture studies + 2 Nature counterpoints + Interactionist verdict",

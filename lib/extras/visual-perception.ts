@@ -7,7 +7,7 @@ export const extras: TopicExtras = {
     "In 1897, psychologist George Stratton wore special prisms for **eight straight days** that flipped the entire world upside-down and backwards — by Day 5, his visual cortex adapted so completely that he could walk and pour tea upright, and when he took the goggles off, the normal world looked strange and his movements were clumsy for a while!",
     "Patients with schizophrenia often **do NOT fall for Richard Gregory's Hollow Mask Illusion** — because their top-down 'faces are always convex' prior expectation is weaker, they accurately perceive the hollow inside of the mask!",
     "Chameleons can move both eyes independently, and instead of binocular disparity they judge exact insect-strike distance with **one eye** using super-precise lens accommodation!",
-    "In **Bremner et al.'s (2016)** Ebbinghaus illusion tests, traditional rural **Himba** adults in Namibia out-performed London university students by a huge margin — refusing to be tricked by giant or tiny surrounding circles because their culture trains razor-sharp **local attention**!",
+    "In **Bremner et al.'s (2016)** Ebbinghaus illusion tests, traditional rural **Himba** adults in Namibia out-performed UK adults by a huge margin — refusing to be tricked by giant or tiny surrounding circles because their culture trains razor-sharp **local attention**!",
   ],
   activities: [
     {

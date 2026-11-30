@@ -128,10 +128,10 @@ export const paper: ExamPaper = {
       question:
         "Describe **Bremner et al.'s (2016)** cross-cultural study of the **Ebbinghaus illusion** among the **Himba** of Namibia and British urban participants, and explain what it reveals about **nature vs nurture** in visual perception. [4 marks]",
       modelAnswer:
-        "Bremner et al. (2016) compared rural traditional Himba adults in open Namibian savannahs, urbanised Himba living in a Namibian town, and urban British participants on the Ebbinghaus illusion (judging which of two orange central circles was larger when surrounded by rings of large vs small context circles). Rural Himba were far less deceived by the surrounding context circles (showing local/analytic precision) than British participants, whereas urbanised Himba performed much closer to British adults! This demonstrates strong nurture/cultural shaping: rather than visual illusions being 100% biologically fixed (pure nature), growing up in cluttered urban environments trains holistic context integration.",
+        "Bremner et al. (2016) compared traditional rural Himba children and adults in Namibia, urban Namibians living in the town of Opuwo, and urban British participants on the Ebbinghaus illusion (judging which of two orange central circles was larger when surrounded by rings of large vs small context circles). Rural Himba were far less deceived by the surrounding context circles (showing local/analytic precision) than British participants, whereas urban Namibians in Opuwo showed more illusion than rural Himba! This demonstrates strong nurture/cultural shaping: rather than visual illusions being 100% biologically fixed (pure nature), growing up in cluttered urban environments trains holistic context integration.",
       markScheme: [
         {
-          point: "Describes groups & task accurately: rural Himba vs urban UK (and urbanised Himba) judging central circle sizes in the Ebbinghaus illusion",
+          point: "Describes groups & task accurately: rural Himba vs urban UK (and urban Namibians) judging central circle sizes in the Ebbinghaus illusion",
           keywords: ["himba", "british", "uk", "central circle", "surrounding"],
         },
         {
@@ -139,8 +139,8 @@ export const paper: ExamPaper = {
           keywords: ["less fooled", "less deceived", "less susceptible", "weaker illusion", "more accurate"],
         },
         {
-          point: "Notes the urbanised Himba comparison (living in town increased susceptibility toward UK levels)",
-          keywords: ["urbanis", "town", "moved to", "closer to"],
+          point: "Notes the urban Namibian (Opuwo) comparison (town living went with more illusion than among rural Himba)",
+          keywords: ["urban", "town", "opuwo", "more illusion", "closer to"],
         },
         {
           point: "Explains nature-nurture implication: perceptual set / context sensitivity is shaped by visual environment and culture (nurture), not purely innate",
@@ -353,7 +353,7 @@ export const paper: ExamPaper = {
       question:
         "Evaluate **Boniecki & Moore's (2003)** classroom token-economy study by explaining **one methodological strength** of its `ABA` design and **one practical/pedagogical limitation** of using tokens in schools. [4 marks]",
       modelAnswer:
-        "Methodological strength: Using a structured A–B–A reversal design (2-week baseline → token economy → token removal) inside a real university psychology lecture gave high ecological validity AND strong causal internal validity — watching participation jump from ~4.5 to ~10.8 remarks per class and immediately revert to baseline proved the tokens (not student familiarity over term) caused the rise. Practical limitation: Participation dropped straight back to baseline the day tokens stopped, showing extrinsic token economies create dependency ('no reward, no hand-raising'), can trigger the overjustification effect on genuinely curious students, and reward quick surface answers rather than deep thought.",
+        "Methodological strength: Using a structured A–B–A reversal design (4-meeting baseline → 4-meeting token economy → 3-meeting token removal) inside a real university psychology lecture gave high ecological validity AND strong causal internal validity — watching participation double during the token phase and then return to baseline when the tokens were removed proved the tokens (not student familiarity over term) caused the rise. Practical limitation: Participation dropped straight back to baseline the day tokens stopped, showing extrinsic token economies create dependency ('no reward, no hand-raising'), can trigger the overjustification effect on genuinely curious students, and reward quick surface answers rather than deep thought.",
       markScheme: [
         {
           point: "Strength: A-B-A baseline-intervention-return design OR natural real-classroom ecological validity / high inter-observer reliability",
@@ -470,7 +470,7 @@ export const paper: ExamPaper = {
       guideRef: "learning-behaviourist",
       difficulty: "core",
       question:
-        "Brown & Hanlon observed real parent-child conversations and noticed parents rarely correct **bad grammar** (*Child: 'Mama isn't boy, he girl!' → Mum: 'That's right!'*), correcting **factual truth** instead! Why is this observation a major problem for **Skinner's behaviourist theory**?",
+        "Brown & Hanlon observed real parent-child conversations and noticed parents rarely correct **bad grammar** (*Child: 'Mama isn't boy, he a girl!' → Mum: 'That's right!'*), correcting **factual truth** instead! Why is this observation a major problem for **Skinner's behaviourist theory**?",
       options: [
         "Because it demonstrates that toddlers fail to understand basic gender concepts or Piagetian object permanence until caregivers explicitly drill textbook sentence structure",
         "Because it proves caregivers almost never speak or respond contingently to young children at home, contradicting Goldstein et al.'s findings on early infant vocalisations",
@@ -479,9 +479,9 @@ export const paper: ExamPaper = {
       ],
       answerIndex: 3,
       explanation:
-        "If syntax depended on operant reinforcement of correct grammar, praising factually true *ungrammatical* speech (*'he girl!' → 'That's right!'*) should lock errors in! Rapid universal grammar mastery despite zero systematic grammar shaping supports Chomsky's **LAD**.",
+        "If syntax depended on operant reinforcement of correct grammar, praising factually true *ungrammatical* speech (*'he a girl!' → 'That's right!'*) should lock errors in! Rapid universal grammar mastery despite zero systematic grammar shaping supports Chomsky's **LAD**.",
       hints: [
-        "Mum just praised *'Mama isn't boy, he girl!'* with *'That's right!'* — what did she accidentally reinforce?",
+        "Mum just praised *'Mama isn't boy, he a girl!'* with *'That's right!'* — what did she accidentally reinforce?",
         "Yet every child still masters grammar anyway!",
       ],
       strategy: "Parents reinforce truth, not syntax — yet syntax still blossoms (critique of Skinner)",

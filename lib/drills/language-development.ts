@@ -394,7 +394,7 @@ export const drills: Drill[] = [
           {
             ans: ["hewitt", "hewitt (2022)", "hewitt 2022"],
             trap: "berko",
-            desc: `conducted **naturalistic qualitative case studies** observing how young children's repetitive **transporting and enveloping play schemas** scaffold relational language`,
+            desc: `conducted **qualitative case studies of four nursery children** (observations plus parent and nursery-worker interviews) linking their **schemas** to the words they were learning`,
           },
           {
             ans: ["berko", "jean berko", "berko gleason", "berko (1958)"],

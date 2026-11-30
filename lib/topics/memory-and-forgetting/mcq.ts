@@ -97,7 +97,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Sentence-fit questions required **deep semantic processing** of meaning, producing roughly **81%** recognition (up to 96% for 'Yes' items), compared with ~57% for **phonemic** rhyme questions and ~18% for **structural** capital-letter questions.",
+          "Sentence-fit questions required **deep semantic processing** of meaning, producing roughly **81%** recognition on 'Yes' trials, compared with ~48% for **phonemic** rhyme questions and ~15% for **structural** capital-letter questions.",
         difficulty: "warmup",
         guideRef: "working-memory-levels",
         hints: ["Rank Craik & Tulving's three levels from shallowest (appearance) to deepest (meaning)."],
@@ -1500,7 +1500,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "memory-and-forgetting-m4-q10",
         question:
-          "In **Craik & Tulving (1975)**, why did target words receiving a **'Yes'** answer to a semantic sentence question (up to **96%** recognition) outperform target words receiving a **'No'** answer at the same semantic level?",
+          "In **Craik & Tulving (1975)**, why did target words receiving a **'Yes'** answer to a semantic sentence question (about **81%** recognition, versus about 49% for 'No') outperform target words receiving a **'No'** answer at the same semantic level?",
         options: [
           "'Yes' words were flashed on the tachistoscope for 2 full seconds instead of 200 milliseconds",
           "'Yes' target words integrated richly and meaningfully into the sentence context, creating a more elaborate trace",
@@ -1509,7 +1509,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "When a target word fitted the sentence (**'Yes'**), it formed a **rich, integrated semantic association** with the context (e.g. *'The girl placed the **watch** on the table'*), producing up to **96%** recognition. Exposure duration remained strictly **200 ms** and the test stayed unexpected for every trial.",
+          "When a target word fitted the sentence (**'Yes'**), it formed a **rich, integrated semantic association** with the context (e.g. *'The girl placed the **watch** on the table'*), producing about **81%** recognition (versus about 49% for 'No' words). Exposure duration remained strictly **200 ms** and the test stayed unexpected for every trial.",
         difficulty: "core",
         guideRef: "working-memory-levels",
         hints: [
@@ -2023,17 +2023,17 @@ export const mcqPapers: Paper[] = [
         options: [
           "Primacy ~70%+ · Middle ~20–30% · Recency ~80%+",
           "Primacy ~20–30% · Middle ~80%+ · Recency ~70%+",
-          "Primacy ~18% · Middle ~57% · Recency ~81%",
+          "Primacy ~15% · Middle ~48% · Recency ~81%",
           "Primacy ~96% · Middle ~90% · Recency ~15%",
         ],
         answerIndex: 0,
         explanation:
-          "Murdock's classic U-curve shows high recall at the start (**primacy ~70%+**, rehearsed into LTM), a deep trough in the middle (**~20–30%**, STM full and later displaced), and even higher recall at the very end (**recency ~80%+**, still sitting in STM). Watch out for the **18% / 57% / 81%** distractor — those exact figures belong to **Craik & Tulving (1975)**!",
+          "Murdock's classic U-curve shows high recall at the start (**primacy ~70%+**, rehearsed into LTM), a deep trough in the middle (**~20–30%**, STM full and later displaced), and even higher recall at the very end (**recency ~80%+**, still sitting in STM). Watch out for the **15% / 48% / 81%** distractor — those exact figures belong to **Craik & Tulving (1975)**!",
         difficulty: "core",
         guideRef: "processes-and-msm",
         hints: [
           "Visualise a U-shape: high on the left, low in the middle, highest on the far right.",
-          "Do not confuse Murdock's U-curve percentages with Craik & Tulving's 18% / 57% / 81% staircase!",
+          "Do not confuse Murdock's U-curve percentages with Craik & Tulving's 15% / 48% / 81% staircase!",
         ],
         strategy: "Match exact benchmark percentages to the right study",
       },
@@ -2135,7 +2135,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "**Consolidation** into distributed **neocortical LTM** unfolds gradually over time. Thus, when the hippocampus is damaged (as in **H.M.**, who lost roughly **1–11 years** pre-surgery), recently acquired pre-injury memories not yet fully transferred to the neocortex are lost, while older consolidated childhood traces survive.",
+          "**Consolidation** into distributed **neocortical LTM** unfolds gradually over time. Thus, when the hippocampus is damaged (as in **H.M.**, who lost roughly the **1–2 years** before surgery; later testing suggested up to ~11 years), recently acquired pre-injury memories not yet fully transferred to the neocortex are lost, while older consolidated childhood traces survive.",
         difficulty: "core",
         guideRef: "brain-and-amnesia",
         hints: [
