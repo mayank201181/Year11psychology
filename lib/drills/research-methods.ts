@@ -19,7 +19,7 @@ const CONTEXTS = [
   { unit: "words", label: "words recalled on a serial memory test" },
   { unit: "ms", label: "reaction times (ms) on a visual-search task" },
   { unit: "s", label: "latencies (seconds) before helping a confederate" },
-  { unit: "points", label: "empathy scores on a 30-point self-report scale" },
+  { unit: "points", label: "empathy scores on a self-report questionnaire" },
   { unit: "errors", label: "tracking errors during a sleep-deprivation trial" },
   { unit: "mm", label: "size-estimation errors (mm) on the Müller-Lyer illusion" },
 ] as const;
@@ -199,7 +199,7 @@ export const drills: Drill[] = [
 
       if (modeKind === "outlier-choice") {
         const b = rng.int(10, 24);
-        const normal = [b, b + 1, b + 2, b + 2, b + 3, b + 4];
+        const normal = [b, b + 1, b + 2, b + 3, b + 4, b + 5];
         const outlier = b + rng.int(65, 120);
         const all = rng.shuffle([...normal, outlier]);
         return {
@@ -207,7 +207,7 @@ export const drills: Drill[] = [
           answer: { type: "text", accept: ["median"], display: "median" },
           solution: [
             `The extreme outlier (\`${outlier}\`) pulls the **mean** sharply upward away from the other 6 scores.`,
-            `The **median** (\`${b + 2}\`) sits in the middle of the ordered scores and is completely unaffected by extreme outliers.`,
+            `The **median** (\`${b + 3}\`) sits in the middle of the ordered scores and is completely unaffected by extreme outliers.`,
           ],
           hint: "Which measure of central tendency resists extreme anomalous outliers?",
           traps: [
@@ -790,7 +790,7 @@ export const drills: Drill[] = [
         const sumParts = a + b + c;
         const k = rng.int(3, 7);
         const sampleSize = sumParts * k * 2; // divisible by 2 for condition split!
-        const popMult = rng.int(8, 20);
+        const popMult = rng.int(30, 60);
         const popTotal = sumParts * popMult;
         const y11Sample = b * k * 2;
         const y11CondA = b * k;

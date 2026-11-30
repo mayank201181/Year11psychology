@@ -20,7 +20,7 @@ export const extras: TopicExtras = {
         "Track three days under each style and compare total focused minutes completed plus your 1–10 enjoyment rating.",
       ],
       maths:
-        "Locke & Latham (1990) showed specific, moderately challenging goals sharpen attention and self-monitoring, while self-chosen methods preserve Deci & Ryan's **autonomy** so targets feel empowering rather than controlling.",
+        "Locke & Latham (1990) showed specific, challenging goals sharpen attention and self-monitoring, while self-chosen methods preserve Deci & Ryan's **autonomy** so targets feel empowering rather than controlling.",
     },
     {
       title: "Spot the 'Push', 'Pull' & Nostalgia in Real Adverts",

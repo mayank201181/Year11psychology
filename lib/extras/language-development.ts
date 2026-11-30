@@ -2,7 +2,7 @@ import type { TopicExtras } from "../types.ts";
 
 export const extras: TopicExtras = {
   hook:
-    "Newborn babies only **two days old** already cry with the rising or falling melody of their mother's native language heard inside the womb — French newborns cry with a rising pitch contour, while German newborns cry with a falling contour (Mampe et al., 2009)!",
+    "Newborn babies only **two to five days old** already cry with the rising or falling melody of their mother's native language heard inside the womb — French newborns cry with a rising pitch contour, while German newborns cry with a falling contour (Mampe et al., 2009)!",
   didYouKnow: [
     "Congenitally deaf babies exposed to sign language **babble silently with their hands** (*manual babbling*) at 6–10 months using slower, rhythmic sign-syllable rhythms completely distinct from random infant waving (Petitto & Marentette, 1991).",
     "In **Brown & Hanlon's (1970)** classic transcripts of Adam, Eve and Sarah, when a toddler said *'Mama isn't boy, he girl'*, the mother cheerfully replied *'That's right!'* — proving parents reinforce **factual truth**, not grammar, yet children still fix their grammar!",
@@ -13,7 +13,7 @@ export const extras: TopicExtras = {
     {
       title: "Run Your Own Family 'Wug' & Overregularisation Mini-Lab",
       emoji: "🐦",
-      materials: ["2 index cards with cartoon doodles", "Informed parental consent if testing a younger cousin/sibling (aged 3–6)"],
+      materials: ["3 index cards with cartoon doodles", "Informed parental consent if testing a younger cousin/sibling (aged 3–6)"],
       steps: [
         "Draw one imaginary creature labelled **'1 blick'** on Card 1, and two of them on Card 2. Draw someone doing an imaginary action (**'spow'**) on Card 3.",
         "Say: *'This is a blick. Now there is another one. There are two \_\_\_?'* and *'Every day she spows. Yesterday she \_\_\_?'*",
@@ -32,7 +32,7 @@ export const extras: TopicExtras = {
         "Now try asking your partner to dance *'There WAS clover 2 km east YESTERDAY, Watch Out For Spiders!'* — notice immediately why Hockett's **productivity** and **temporal displacement** fail!",
       ],
       maths:
-        "von Frisch (1967) won the Nobel Prize for decoding this innate vector transformation (gravity angle ↔ solar azimuth), while Hockett's design features clarify why closed genetic codes differ from open-ended human syntax.",
+        "von Frisch (1967) shared the 1973 Nobel Prize for decoding this innate vector transformation (gravity angle ↔ solar azimuth), while Hockett's design features clarify why closed genetic codes differ from open-ended human syntax.",
     },
   ],
   bonusDiagrams: [

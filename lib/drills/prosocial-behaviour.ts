@@ -114,7 +114,7 @@ export const drills: Drill[] = [
       }
 
       // Tier 3: Expected helper count + non-helper count across N trials
-      const trials = rng.pick([40, 50, 60, 80, 120, 150, 200]);
+      const trials = rng.pick([40, 60, 80, 100, 120, 160, 200]);
       const soloPct = rng.pick([75, 80, 85, 90]);
       const groupPct = rng.pick([10, 20, 25, 30, 35, 40]);
       const soloHelpers = clean((trials * soloPct) / 100);

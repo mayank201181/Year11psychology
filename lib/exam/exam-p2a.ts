@@ -83,7 +83,7 @@ export const paper: ExamPaper = {
       guideRef: "gibson-direct-theory",
       difficulty: "warmup",
       question:
-        "In **Gibson & Walk's (1960)** classic infant depth-perception study (`Visual Cliff`), did **bottom-up** or **top-down** processing guide 6-month-old infants to refuse crawling over the apparent drop?",
+        "In **Gibson & Walk's (1960)** classic infant depth-perception study (`Visual Cliff`), did **bottom-up** or **top-down** processing guide 6–14-month-old infants to refuse crawling over the apparent drop?",
       answer: {
         type: "text",
         accept: ["bottom-up", "bottom up", "bottom-up processing", "direct"],
@@ -194,7 +194,7 @@ export const paper: ExamPaper = {
       question:
         "Evaluate **Gibson's Direct Theory of Perception** by giving **one strength** (using **Gibson & Walk 1960** or real-world motion) and **one limitation** regarding **visual illusions**. [3 marks]",
       modelAnswer:
-        "Strength: Gibson's theory has high ecological validity for everyday movement (pilots landing planes via optic flow and texture gradients) and is supported by Gibson & Walk's (1960) Visual Cliff, where 6-month-old infants with minimal crawling experience refused the 'deep' side, pointing to innate bottom-up depth detection. Limitation: Because Gibson insists the optic array provides unambiguous, accurate perception without cognitive inference, his theory struggles to explain why humans systematically misperceive 2D geometric illusions (such as the Ponzo or Müller-Lyer) or ambiguous figures like the Necker cube.",
+        "Strength: Gibson's theory has high ecological validity for everyday movement (pilots landing planes via optic flow and texture gradients) and is supported by Gibson & Walk's (1960) Visual Cliff, where 6–14-month-old infants who had only recently begun crawling refused the 'deep' side, pointing to innate bottom-up depth detection. Limitation: Because Gibson insists the optic array provides unambiguous, accurate perception without cognitive inference, his theory struggles to explain why humans systematically misperceive 2D geometric illusions (such as the Ponzo or Müller-Lyer) or ambiguous figures like the Necker cube.",
       markScheme: [
         {
           point: "Strength: Visual Cliff infant innate depth support (Gibson & Walk 1960) OR real-world ecological movement / optic flow",

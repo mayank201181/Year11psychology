@@ -156,7 +156,7 @@ export const drills: Drill[] = [
           ],
         };
       } else {
-        const baselineMins = rng.pick([16, 20, 24, 25, 30, 40]);
+        const baselineMins = rng.pick([16, 20, 24, 30, 40, 50]);
         const dropPct = rng.pick([20, 25, 30, 40, 50]);
         const afterMins = roundTo(baselineMins * (1 - dropPct / 100), 1);
         const duringMins = baselineMins + rng.int(6, 14);

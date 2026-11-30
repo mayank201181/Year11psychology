@@ -45,6 +45,6 @@ export const extras: TopicExtras = {
   history: {
     title: "Clever Hans (1907) — The Horse Who Exposed Investigator Effects",
     story:
-      "Wilhelm von Osten genuinely believed he had taught his stallion, Clever Hans, arithmetic. Hans could tap out '12' when strangers asked 'What is 3 × 4?' Psychologist Oskar Pfungst ran a systematic series of controlled experiments: when the questioner stood behind a screen *or* did not know the answer themselves, Hans's accuracy plunged to 0%! Hans was actually reading microscopic involuntary posture shifts — a 1-millimetre tilt of the questioner's head and eyebrows — the instant Hans reached the right tap count. Pfungst's discovery proved that honest researchers can unconsciously cue answers, inspiring the **double-blind procedure** across modern psychology and medicine.",
+      "Wilhelm von Osten genuinely believed he had taught his stallion, Clever Hans, arithmetic. Hans could tap out '12' when strangers asked 'What is 3 × 4?' Psychologist Oskar Pfungst ran a systematic series of controlled experiments: when the questioner stood behind a screen *or* did not know the answer themselves, Hans's accuracy plunged to almost nothing (about 6%)! Hans was actually reading microscopic involuntary posture shifts — a 1-millimetre tilt of the questioner's head and eyebrows — the instant Hans reached the right tap count. Pfungst's discovery proved that honest researchers can unconsciously cue answers, inspiring the **double-blind procedure** across modern psychology and medicine.",
   },
 };

@@ -417,7 +417,7 @@ export const paper: ExamPaper = {
       guideRef: "bystander-apathy",
       difficulty: "warmup",
       question:
-        "Put the **first four steps** of **Latané & Darley's (1968) 5-Step Cognitive Decision Model** of bystander intervention in the **correct order** (before Step 5: *Engage in helping action*):",
+        "Put the **first four steps** of **Latané & Darley's (1970) 5-Step Cognitive Decision Model** of bystander intervention in the **correct order** (before Step 5: *Engage in helping action*):",
       options: [
         "1. Assume personal responsibility → 2. Notice event → 3. Know how to help → 4. Interpret as emergency",
         "1. Notice event → 2. Interpret as emergency → 3. Assume personal responsibility → 4. Know how to help",

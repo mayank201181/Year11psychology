@@ -394,7 +394,7 @@ export const drills: Drill[] = [
         const reduction = (day1Errors * targetPct) / 100;
         const day3Errors = day1Errors - reduction;
         return {
-          prompt: `Amnesia patient ${patient} (aged ${age}, hippocampal lesion like **H.M.**) completes **Corkin's mirror-drawing star task**: boundary errors fall from **${day1Errors} errors** on Day 1 to **${day3Errors} errors** on Day 3. Calculate the **percentage reduction** in boundary errors from Day 1 to Day 3.`,
+          prompt: `Amnesia patient ${patient} (aged ${age}, hippocampal lesion like **H.M.**) completes **Milner's (1962) mirror-drawing star task**: boundary errors fall from **${day1Errors} errors** on Day 1 to **${day3Errors} errors** on Day 3. Calculate the **percentage reduction** in boundary errors from Day 1 to Day 3.`,
           answer: { type: "number", value: targetPct },
           solution: [
             `Error reduction = ${day1Errors} − ${day3Errors} = ${reduction} errors.`,

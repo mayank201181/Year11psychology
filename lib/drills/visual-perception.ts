@@ -15,8 +15,8 @@ const OBJECTS = [
 const ILLUSIONS = [
   "Müller-Lyer outward-fin shaft",
   "Ponzo upper railway bar",
-  "Ebbinghaus small-inducer target circle",
-  "vertical line in the Horizontal–Vertical illusion",
+  "Müller-Lyer line with outward-pointing fins",
+  "far (upper) bar in the Ponzo converging-lines illusion",
 ] as const;
 
 export const drills: Drill[] = [

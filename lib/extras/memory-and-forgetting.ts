@@ -5,7 +5,7 @@ export const extras: TopicExtras = {
   didYouKnow: [
     "After Henry Molaison (patient H.M.) passed away in 2008 at age 82, neuroscientists sliced his preserved brain into 2,401 ultra-thin sections streamed live online to map his exact hippocampal lesion in 3D!",
     "London black-cab drivers who pass 'The Knowledge' (memorising 25,000 streets and 20,000 landmarks) physically grow significantly larger **posterior hippocampi** than control adults (Maguire et al., 2000).",
-    "In Godden & Baddeley's (1975) underwater experiment, divers wore heavy breathing gear 20 feet down off the coast of Scotland — and forgot nearly a third of words learned on land simply because the beach cues were missing!",
+    "In Godden & Baddeley's (1975) underwater experiment, divers wore heavy breathing gear 20 feet down off the coast of Scotland — and recalled roughly 40% fewer of the words learned on land when tested underwater simply because the beach cues were missing!",
     "World memory champions who memorise 1,000+ digits in 15 minutes have completely ordinary brain anatomy — fMRI scans show they simply turn numbers into vivid **visuo-spatial** stories along familiar routes (*Method of Loci*).",
   ],
   activities: [

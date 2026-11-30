@@ -59,7 +59,7 @@ export const paper: ExamPaper = {
       guideRef: "perceptual-set-culture",
       difficulty: "core",
       question:
-        "In Bruner & Minturn's (1955) classic **perceptual set** experiment, an identical broken figure (`I3`) was perceived as the **letter 'B'** by participants primed with `A, C, D, E` — and as the **number '13'** by participants primed with `12, 14, 15, 16`! Which factor shaped their perception?",
+        "In Bruner & Minturn's (1955) classic **perceptual set** experiment, an identical broken figure (`I3`) was perceived as the **letter 'B'** by participants first shown the letters `L, M, Y, A` — and as the **number '13'** by participants first shown the numbers `16, 17, 10, 12`! Which factor shaped their perception?",
       options: [
         "Biological motivation and hunger (deprivation-driven salience)",
         "Bottom-up optic flow invariants (Gibson's direct array pickup)",
