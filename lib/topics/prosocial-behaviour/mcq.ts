@@ -30,7 +30,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "prosocial-behaviour-m1-q02",
         question:
-          "In **Latané & Darley's (1968)** intercom seizure laboratory experiment, what were the percentages of participants who reported the emergency before the end of the seizure when they believed **0**, **1**, or **4** other bystanders were also listening?",
+          "In **Darley & Latané's (1968)** intercom seizure laboratory experiment, what were the percentages of participants who reported the emergency before the end of the seizure when they believed **0**, **1**, or **4** other bystanders were also listening?",
         options: [
           "50%, 62%, and 95%",
           "85%, 62%, and 31%",
@@ -39,7 +39,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Latané & Darley (1968) found that 85% reported the seizure when alone with the victim (0 other bystanders), 62% when 1 other bystander was believed present, and 31% when 4 other bystanders were believed present. Note that 95% and 50% belong to Piliavin et al. (1969).",
+          "Darley & Latané (1968) found that 85% reported the seizure when alone with the victim (0 other bystanders), 62% when 1 other bystander was believed present, and 31% when 4 other bystanders were believed present. Note that 95% and 50% belong to Piliavin et al. (1969).",
         difficulty: "warmup",
         guideRef: "bystander-apathy",
         hints: [
@@ -73,7 +73,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "prosocial-behaviour-m1-q04",
         question:
-          "Why did **Latané & Darley (1968)** place each New York University student in a separate soundproof cubicle using a one-way intercom turn system?",
+          "Why did **Darley & Latané (1968)** place each New York University student in a separate soundproof cubicle using a one-way intercom turn system?",
         options: [
           "To prevent participants from withdrawing before the 6-minute seizure recording ended",
           "To maximise mundane realism by mimicking everyday face-to-face conversations",
@@ -137,7 +137,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "prosocial-behaviour-m1-q07",
         question:
-          "How did **Piliavin et al.'s (1969)** findings regarding **bystander group size** compare with **Latané & Darley's (1968)** laboratory seizure findings?",
+          "How did **Piliavin et al.'s (1969)** findings regarding **bystander group size** compare with **Darley & Latané's (1968)** laboratory seizure findings?",
         options: [
           "Both studies found that larger groups sharply slowed helping due to diffusion of responsibility.",
           "Piliavin et al. found diffusion of responsibility for the cane victim but reverse diffusion for the drunk victim.",
@@ -146,7 +146,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Contrary to Latané & Darley (1968), Piliavin et al. (1969) found zero evidence of diffusion of responsibility on the subway: larger groups (7+ passengers) had shorter response latencies for the cane victim than small groups (1–3) because the collapse was visually unmistakable and passengers were trapped in the carriage.",
+          "Contrary to Darley & Latané (1968), Piliavin et al. (1969) found zero evidence of diffusion of responsibility on the subway: larger groups (7+ passengers) had shorter response latencies for the cane victim than small groups (1–3) because the collapse was visually unmistakable and passengers were trapped in the carriage.",
         difficulty: "core",
         guideRef: "cost-reward-piliavin",
         hints: [
@@ -247,7 +247,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "prosocial-behaviour-m1-q12",
         question:
-          "Which ethical criticism applies **specifically** to **Piliavin et al.'s (1969)** subway field experiment in a way that did *not* apply to **Latané & Darley's (1968)** laboratory study?",
+          "Which ethical criticism applies **specifically** to **Piliavin et al.'s (1969)** subway field experiment in a way that did *not* apply to **Darley & Latané's (1968)** laboratory study?",
         options: [
           "Participants were deceived about the true aim of the emergency",
           "Participants experienced temporary emotional arousal when witnessing an emergency",
@@ -313,7 +313,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "prosocial-behaviour-m1-q15",
         question:
-          "Which methodological advantage makes **Latané & Darley (1968)** stronger than **Piliavin et al. (1969)** for establishing a strict **cause-and-effect** relationship between group size and helping?",
+          "Which methodological advantage makes **Darley & Latané (1968)** stronger than **Piliavin et al. (1969)** for establishing a strict **cause-and-effect** relationship between group size and helping?",
         options: [
           "Naturalistic commuter behaviour free from laboratory artificiality",
           "A much larger sample of 4,450 diverse urban adults",
@@ -379,7 +379,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "prosocial-behaviour-m1-q18",
         question:
-          "During post-experiment interviews in **Latané & Darley (1968)**, participants who had **not** reported the simulated seizure showed sweaty palms, trembling hands, and acute anxiety. What did this reveal about bystander non-intervention?",
+          "During post-experiment interviews in **Darley & Latané (1968)**, participants who had **not** reported the simulated seizure showed sweaty palms, trembling hands, and acute anxiety. What did this reveal about bystander non-intervention?",
         options: [
           "Non-helpers experienced intense moral conflict and emotional distress rather than cold indifference or callousness.",
           "Non-helpers had completely failed Step 1 by failing to notice the victim's choking sounds over the intercom.",
@@ -422,7 +422,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "prosocial-behaviour-m1-q20",
         question:
-          "In **Latané & Darley's (1968)** intercom seizure study, how did **mean response latency** (time taken to report the emergency) change across the **2-person (0 others)**, **3-person (1 other)**, and **6-person (4 others)** conditions?",
+          "In **Darley & Latané's (1968)** intercom seizure study, how did **mean response latency** (time taken to report the emergency) change across the **2-person (0 others)**, **3-person (1 other)**, and **6-person (4 others)** conditions?",
         options: [
           "It stayed constant at roughly 52 seconds across all three perceived group sizes.",
           "It fell from 166 seconds when alone to 93 seconds with 1 other listener and 52 seconds with 4 others.",
@@ -1065,7 +1065,7 @@ export const mcqPapers: Paper[] = [
         question:
           "Which of these four prosocial behaviour studies used a **naturalistic field experiment** with covert observers?",
         options: [
-          "Latané & Darley (1968)",
+          "Darley & Latané (1968)",
           "Rushton et al. (1986)",
           "Prot et al. (2014)",
           "Piliavin, Rodin & Piliavin (1969)",
@@ -1128,7 +1128,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "prosocial-behaviour-m3-q12",
         question:
-          "Why does **Prot et al. (2014)** have dramatically higher **population generalisability** than **Latané & Darley (1968)**?",
+          "Why does **Prot et al. (2014)** have dramatically higher **population generalisability** than **Darley & Latané (1968)**?",
         options: [
           "Prot et al. randomly sampled 72 male and female university undergraduates in New York, whereas Latané & Darley tested only a single clinical case.",
           "Prot et al. observed 4,450 commuting adults covertly on public subway trains across Manhattan, whereas Latané & Darley tested only preschool infants.",
@@ -1137,7 +1137,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Latané & Darley (1968) used an ethnocentric sample of 72 students from one New York university (WEIRD sample). Prot et al. (2014) sampled 2,202 youths across Australia, China, Croatia, Germany, Japan, Romania, and the USA plus 3,034 youths in Singapore, spanning collectivist and individualist cultures.",
+          "Darley & Latané (1968) used an ethnocentric sample of 72 students from one New York university (WEIRD sample). Prot et al. (2014) sampled 2,202 youths across Australia, China, Croatia, Germany, Japan, Romania, and the USA plus 3,034 youths in Singapore, spanning collectivist and individualist cultures.",
         difficulty: "core",
         guideRef: "media-parental-influences",
         hints: [
@@ -1373,7 +1373,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "prosocial-behaviour-m4-q03",
         question:
-          "Which experimental design did **Latané & Darley (1968)** use to test the **2-person, 3-person, and 6-person** intercom conditions, and why was this choice necessary?",
+          "Which experimental design did **Darley & Latané (1968)** use to test the **2-person, 3-person, and 6-person** intercom conditions, and why was this choice necessary?",
         options: [
           "Repeated measures design, because every student needed to hear the seizure three times to test learning",
           "Matched pairs design, because monozygotic and dizygotic twins were paired across separate cubicles",
@@ -1382,12 +1382,12 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Latané & Darley (1968) used an independent measures design where each New York University student experienced only one perceived group size; hearing the staged seizure a second time would destroy deception and create massive order effects. Students often mislabel laboratory experiments as repeated measures without checking whether deception can be repeated.",
+          "Darley & Latané (1968) used an independent measures design where each New York University student experienced only one perceived group size; hearing the staged seizure a second time would destroy deception and create massive order effects. Students often mislabel laboratory experiments as repeated measures without checking whether deception can be repeated.",
         difficulty: "core",
         guideRef: "bystander-apathy",
         hints: [
           "Could the same participant convincingly believe the exact same confederate had a sudden seizure three separate times?",
-          "Recall the exact design named in the Latané & Darley (1968) study summary.",
+          "Recall the exact design named in the Darley & Latané (1968) study summary.",
         ],
         strategy: "Match experimental design to procedural logic",
       },
@@ -1417,7 +1417,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "prosocial-behaviour-m4-q05",
         question:
-          "A lecturer faints in front of **25** seated university students. Assuming equal **diffusion of responsibility** across all potential helpers, what percentage of personal duty rests on each student, and how does this compare with **Latané & Darley's (1968)** 6-person intercom condition?",
+          "A lecturer faints in front of **25** seated university students. Assuming equal **diffusion of responsibility** across all potential helpers, what percentage of personal duty rests on each student, and how does this compare with **Darley & Latané's (1968)** 6-person intercom condition?",
         options: [
           "4% per student — one-fifth of the 20% share held by each of the 5 listeners in the 6-person intercom group",
           "25% per student — slightly more than the 20% share held by each listener in the 6-person intercom group",
@@ -1700,7 +1700,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "prosocial-behaviour-m4-q18",
         question:
-          "Why was measuring **both** the **percentage helping before the end of the seizure** AND **mean response latency in seconds** a methodological strength in **Latané & Darley (1968)**?",
+          "Why was measuring **both** the **percentage helping before the end of the seizure** AND **mean response latency in seconds** a methodological strength in **Darley & Latané (1968)**?",
         options: [
           "It eliminated the need for post-experiment debriefing because quantitative timers caused no distress.",
           "It converted an artificial laboratory study into a naturalistic field experiment with high mundane realism.",
@@ -2257,7 +2257,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "prosocial-behaviour-m6-q03",
         question:
-          "In **Clary & Miller's (1986)** study of civil-rights and crisis-hotline volunteers, what happened to volunteers whose parents verbally preached generosity while rarely volunteering themselves (*'hypocritical' models*)?",
+          "In **Clary & Miller's (1986)** study of crisis-hotline volunteers, what happened to volunteers whose parents verbally preached generosity while rarely volunteering themselves (*'hypocritical' models*)?",
         options: [
           "They stayed committed longer than all other volunteers because verbal lectures outweighed parental behaviour.",
           "They refused to sign up for any charity work at all because verbal preaching suppressed all empathy.",
@@ -2390,14 +2390,14 @@ export const mcqPapers: Paper[] = [
         question:
           "Which option accurately matches each of these **four prosocial behaviour studies** to its primary **research method**?",
         options: [
-          "Latané & Darley (1968) = field experiment; Piliavin et al. (1969) = lab experiment; Rushton (2004) = longitudinal panel; Prot et al. (2014) = twin study",
-          "Latané & Darley (1968) = correlational survey; Piliavin et al. (1969) = case study; Rushton (2004) = lab experiment; Prot et al. (2014) = field experiment",
-          "Latané & Darley (1968) = lab experiment; Piliavin et al. (1969) = twin study; Rushton (2004) = field experiment; Prot et al. (2014) = lab experiment",
-          "Latané & Darley (1968) = lab experiment; Piliavin et al. (1969) = field experiment; Rushton (2004) = twin correlational questionnaire; Prot et al. (2014) = cross-sectional & longitudinal surveys",
+          "Darley & Latané (1968) = field experiment; Piliavin et al. (1969) = lab experiment; Rushton (2004) = longitudinal panel; Prot et al. (2014) = twin study",
+          "Darley & Latané (1968) = correlational survey; Piliavin et al. (1969) = case study; Rushton (2004) = lab experiment; Prot et al. (2014) = field experiment",
+          "Darley & Latané (1968) = lab experiment; Piliavin et al. (1969) = twin study; Rushton (2004) = field experiment; Prot et al. (2014) = lab experiment",
+          "Darley & Latané (1968) = lab experiment; Piliavin et al. (1969) = field experiment; Rushton (2004) = twin correlational questionnaire; Prot et al. (2014) = cross-sectional & longitudinal surveys",
         ],
         answerIndex: 3,
         explanation:
-          "Accurately classifying core methods is essential for CIE 0266 Paper 1: Latané & Darley (1968) ran a controlled laboratory experiment; Piliavin et al. (1969) ran a naturalistic field experiment; Rushton (2004) ran a non-experimental twin questionnaire correlation; and Prot et al. (2014) combined a 7-country cross-sectional survey with a 2-year longitudinal survey.",
+          "Accurately classifying core methods is essential for CIE 0266 Paper 1: Darley & Latané (1968) ran a controlled laboratory experiment; Piliavin et al. (1969) ran a naturalistic field experiment; Rushton (2004) ran a non-experimental twin questionnaire correlation; and Prot et al. (2014) combined a 7-country cross-sectional survey with a 2-year longitudinal survey.",
         difficulty: "core",
         guideRef: "bystander-apathy",
         hints: [
@@ -2410,7 +2410,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "prosocial-behaviour-m6-q10",
         question:
-          "Why is **Latané & Darley's (1968)** intercom seizure study frequently evaluated as having **low ecological validity** despite its high internal validity?",
+          "Why is **Darley & Latané's (1968)** intercom seizure study frequently evaluated as having **low ecological validity** despite its high internal validity?",
         options: [
           "Because participants were never randomly allocated to the 2-, 3-, or 6-person group conditions",
           "Because the researchers failed to standardise the timing of the confederate's choking sounds across trials",
@@ -2498,7 +2498,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "prosocial-behaviour-m6-q14",
         question:
-          "Deceiving New York University students into believing a fellow participant was choking during a severe epileptic seizure created acute psychological distress in **Latané & Darley (1968)**. How did the researchers partially mitigate this ethical breach?",
+          "Deceiving New York University students into believing a fellow participant was choking during a severe epileptic seizure created acute psychological distress in **Darley & Latané (1968)**. How did the researchers partially mitigate this ethical breach?",
         options: [
           "By conducting a thorough post-experiment debriefing revealing the pre-recorded tape and reassuring every student that nobody had been harmed",
           "By paying every participant who left their cubicle early a large cash prize for altruism",
@@ -2569,7 +2569,7 @@ export const mcqPapers: Paper[] = [
           "Darley & Batson (1973) / Piliavin et al. (1969) versus Rushton (2004) / Rushton et al. (1986)",
           "Hoffman (2000) / Eisenberg et al. (2006) versus Bandura (1977) / Bryan & Test (1967)",
           "Prot et al. (2014) / Greitemeyer (2009) versus Whiting & Whiting (1975) / Clary & Miller (1986)",
-          "Latané & Darley (1968) / Levine et al. (2005) versus Levine et al. (2001) / Darley & Batson (1973)",
+          "Darley & Latané (1968) / Levine et al. (2005) versus Levine et al. (2001) / Darley & Batson (1973)",
         ],
         answerIndex: 0,
         explanation:
@@ -2607,7 +2607,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "prosocial-behaviour-m6-q19",
         question:
-          "Both **Latané & Darley (1968)** and **Batson et al. (1981)** used laboratory deception experiments with university students, yet how did the gender make-up of their participant samples differ?",
+          "Both **Darley & Latané (1968)** and **Batson et al. (1981)** used laboratory deception experiments with university students, yet how did the gender make-up of their participant samples differ?",
         options: [
           "Latané & Darley sampled equal numbers of men and women, whereas Batson et al. sampled exclusively elderly commuters.",
           "Latané & Darley sampled mostly female psychology students (59 women, 13 men), whereas Batson et al. sampled female undergraduates only — both narrow student samples limiting generalisation.",
@@ -2616,11 +2616,11 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Latané & Darley (1968) tested 72 introductory psychology students at New York University (59 female, 13 male), while Batson et al. (1981) tested only female undergraduates in the 'Elaine' shock experiment — so both samples were mostly or entirely female students, limiting population generalisability. Notice Levine et al. (2005) was also male-only, whereas Prot et al. (2014) sampled both sexes across 8 nations.",
+          "Darley & Latané (1968) tested 72 introductory psychology students at New York University (59 female, 13 male), while Batson et al. (1981) tested only female undergraduates in the 'Elaine' shock experiment — so both samples were mostly or entirely female students, limiting population generalisability. Notice Levine et al. (2005) was also male-only, whereas Prot et al. (2014) sampled both sexes across 8 nations.",
         difficulty: "core",
         guideRef: "bystander-apathy",
         hints: [
-          "Check the gender of participants in Latané & Darley (1968) and in Batson et al. (1981).",
+          "Check the gender of participants in Darley & Latané (1968) and in Batson et al. (1981).",
           "Recall how single-sex university samples affect population validity.",
         ],
         strategy: "Compare sample gender biases accurately",

@@ -71,7 +71,7 @@ export const morePapers: Paper[] = [
           "Sam tries to memorise his new 16-digit bank card number `1968200019321975` by repeating single digits silently, yet loses the middle numbers within 20 seconds. Using **Miller (1956)** and **Atkinson & Shiffrin's Multi-Store Model**, explain **why** Sam struggles and recommend **one** specific strategy applied to his card number. [3 marks]",
         marks: 3,
         modelAnswer:
-          "According to Miller (1956), Short-Term Memory holds only 7 ± 2 items (5–9 slots) and lasts 18–30 seconds without rehearsal, so trying to hold 16 separate digits overflows STM and causes later digits to displace earlier middle digits. Sam should use chunking to group the digits into larger meaningful units. Specifically, he can group the 16 digits into 4 memorable four-digit years (1968, 2000, 1932, 1975), reducing the load to just 4 chunks that fit easily inside STM's 7 ± 2 slot limit.",
+          "According to Miller (1956), Short-Term Memory holds only 7 ± 2 items (5–9 slots), and in the Multi-Store Model it lasts only about 18–30 seconds without rehearsal, so trying to hold 16 separate digits overflows STM and causes later digits to displace earlier middle digits. Sam should use chunking to group the digits into larger meaningful units. Specifically, he can group the 16 digits into 4 memorable four-digit years (1968, 2000, 1932, 1975), reducing the load to just 4 chunks that fit easily inside STM's 7 ± 2 slot limit.",
         markScheme: [
           {
             point: "Links struggle to STM capacity limit (7 ± 2 items) and/or 18–30 s duration causing displacement",

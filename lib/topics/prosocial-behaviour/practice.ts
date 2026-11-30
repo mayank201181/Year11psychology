@@ -28,7 +28,7 @@ export const practice: TopicPractice = {
       kind: "short",
       id: "prosocial-behaviour-quiz-q02",
       question:
-        "In **Latané & Darley's (1968)** intercom seizure study, what **percentage** of participants reported the emergency before the end of the seizure when they believed **4 other bystanders** were also listening?",
+        "In **Darley & Latané's (1968)** intercom seizure study, what **percentage** of participants reported the emergency before the end of the seizure when they believed **4 other bystanders** were also listening?",
       answer: { type: "number", value: 31 },
       solution: [
         "Helping rates across perceived group sizes were 85% (0 other bystanders), 62% (1 other bystander), and **31%** (4 other bystanders).",
@@ -236,7 +236,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "prosocial-behaviour-p1-q01",
           question:
-            "In **Latané & Darley's (1968)** intercom seizure experiment, **85%** of participants helped when they believed 0 other bystanders heard the seizure, compared with **62%** when 1 other bystander was believed present. Calculate the **percentage-point decrease** between these two conditions.",
+            "In **Darley & Latané's (1968)** intercom seizure experiment, **85%** of participants helped when they believed 0 other bystanders heard the seizure, compared with **62%** when 1 other bystander was believed present. Calculate the **percentage-point decrease** between these two conditions.",
           answer: { type: "number", value: 23 },
           solution: [
             "Solo condition (0 other bystanders) = 85%.",
@@ -505,7 +505,7 @@ export const practice: TopicPractice = {
           kind: "written",
           id: "prosocial-behaviour-p1-q11",
           question:
-            "Compare **Latané & Darley (1968)** and **Piliavin et al. (1969)** on **research method** and **internal validity**. [4 marks]",
+            "Compare **Darley & Latané (1968)** and **Piliavin et al. (1969)** on **research method** and **internal validity**. [4 marks]",
           marks: 4,
           modelAnswer:
             "Methodologically, Latané & Darley conducted a controlled laboratory experiment in university cubicles, whereas Piliavin et al. conducted a naturalistic field experiment on public subway carriages. Consequently, Latané & Darley achieved much higher internal validity because participants were randomly allocated to group sizes and heard an identical pre-recorded seizure tape, eliminating extraneous visual cues. Conversely, Piliavin et al. had lower internal control over extraneous variables — such as natural fluctuations in passenger numbers, train noise, or prior medical training — making strict causal control harder.",
@@ -1043,7 +1043,7 @@ export const practice: TopicPractice = {
       kind: "written",
       id: "prosocial-behaviour-ch-q01",
       question:
-        "'**Piliavin et al. (1969)** completely disproved **Latané & Darley (1968)**.' Critically evaluate this claim using evidence from both studies. [5 marks]",
+        "'**Piliavin et al. (1969)** completely disproved **Darley & Latané (1968)**.' Critically evaluate this claim using evidence from both studies. [5 marks]",
       marks: 5,
       modelAnswer:
         "I disagree that Piliavin completely disproved Latané & Darley; rather, Piliavin revealed the boundary conditions under which the bystander effect switches off. At first glance, Piliavin's 95% spontaneous helping (median 5 s) and faster helping in larger subway groups contradict Latané & Darley's drop from 85% to 31% in cubicles. However, in Latané & Darley's intercom and smoke studies, emergencies were visually unseen or ambiguous and escape/ignoring was easy, allowing pluralistic ignorance and diffusion of responsibility to dominate. On Piliavin's non-stop express subway, the cane victim's collapse was visually unambiguous (eliminating Step 2 pluralistic ignorance) and commuters were physically trapped for 7.5 minutes (keeping empathic arousal high). Furthermore, when Piliavin's victim was drunk (raising helping costs), spontaneous helping dropped to 50% (109 s), aligning with Step 5 cost barriers in Latané & Darley's own model.",
@@ -1280,7 +1280,7 @@ export const practice: TopicPractice = {
       kind: "short",
       id: "prosocial-behaviour-ch-q08",
       question:
-        "In **Latané & Darley's (1968)** intercom seizure study, the mean response latency rose from **52 seconds** (alone with victim) to **166 seconds** (4 other bystanders). Express the **percentage increase** in response latency from the solo condition to the 6-person condition, rounded to **1 decimal place**.",
+        "In **Darley & Latané's (1968)** intercom seizure study, the mean response latency rose from **52 seconds** (alone with victim) to **166 seconds** (4 other bystanders). Express the **percentage increase** in response latency from the solo condition to the 6-person condition, rounded to **1 decimal place**.",
       answer: { type: "number", value: 219.2, tolerance: 0.2 },
       solution: [
         "Absolute latency increase = 166 − 52 = 114 seconds.",

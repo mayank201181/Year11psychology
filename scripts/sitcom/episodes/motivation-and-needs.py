@@ -75,7 +75,7 @@ D_DRIVE_SMART = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 320"
 <text x="178" y="146" fill="#cbd5e1" font-weight="normal" text-anchor="middle">→ Homeostasis</text>
 <line x1="34" y1="170" x2="322" y2="170" stroke="#475569" stroke-width="2"/>
 <text x="178" y="216" fill="#f472b6" text-anchor="middle">Merchant (2013)</text>
-<text x="178" y="264" fill="#4ade80" font-weight="normal" text-anchor="middle">Nostalgia → Gifts ↑</text>
+<text x="178" y="264" fill="#4ade80" font-weight="normal" text-anchor="middle">Nostalgia → Buying ↑</text>
 <rect x="358" y="14" width="328" height="292" rx="12" fill="#1e293b" stroke="#4ade80" stroke-width="3"/>
 <text x="522" y="54" fill="#4ade80" text-anchor="middle">SMART GOALS</text>
 <text x="384" y="104" fill="#fde047">S · Specific</text>
@@ -144,7 +144,7 @@ L("vani", "Because you crushed my autonomy! Deci and Ryan's Self-Determination T
   boardClear=True, board="SDT: Autonomy · Competence · Relatedness", diagram=D_SDT)
 L("synapse", "First, Autonomy: personal choice over how you work. Second, Competence: mastery. Third, Relatedness: warm connection!", mood="teach", shot="close",
   board="Calvo et al. (2010): Teen football study")
-L("vani", "Calvo and colleagues in two thousand and ten tracked teenage footballers: coaches thwarting those three needs caused burnout and dropout!", mood="teach", shot="close",
+L("vani", "Calvo and colleagues in two thousand and ten tracked teenage footballers: players whose autonomy and relatedness needs were thwarted were the ones who dropped out a year later!", mood="teach", shot="close",
   board="Thwarted needs → burnout & sport dropout")
 L("dad", "Whoa. Micromanaging coaches create bench-quitters. Noted.", mood="thinking", shot="close")
 
@@ -161,8 +161,8 @@ L("vani", "Eating reduces the drive and restores homeostasis! Food is a primary 
   board="Primary vs Secondary · Fails thrill-seeking")
 L("synapse", "Yet Hull cannot explain why skydivers pay good money to INCREASE arousal!", mood="eyeroll", shot="close")
 L("uncle", "Hey Vikram, look at my vintage nineteen eighties charity poster with kampung swings. Customers donated fifty dollars already!", mood="happy", shot="close")
-L("synapse", "Psychodynamic unconscious motivation in action! Merchant and colleagues in two thousand and thirteen showed nostalgic charity advertisements stir warm childhood memories and unconscious guilt-relief, boosting donations!", mood="teach", shot="close",
-  board="Merchant et al. (2013): Nostalgia → donate")
+L("synapse", "Psychodynamic unconscious motivation in action! Merchant and colleagues in two thousand and thirteen showed nostalgic print advertisements stir warm childhood memories, boosting attitudes to the brand and intentions to buy!", mood="teach", shot="close",
+  board="Merchant et al. (2013): Nostalgia → buy")
 L("vani", "And to finish my revision without Dad's plastic tokens, Locke and Latham's Goal-Setting Theory says vague 'do your best' wishes lose to SMART goals!", mood="excited", shot="close",
   boardClear=True, board="SMART: Specific, Measurable, Achievable", diagram=D_DRIVE_SMART)
 L("synapse", "Specific, Measurable, Achievable, Relevant, and Time-bound! Like completing twenty CIE Paper Two practice marks on Visual Perception before six o'clock Friday!", mood="teach", shot="close",
@@ -208,14 +208,14 @@ challenge(
     "A · C · R",
     "Autonomy, Competence, and Relatedness",
     "Question two. Name the three core psychological needs in Deci and Ryan's Self-Determination Theory.",
-    "Autonomy, competence, and relatedness. Thwarting them predicted athlete dropout in Calvo and colleagues' study."
+    "Autonomy, competence, and relatedness. In Calvo and colleagues' study, low autonomy and relatedness predicted athlete dropout."
 )
 challenge(
     3,
-    "In Merchant et al. (2013), what emotional appeal in charity ads increased donations?",
+    "In Merchant et al. (2013), what emotional appeal in print adverts raised purchase intentions?",
     "NOSTALGIA",
-    "Personal nostalgia → warm attachment memories + guilt relief",
-    "Question three. In Merchant and colleagues' two thousand and thirteen study, what emotional theme in charity advertisements boosted donations?",
-    "Nostalgia. Warm nostalgic memories triggered emotional engagement and guilt relief when helping others."
+    "Personal nostalgia → warm memories → better brand attitudes",
+    "Question three. In Merchant and colleagues' two thousand and thirteen study, what emotional theme in print advertisements boosted intentions to buy?",
+    "Nostalgia. Warm nostalgic memories produced better attitudes to the advert and the brand, and stronger intentions to buy."
 )
 end_card()

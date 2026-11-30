@@ -101,8 +101,8 @@ L("synapse", "Wrong, Vikram! More witnesses frequently mean LESS helping! First,
 L("vani", "Prosocial behaviour is any voluntary action intended to benefit another person.", mood="teach", shot="close",
   boardClear=True, board="Prosocial = any help · Altruism = selfless", diagram=D_BYSTANDER)
 L("synapse", "Altruism is a stricter subtype motivated purely to help someone else with zero personal gain!", mood="teach", shot="close")
-L("vani", "In nineteen sixty eight, Latané and Darley placed students in intercom cubicles when one student suffered a simulated seizure!", mood="teach", shot="close",
-  board="Latané & Darley (1968): 85% vs 31% help")
+L("vani", "In nineteen sixty eight, Darley and Latané placed students in intercom cubicles when one student suffered a simulated seizure!", mood="teach", shot="close",
+  board="Darley & Latané (1968): 85% vs 31% help")
 L("synapse", "Thinking they were the ONLY listener, eighty five percent helped!", mood="teach", shot="close")
 L("vani", "Thinking four other bystanders were listening too, helping plunged to thirty one percent!", mood="shock", shot="close",
   board="5 steps: Notice → Emergency → Responsibility")

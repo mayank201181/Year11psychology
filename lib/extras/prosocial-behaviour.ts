@@ -38,7 +38,7 @@ export const extras: TopicExtras = {
   ],
   bonusDiagrams: [
     {
-      title: "Latané & Darley (1968) Seizure Helping Rate vs Response Latency",
+      title: "Darley & Latané (1968) Seizure Helping Rate vs Response Latency",
       svg: `<svg viewBox="0 0 560 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Comparison of helping percentage and response latency across 2-person, 3-person, and 6-person intercom groups"><rect x="8" y="8" width="544" height="184" rx="12" fill="#f8fafc" stroke="#cbd5e1"/><text x="280" y="28" font-family="sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0f172a">As Bystander Count Rises, Helping Drops &amp; Latency Triples</text><g font-family="sans-serif" text-anchor="middle"><rect x="65" y="54" width="60" height="102" rx="5" fill="#2563eb"/><text x="95" y="48" font-size="11" font-weight="bold" fill="#1e3a8a">85%</text><text x="95" y="172" font-size="10" fill="#1e293b">0 others (52 s)</text><rect x="250" y="82" width="60" height="74" rx="5" fill="#3b82f6"/><text x="280" y="76" font-size="11" font-weight="bold" fill="#1e3a8a">62%</text><text x="280" y="172" font-size="10" fill="#1e293b">1 other (93 s)</text><rect x="435" y="119" width="60" height="37" rx="5" fill="#93c5fd"/><text x="465" y="113" font-size="11" font-weight="bold" fill="#1e3a8a">31%</text><text x="465" y="172" font-size="10" fill="#1e293b">4 others (166 s)</text><line x1="40" y1="156" x2="520" y2="156" stroke="#64748b"/></g></svg>`,
       caption: "Even over headphones with zero facial contact, adding four passive listeners slashed emergency reporting from 85% to 31% and slowed help from 52 s to 166 s.",
     },

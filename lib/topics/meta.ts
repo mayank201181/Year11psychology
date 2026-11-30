@@ -125,7 +125,7 @@ export const TOPIC_META: TopicMeta[] = [
       {
         id: "bystander-apathy",
         heading: "Bystander Apathy, Diffusion of Responsibility & Pluralistic Ignorance",
-        covers: "Prosocial behaviour vs altruism; Latané & Darley's (1968) intercom seizure experiment and 5-step cognitive decision model (notice event, interpret as emergency, assume responsibility, know how to help, decide to act); diffusion of responsibility and pluralistic ignorance.",
+        covers: "Prosocial behaviour vs altruism; Darley & Latané's (1968) intercom seizure experiment and 5-step cognitive decision model (notice event, interpret as emergency, assume responsibility, know how to help, decide to act); diffusion of responsibility and pluralistic ignorance.",
       },
       {
         id: "cost-reward-piliavin",

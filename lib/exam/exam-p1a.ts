@@ -465,7 +465,7 @@ export const paper: ExamPaper = {
       commonError: "Confusing pluralistic ignorance (looking at calm faces to judge whether an emergency is real) with diffusion of responsibility (dividing personal duty to act across listeners).",
       difficulty: "warmup",
       question:
-        "In **Latané & Darley's (1968)** intercom seizure experiment, 85% of participants helped when they thought they were alone (`2-person group`), dropping to **31%** when they believed **4 other bystanders** were also listening (`6-person group`). Name the cognitive mechanism where each bystander feels less personal duty to act as crowd size grows.",
+        "In **Darley & Latané's (1968)** intercom seizure experiment, 85% of participants helped when they thought they were alone (`2-person group`), dropping to **31%** when they believed **4 other bystanders** were also listening (`6-person group`). Name the cognitive mechanism where each bystander feels less personal duty to act as crowd size grows.",
       answer: {
         type: "text",
         accept: ["diffusion of responsibility"],

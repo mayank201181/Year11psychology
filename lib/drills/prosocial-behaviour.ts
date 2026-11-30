@@ -80,7 +80,7 @@ export const drills: Drill[] = [
         const groupRate = rng.pick([15, 22, 28, 31, 36, 42]);
         if (rng.bool(0.5)) {
           return {
-            prompt: `In a replication of **Latané & Darley (1968)** ${setting}, a participant believes **${otherCount} other passive bystanders** (plus the participant herself, excluding the victim) can also hear ${victim}. Under equal **diffusion of responsibility**, what **percentage** of duty rests on the participant?`,
+            prompt: `In a replication of **Darley & Latané (1968)** ${setting}, a participant believes **${otherCount} other passive bystanders** (plus the participant herself, excluding the victim) can also hear ${victim}. Under equal **diffusion of responsibility**, what **percentage** of duty rests on the participant?`,
             answer: { type: "number", value: share },
             solution: [
               `Total bystanders able to help = 1 participant + ${otherCount} others = ${totalListeners} bystanders.`,

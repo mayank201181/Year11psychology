@@ -16,7 +16,7 @@ function BystanderCostRewardSimulator() {
   // Individual share of responsibility across n bystanders: 100 / n
   const responsibilityShare = +(100 / bystanders).toFixed(1);
 
-  // Calibrated cognitive + Piliavin cost-reward model grounded in Latané & Darley (1968) & Piliavin et al. (1969)
+  // Calibrated cognitive + Piliavin cost-reward model grounded in Darley & Latané (1968) & Piliavin et al. (1969)
   const costOfNotHelping: "High" | "Low" = victim === "cane" ? "High" : "Low";
 
   // Base individual probability of helping in 6 min
@@ -61,7 +61,7 @@ function BystanderCostRewardSimulator() {
     <WidgetFrame
       title="Bystander Diffusion & Piliavin Cost–Reward Simulator"
       tryThis={[
-        "Set **Ambiguity = Ambiguous**, **Victim = Ill (Cane)**, **Cost = Low**, and slide **Bystanders** from **1** to **5** to reproduce **Latané & Darley's (1968)** drop from **85%** toward **31%**.",
+        "Set **Ambiguity = Ambiguous**, **Victim = Ill (Cane)**, **Cost = Low**, and slide **Bystanders** from **1** to **5** to reproduce **Darley & Latané's (1968)** drop from **85%** toward **31%**.",
         "Switch **Ambiguity = Clear** with **8 bystanders** to see why **Piliavin et al. (1969)** found ~**95%** group helping on crowded subway trains!",
         "Toggle **Victim = Drunk** and **Cost of Helping = High** to watch Piliavin's matrix flip from **Direct Intervention** to **Leave / Ignore**.",
       ]}
@@ -247,7 +247,7 @@ export const widgets: WidgetDef[] = [
     id: "bystander-cost-reward-simulator",
     title: "Bystander Diffusion & Cost–Reward Simulator",
     blurb:
-      "Manipulate crowd size, emergency ambiguity, victim condition, and cost of helping to compare Latané & Darley (1968) against Piliavin et al. (1969).",
+      "Manipulate crowd size, emergency ambiguity, victim condition, and cost of helping to compare Darley & Latané (1968) against Piliavin et al. (1969).",
     Component: BystanderCostRewardSimulator,
   },
 ];

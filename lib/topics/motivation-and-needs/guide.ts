@@ -140,7 +140,7 @@ export const guide: TopicGuide = {
           yourTurn: {
             question:
               "What is the technical SDT term for a complete lack of intention or motivation to act, found at high levels among athletes who quit in Calvo et al. (2010)?",
-            answer: { type: "text", accept: ["amotivation", "a-motivation"] },
+            answer: { type: "text", exact: true, accept: ["amotivation", "a-motivation"] },
             solution:
               "**Amotivation** refers to the state of lacking any intention or perceived value/control to act, which strongly predicted adolescent sport dropout in Calvo et al. (2010).",
           },

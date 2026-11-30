@@ -160,7 +160,7 @@ scene("park", [("vani", 260), ("mum", 600), ("synapse", 960)])
 L("mum", "Notice how Aarav only started saying ALL GONE after he understood his toy ball still existed under the blanket!", mood="happy", shot="close")
 L("synapse", "Spot on! Jean Piaget argued cognitive development precedes language: children need sensorimotor schemas like object permanence before words make sense!", mood="teach", shot="close",
   boardClear=True, board="Piaget: Cognitive schemas precede words", diagram=D_THEORIES_LANG)
-L("vani", "Hewitt's twenty twenty two naturalistic case studies showed toddlers' repeated action schemas, like containment and trajectory play, directly scaffold their earliest concepts and talk!", mood="teach", shot="close",
+L("vani", "Hewitt's twenty twenty two case studies of four nursery children showed them fitting new words into the schemas they were building, just as Piaget predicted!", mood="teach", shot="close",
   board="Hewitt (2022) + Bruner Interactionist LASS")
 L("synapse", "And Jerome Bruner bridged nature and nurture! Chomsky's innate LAD needs a social partner: the Language Acquisition Support System, or LASS, through caregiver scaffolding, peekaboo turn-taking, and warm child-directed speech!", mood="teach", shot="close",
   board="LAD (innate) + LASS (caregiver scaffold)")

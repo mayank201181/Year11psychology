@@ -527,7 +527,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       marks: 4,
       question:
-        "Describe **Latané & Darley's (1968)** intercom seizure study and evaluate **one ethical OR ecological validity issue** with their procedure. [4 marks]",
+        "Describe **Darley & Latané's (1968)** intercom seizure study and evaluate **one ethical OR ecological validity issue** with their procedure. [4 marks]",
       modelAnswer:
         "Latané & Darley placed university students in separate cubicles communicating via intercom about college life (so nobody could see others' faces). Participants believed they were in a discussion group of 2 (alone with the victim), 3, or 6 people when a pre-recorded confederate staged an epileptic seizure calling for help. Helping fell from 85% (2-person condition) to 62% (3-person) and 31% (6-person), demonstrating diffusion of responsibility. However, ethically the study used deception and exposed participants to acute psychological distress (trembling, sweating, guilt believing a peer was having a life-threatening seizure), breaching protection from harm — though researchers provided a thorough calming debrief afterwards.",
       markScheme: [
