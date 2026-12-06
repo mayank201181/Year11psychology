@@ -1091,7 +1091,7 @@ export const drills: Drill[] = [
           "three victim conditions (Cane, Drunk, Kneeling)",
         ]);
         return {
-          prompt: `${researcher} wants to graph the **mean helping/recall score** across **${cats}** ($N = ${n}$). Which type of graph (\`bar chart\`, \`histogram\`, or \`scattergraph\`) should ${researcher} draw?`,
+          prompt: `${researcher} wants to graph the **mean helping/recall score** across **${cats}** ({{N = ${n}}}). Which type of graph (\`bar chart\`, \`histogram\`, or \`scattergraph\`) should ${researcher} draw?`,
           answer: {
             type: "text",
             accept: ["bar chart", "bar graph"],
@@ -1466,7 +1466,7 @@ export const drills: Drill[] = [
 
       if (kind === "val-internal") {
         return {
-          prompt: `In ${researcher}'s memory experiment ($N = ${n}$), Group A happened to contain honours linguistics majors while Group B did not, making it impossible to be sure the IV caused Group A's higher score. Which specific type of validity (\`internal\`, \`ecological\`, or \`population\`) was ruined?`,
+          prompt: `In ${researcher}'s memory experiment ({{N = ${n}}}), Group A happened to contain honours linguistics majors while Group B did not, making it impossible to be sure the IV caused Group A's higher score. Which specific type of validity (\`internal\`, \`ecological\`, or \`population\`) was ruined?`,
           answer: {
             type: "text",
             accept: ["internal", "internal validity"],

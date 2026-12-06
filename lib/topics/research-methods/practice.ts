@@ -768,7 +768,7 @@ export const practice: TopicPractice = {
             },
           ],
           solution: [
-            "Sort ascending: `4, 5, 5, 6, 7, 8, 8, 8, 9, 10` ($N = 10$).",
+            "Sort ascending: `4, 5, 5, 6, 7, 8, 8, 8, 9, 10` ({{N = 10}}).",
             "Average the 5th (`7`) and 6th (`8`) ordered scores: {{(7 + 8) / 2 = 7.5}}.",
           ],
           difficulty: "core",

@@ -193,7 +193,7 @@ export const paper: ExamPaper = {
       question:
         "Explain **two major conclusions about human memory** drawn from **Milner et al.'s (1968)** case study of **H.M.**, and give **one methodological evaluation point** of relying on his case. [4 marks]",
       modelAnswer:
-        "First, H.M. could hold digits in Short-Term Memory for ~15–20 seconds via rehearsal yet could not form new Long-Term Memories after hippocampal removal, proving STM and LTM are biologically separate stores (supporting the Multi-Store Model). Second, H.M. learned new procedural mirror-drawing skills while failing to recall declarative episodes, proving LTM itself is subdivided into hippocampal declarative memory and non-hippocampal procedural memory. Methodologically, however, because H.M. was a single patient ($n = 1$) who suffered severe lifelong epilepsy prior to surgery, his pre-existing brain abnormality limits population validity (generalisability to healthy brains).",
+        "First, H.M. could hold digits in Short-Term Memory for ~15–20 seconds via rehearsal yet could not form new Long-Term Memories after hippocampal removal, proving STM and LTM are biologically separate stores (supporting the Multi-Store Model). Second, H.M. learned new procedural mirror-drawing skills while failing to recall declarative episodes, proving LTM itself is subdivided into hippocampal declarative memory and non-hippocampal procedural memory. Methodologically, however, because H.M. was a single patient ({{n = 1}}) who suffered severe lifelong epilepsy prior to surgery, his pre-existing brain abnormality limits population validity (generalisability to healthy brains).",
       markScheme: [
         {
           point: "Conclusion 1: STM and LTM are separate/distinct stores (intact STM digit span vs impaired new LTM consolidation via hippocampus)",
@@ -216,7 +216,7 @@ export const paper: ExamPaper = {
         "Claiming H.M. lost all childhood memories AND all STM — his digit-span STM and procedural skills remained intact!",
       hints: [
         "What two dissociations did H.M. prove? (1: STM vs LTM; 2: Declarative LTM vs Procedural mirror-drawing LTM).",
-        "Evaluate $n = 1$ + pre-surgery epilepsy!",
+        "Evaluate {{n = 1}} + pre-surgery epilepsy!",
       ],
       strategy: "Two dissociations (STM≠LTM, Declarative≠Procedural) + n=1 epilepsy critique",
     },
@@ -446,7 +446,7 @@ export const paper: ExamPaper = {
       ],
       answerIndex: 0,
       explanation:
-        "**Kin selection** explains self-sacrificing help toward blood relatives: saving three siblings ($3 \\times 0.50 = 1.50$ gene-equivalents) passes on more copies of shared alleles to future generations than saving oneself ($1.0$) or one cousin ($0.125$).",
+        "**Kin selection** explains self-sacrificing help toward blood relatives: saving three siblings ({{3 * 0.50 = 1.50}} gene-equivalents) passes on more copies of shared alleles to future generations than saving oneself ({{1.0}}) or one cousin ({{0.125}}).",
       hints: [
         "Evolution selects for **gene survival** ('inclusive fitness'), not just individual survival!",
         "Compare shared DNA percentages: 50% per sibling vs 12.5% per cousin.",
@@ -613,7 +613,7 @@ export const paper: ExamPaper = {
         },
       ],
       solution: [
-        "Sort ascending: `8, 9, 11, 12, 12, 14, 15, 17, 19` ($N = 9$).",
+        "Sort ascending: `8, 9, 11, 12, 12, 14, 15, 17, 19` ({{N = 9}}).",
         "The middle (5th) ordered score is **12**.",
       ],
       hints: ["Sort the 9 scores from 8 up to 19 first, then pick the 5th value!"],

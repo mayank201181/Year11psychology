@@ -650,7 +650,7 @@ export const paper: ExamPaper = {
         },
       ],
       solution: [
-        "Sort ascending: `22, 24, 26, 28, 29, 31, 31, 31, 33, 35` ($N = 10$).",
+        "Sort ascending: `22, 24, 26, 28, 29, 31, 31, 31, 33, 35` ({{N = 10}}).",
         "Average the 5th (`29`) and 6th (`31`) ordered scores: {{(29 + 31) / 2 = 30}}.",
       ],
       hints: [
@@ -815,9 +815,9 @@ export const paper: ExamPaper = {
       difficulty: "challenge",
       marks: 6,
       question:
-        "**GRAVE Methodological Critique (CIE 0266 Paper 2 Extended Question)**:\nDr Novak wants to study whether **strict parental screen rules correlate with toddler vocabulary size**. She posts an online questionnaire link on an **elite university alumnae parenting forum** (`volunteer sample of 35 mothers`). Mothers estimate their 2-year-old's **total spoken words from memory** and rate **'How strict are your screen rules?' from 1 to 5**. Dr Novak finds $r = +0.58$ and headlines her blog: *'Strict screen rules cause bigger toddler vocabularies everywhere!'*\nUsing **`GRAVE`**, identify **three major methodological/inferential weaknesses** in Dr Novak's study and explain **how each threatens her conclusion**. [6 marks]",
+        "**GRAVE Methodological Critique (CIE 0266 Paper 2 Extended Question)**:\nDr Novak wants to study whether **strict parental screen rules correlate with toddler vocabulary size**. She posts an online questionnaire link on an **elite university alumnae parenting forum** (volunteer sample of 35 mothers). Mothers estimate their 2-year-old's **total spoken words from memory** and rate **'How strict are your screen rules?' from 1 to 5**. Dr Novak finds {{r = +0.58}} and headlines her blog: *'Strict screen rules cause bigger toddler vocabularies everywhere!'*\nUsing **GRAVE**, identify **three major methodological/inferential weaknesses** in Dr Novak's study and explain **how each threatens her conclusion**. [6 marks]",
       modelAnswer:
-        "1) Generalisability (Population Validity): Recruiting 35 volunteer mothers from one elite university alumnae forum creates severe volunteer and socioeconomic/educational bias — keen, highly educated mothers with abundant books/time are unrepresentative of working-class, fathers, or diverse cultural households, so findings cannot generalise 'everywhere'. 2) Validity of Self-Report Measurement: Asking mothers to estimate a 2-year-old's entire vocabulary from memory AND self-rate 'strictness' triggers social desirability bias (exaggerating strict screen limits and child cleverness to look like 'good mothers') plus subjective ambiguity over what 'strict' means, lowering construct validity. 3) Causal Inference Flaw (Correlation ≠ Causation): Because this is a correlational survey measuring two co-variables without manipulating an IV, $r = +0.58$ cannot prove screen rules CAUSE vocabulary growth — a third variable such as daily parent-child book reading (Bruner's LASS) likely drives both strict screen habits and richer toddler vocabulary!",
+        "1) Generalisability (Population Validity): Recruiting 35 volunteer mothers from one elite university alumnae forum creates severe volunteer and socioeconomic/educational bias — keen, highly educated mothers with abundant books/time are unrepresentative of working-class, fathers, or diverse cultural households, so findings cannot generalise 'everywhere'. 2) Validity of Self-Report Measurement: Asking mothers to estimate a 2-year-old's entire vocabulary from memory AND self-rate 'strictness' triggers social desirability bias (exaggerating strict screen limits and child cleverness to look like 'good mothers') plus subjective ambiguity over what 'strict' means, lowering construct validity. 3) Causal Inference Flaw (Correlation ≠ Causation): Because this is a correlational survey measuring two co-variables without manipulating an IV, {{r = +0.58}} cannot prove screen rules CAUSE vocabulary growth — a third variable such as daily parent-child book reading (Bruner's LASS) likely drives both strict screen habits and richer toddler vocabulary!",
       markScheme: [
         {
           point: "Generalisability flaw: small volunteer sample (n = 35) from an elite university alumnae forum (volunteer + SES/education bias)",
@@ -847,7 +847,7 @@ export const paper: ExamPaper = {
       commonError:
         "Critiquing 'order effects' or 'lack of counterbalancing' — this is a single-shot correlational questionnaire, NOT a repeated-measures experiment!",
       hints: [
-        "Spot the THREE huge flaws in the stem: (1) 35 volunteers on an elite university forum, (2) mothers self-reporting screen strictness + toddler words from memory, (3) claiming $r = +0.58$ PROVES CAUSATION!",
+        "Spot the THREE huge flaws in the stem: (1) 35 volunteers on an elite university forum, (2) mothers self-reporting screen strictness + toddler words from memory, (3) claiming {{r = +0.58}} PROVES CAUSATION!",
         "Explain each flaw + its exact consequence (including a third variable like bedtime reading / LASS)!",
       ],
       strategy: "Unpack Sample Bias (G) + Social Desirability/Subjectivity (V) + Correlation ≠ Causation + Third Variable",

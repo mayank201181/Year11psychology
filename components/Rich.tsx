@@ -6,6 +6,21 @@ import { toMathML } from "@/lib/mathml";
 // Keys are positions within one render call, so re-rendering the same text keeps
 // the same DOM (no remounts: text selection and aria-live regions survive).
 
+/** Render nested `code` / *italic* / newlines inside **bold** so **`GRAVE`** never shows raw backticks. */
+function renderBoldInner(inner: string): ReactNode[] {
+  const out: ReactNode[] = [];
+  const tokens = inner.split(/(`[^`]+`|\*[^*\s][^*]*\*|\n)/g);
+  for (let i = 0; i < tokens.length; i++) {
+    const t = tokens[i];
+    if (!t) continue;
+    if (t === "\n") out.push(<br key={i} />);
+    else if (t.startsWith("`") && t.endsWith("`") && t.length > 2) out.push(<code key={i}>{t.slice(1, -1)}</code>);
+    else if (t.startsWith("*") && t.endsWith("*") && t.length > 2) out.push(<em key={i}>{t.slice(1, -1)}</em>);
+    else out.push(<Fragment key={i}>{t}</Fragment>);
+  }
+  return out;
+}
+
 /** Inline: {{maths}}, **bold**, *italic*, `code`. Newlines become <br/>. */
 export function renderInline(text: string): ReactNode[] {
   const out: ReactNode[] = [];
@@ -23,7 +38,7 @@ export function renderInline(text: string): ReactNode[] {
     for (const t of tokens) {
       if (!t) continue;
       if (t === "\n") out.push(<br key={k()} />);
-      else if (t.startsWith("**") && t.endsWith("**") && t.length > 4) out.push(<strong key={k()}>{t.slice(2, -2)}</strong>);
+      else if (t.startsWith("**") && t.endsWith("**") && t.length > 4) out.push(<strong key={k()}>{renderBoldInner(t.slice(2, -2))}</strong>);
       else if (t.startsWith("`") && t.endsWith("`") && t.length > 2) out.push(<code key={k()}>{t.slice(1, -1)}</code>);
       else if (t.startsWith("*") && t.endsWith("*") && t.length > 2) out.push(<em key={k()}>{t.slice(1, -1)}</em>);
       else out.push(<Fragment key={k()}>{t}</Fragment>);

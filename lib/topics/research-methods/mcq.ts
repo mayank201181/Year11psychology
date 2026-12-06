@@ -1897,7 +1897,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "research-methods-m5-q09",
         question:
-          "Even though Milner et al.'s (1968) longitudinal case study focused on a single amnesic patient (**H.M.**, $n = 1$), why was this case study scientifically powerful for memory theory?",
+          "Even though Milner et al.'s (1968) longitudinal case study focused on a single amnesic patient (**H.M.**, {{n = 1}}), why was this case study scientifically powerful for memory theory?",
         options: [
           "It achieved maximum population validity across every age and cultural group worldwide",
           "It falsified universal theories treating memory as one single store by showing intact STM with impaired LTM",
@@ -1906,7 +1906,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "A classic strength of case studies is their power to **falsify** universal psychological theories: H.M. retained normal short-term digit span while unable to form new long-term memories, disproving any model claiming STM and LTM are one single system. A common student trap is thinking $n = 1$ means a case study has zero scientific value, forgetting that a single clear counterexample can overturn a universal claim.",
+          "A classic strength of case studies is their power to **falsify** universal psychological theories: H.M. retained normal short-term digit span while unable to form new long-term memories, disproving any model claiming STM and LTM are one single system. A common student trap is thinking {{n = 1}} means a case study has zero scientific value, forgetting that a single clear counterexample can overturn a universal claim.",
         difficulty: "core",
         guideRef: "non-experimental-methods",
         hints: [
@@ -1919,7 +1919,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "research-methods-m5-q10",
         question:
-          "Apart from low population generalisability ($n = 1$), what are **two other methodological limitations** of longitudinal **case studies**?",
+          "Apart from low population generalisability ({{n = 1}}), what are **two other methodological limitations** of longitudinal **case studies**?",
         options: [
           "Inability to combine multiple methods (triangulation), plus forcing participants into closed Yes/No answers",
           "Mandatory manipulation of harmful brain injuries, plus excessive counterbalancing order effects",
