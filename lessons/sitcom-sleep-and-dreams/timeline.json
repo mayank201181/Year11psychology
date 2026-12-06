@@ -1,0 +1,584 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Snooze Control",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 59.608,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 6.424,
+     "cap": "Room P2, Singapore. Four weeks before CIE 0266 Psychology Paper 1.",
+     "who": "narr"
+    },
+    {
+     "id": "tara1",
+     "start": 6.764,
+     "end": 17.068,
+     "cap": "**Tara:** Iced coffee at 7:30 pm, laptop in bed till midnight! I'll catch up on circadian 90-minute cycles tonight — my cousin even sleepwalked during REM!",
+     "who": "tara"
+    },
+    {
+     "id": "kerr1",
+     "start": 17.408,
+     "end": 26.091,
+     "cap": "**Dr Kerr:** Three myths! The 90-minute cycle is **ultradian**, REM paralyses muscles so sleepwalking hits **NREM 3**, and blue light muted your **pineal gland**.",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "hippo1",
+     "start": 26.431,
+     "end": 36.479,
+     "cap": "**Hippo:** Sleep isn't switching off! Brains cycle **EEG stages**, repair cells, consolidate memory, and dream from **Freud** to **Activation-Synthesis**!",
+     "who": "hippo"
+    },
+    {
+     "id": "stat1",
+     "start": 36.819,
+     "end": 45.8,
+     "cap": "**Stat:** Intervention! **Dement & Kleitman**, **Siffre**, **Oswald vs Meddis**, plus **Robinson (2018)**, **Williams (1992)**, and **Iorio (2020)**!",
+     "who": "stat"
+    },
+    {
+     "id": "ethics1",
+     "start": 46.14,
+     "end": 54.545,
+     "cap": "**Ethics:** Nobody stays awake 264 hours here — **protection from harm** forbids it! We study clinical and scan data.",
+     "who": "ethics"
+    },
+    {
+     "id": "title",
+     "start": 54.885,
+     "end": 57.808,
+     "cap": "**CONTROL GROUP** — Episode 2: Snooze Control.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "stages",
+   "title": "Stages of Sleep, EEG & Ultradian Cycles",
+   "short": "EEG & Stages",
+   "card": true,
+   "start": 59.608,
+   "end": 163.503,
+   "lines": [
+    {
+     "id": "psg",
+     "start": 61.408,
+     "end": 70.453,
+     "cap": "**Dr Kerr:** Labs use **polysomnography (PSG)**: **EEG** tracks brainwave **frequency** (Hz) and **amplitude** (height), **EOG** tracks eyes, **EMG** tracks chin muscle tone.",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "nrem12",
+     "start": 70.793,
+     "end": 82.292,
+     "cap": "**Hippo:** Hook **B.A.T.D.** — **Beta** (13–30 Hz) → **Alpha** (8–12 Hz) → **NREM 1 Theta** (4–7 Hz, ~5%, hypnic jerks) → **NREM 2** (~45–50%, **12–14 Hz spindles**, **K-complexes**).",
+     "who": "hippo"
+    },
+    {
+     "id": "nrem3",
+     "start": 82.632,
+     "end": 95.773,
+     "cap": "**Hippo:** Deep **NREM 3 (Slow-Wave Sleep / SWS, ~20–25%)**: **frequency drops**, **amplitude rises** into **Delta** (0.5–4 Hz) — **Growth Hormone**, **sleep inertia**, and **sleepwalking**!",
+     "who": "hippo"
+    },
+    {
+     "id": "rem",
+     "start": 96.113,
+     "end": 106.481,
+     "cap": "**Dr Kerr:** **REM (~20–25%)** is **paradoxical sleep**: waking-like EEG, darting eyes, and ~80% dreaming paired with brainstem **muscle atonia** — skeletal paralysis!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "hypno",
+     "start": 106.821,
+     "end": 118.917,
+     "cap": "**Hippo:** An **ultradian rhythm** repeats more than once daily. Each **~90-min** cycle (**N1→N2→N3→N2→REM**) runs **4–6 times** — **SWS-heavy** early, long **REM** (30–60 min) late!",
+     "who": "hippo"
+    },
+    {
+     "id": "calc",
+     "start": 119.257,
+     "end": 132.804,
+     "cap": "**Stat:** Maths! **7.5 h = 450 min** ÷ 90 = **5 cycles**. **22% REM** = **99 min**! And **25% SWS** in 8 h (480 min) = **120 min**!",
+     "who": "stat"
+    },
+    {
+     "id": "dkproc",
+     "start": 133.144,
+     "end": 143.149,
+     "cap": "Classic study: **Dement & Kleitman (1957)** woke **9 adults** (5 intensively) during lab EEG/EOG REM versus NREM.",
+     "who": "narr"
+    },
+    {
+     "id": "dkres",
+     "start": 143.489,
+     "end": 153.857,
+     "cap": "**Tara:** Woken from **REM**, **~79–80%** recalled vivid dreams versus **~7–9%** in **NREM** — and REM length matched dream duration!",
+     "who": "tara"
+    },
+    {
+     "id": "dkeval",
+     "start": 154.197,
+     "end": 162.603,
+     "cap": "**Stat:** Strength: objective EEG/EOG gives high **internal validity**. Limit: wired scalp electrodes lower **ecological validity** — the **'first-night effect'**!",
+     "who": "stat"
+    }
+   ]
+  },
+  {
+   "id": "circadian",
+   "title": "Circadian Rhythms, the SCN & Melatonin",
+   "short": "SCN & Circadian",
+   "card": true,
+   "start": 163.503,
+   "end": 260.423,
+   "lines": [
+    {
+     "id": "circa",
+     "start": 165.303,
+     "end": 175.073,
+     "cap": "**Dr Kerr:** A **circadian rhythm** (circa = about, diem = day) repeats ~every **24 h**, driving **sleep-wake** and body temperature. **Circa-Day (24 h) vs Ultra-Many (~90 m)**!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "scn",
+     "start": 175.413,
+     "end": 190.667,
+     "cap": "**Hippo:** Internal clocks are **endogenous pacemakers**; external cues (light, meals) are **exogenous zeitgebers** ('time-givers'). Master clock: **suprachiasmatic nucleus (SCN)** — ~20,000 hypothalamic neurons above the **optic chiasm**!",
+     "who": "hippo"
+    },
+    {
+     "id": "melat",
+     "start": 191.007,
+     "end": 201.759,
+     "cap": "**Dr Kerr:** **R → S → P → M (Retina Sees Pitch Midnight)**! Morning light tells the **SCN** to inhibit the **pineal gland**; darkness triggers **melatonin** (peak 2–4 am), suppressed by **blue light**!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "siffre",
+     "start": 202.099,
+     "end": 212.979,
+     "cap": "**Michel Siffre (1962, 1972)** spent two months in a pitch-black cave with zero clocks. His cycle free-ran at **~24.5–25 h**, needing morning daylight resets!",
+     "who": "narr"
+    },
+    {
+     "id": "drift",
+     "start": 213.319,
+     "end": 225.009,
+     "cap": "**Stat:** Maths! **28 × 24.5 h = 686 h** ÷ 24 ≈ **28.6 surface days**! At 25 h/cycle, 12 cycles drift **12 hours**!",
+     "who": "stat"
+    },
+    {
+     "id": "ralph",
+     "start": 225.349,
+     "end": 237.573,
+     "cap": "**Stat:** **Ralph et al. (1990)** transplanted **20-hour** mutant hamster SCN cells into **24-hour** hosts — shifting them to **20 h**, proving the SCN is the genetic pacemaker (animal limit).",
+     "who": "stat"
+    },
+    {
+     "id": "jetlag",
+     "start": 237.913,
+     "end": 248.495,
+     "cap": "**Tara:** **Eastward jet lag** (London → Singapore, **phase advance**) hits harder than **westward** (**phase delay**): our ~24.5 h clock stretches easier than it compresses!",
+     "who": "tara"
+    },
+    {
+     "id": "shift",
+     "start": 248.835,
+     "end": 259.523,
+     "cap": "**Ethics:** **Night-shift work** cuts sleep **1–3 h** and raises errors — and teen melatonin shifts **1–2 h later** at puberty, so **8:30 am** starts boost REM!",
+     "who": "ethics"
+    }
+   ]
+  },
+  {
+   "id": "theories",
+   "title": "Restoration vs Evolutionary Theories",
+   "short": "Why We Sleep",
+   "card": true,
+   "start": 260.423,
+   "end": 366.323,
+   "lines": [
+    {
+     "id": "oswald",
+     "start": 262.223,
+     "end": 274.873,
+     "cap": "**Dr Kerr:** **Oswald's (1966, 1980) Restoration Theory**: **NREM 3 (SWS)** repairs the **body** (Growth Hormone, protein synthesis, immunity); **REM** restores the **brain** (neurotransmitters, plasticity, memory)!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "oswev",
+     "start": 275.213,
+     "end": 290.424,
+     "cap": "**Hippo:** Newborns get **8 h REM** vs adults' **2 h** (**4× more**)! **Randy Gardner** stayed awake **264 h (11 days)** before **SWS/REM rebound**; **Shapiro (1981)** saw higher SWS after **92 km**!",
+     "who": "hippo"
+    },
+    {
+     "id": "robproc",
+     "start": 290.764,
+     "end": 304.801,
+     "cap": "Compulsory study: **Robinson, Erath, Kana & El-Sheikh (2018)** scanned **18 adolescents** (**9M, 9F, aged 13–15**) via **7T fMRI** crossover: **8 h** vs **1 restricted night**.",
+     "who": "narr"
+    },
+    {
+     "id": "robres",
+     "start": 305.141,
+     "end": 315.552,
+     "cap": "**Tara:** Normal 8 h gave higher **bilateral amygdala** efficiency; ONE restricted night disrupted **fronto-limbic** emotional links — objective support for **Restoration Theory**!",
+     "who": "tara"
+    },
+    {
+     "id": "robeval",
+     "start": 315.892,
+     "end": 326.26,
+     "cap": "**Stat:** Strength: objective 7T fMRI & repeated measures. Limits: small **N = 18**, scanner setting, **Rechtschaffen's (1983)** rat **stress confounds**, and quiet rest!",
+     "who": "stat"
+    },
+    {
+     "id": "meddis",
+     "start": 326.6,
+     "end": 334.941,
+     "cap": "**Dr Kerr:** **Meddis's (1975) Evolutionary Theory**: sleep evolved for **energy conservation** (lower metabolism) and **predator avoidance** (staying immobile and hidden).",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "allison",
+     "start": 335.281,
+     "end": 345.799,
+     "cap": "**Stat:** **Allison & Cicchetti (1976)**: safe predators sleep longest (**bats ~19.9 h**, **lions ~15 h**, **humans 8 h**), while exposed **giraffes sleep ~1.9 h**!",
+     "who": "stat"
+    },
+    {
+     "id": "dolphin",
+     "start": 346.139,
+     "end": 356.528,
+     "cap": "**Hippo:** Counter-argument! **Bottlenose dolphins** swim 24/7 via **unihemispheric SWS** (one brain half sleeps at a time!), proving sleep is biologically essential!",
+     "who": "hippo"
+    },
+    {
+     "id": "horne",
+     "start": 356.868,
+     "end": 365.423,
+     "cap": "**Dr Kerr:** **Horne (1988)** bridges both: **core sleep** (SWS + part of REM) drives **cerebral restoration**; **optional lighter NREM** reflects **evolutionary** conservation!",
+     "who": "dr_kerr"
+    }
+   ]
+  },
+  {
+   "id": "disorders",
+   "title": "Insomnia, Sleepwalking & Sleep Hygiene",
+   "short": "Disorders & Hygiene",
+   "card": true,
+   "start": 366.323,
+   "end": 454.092,
+   "lines": [
+    {
+     "id": "insom1",
+     "start": 368.123,
+     "end": 378.896,
+     "cap": "**Dr Kerr:** **Dyssomnias** alter sleep timing/amount (**insomnia**); **parasomnias** intrude into sleep (**sleepwalking**). **Insomnia** causes **daytime dysfunction** (chronic: **≥ 3 nights/wk, ≥ 3 months**).",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "insom2",
+     "start": 379.236,
+     "end": 389.071,
+     "cap": "**Tara:** **Sleep-onset insomnia** = > 30–45 min falling asleep (anxiety, caffeine, blue light); **sleep-maintenance** = night/early awakenings — **primary** or **secondary (comorbid)**!",
+     "who": "tara"
+    },
+    {
+     "id": "walk1",
+     "start": 389.411,
+     "end": 402.04,
+     "cap": "**Hippo:** **Sleepwalking (somnambulism)** occurs in **NREM 3 (delta SWS)** in the **first third of the night** — **NEVER in REM** (**muscle atonia**!) — leaving **morning amnesia**.",
+     "who": "hippo"
+    },
+    {
+     "id": "walk2",
+     "start": 402.38,
+     "end": 416.652,
+     "cap": "**Ethics:** Gently guide sleepwalkers back — waking causes **sleep inertia**, not heart attacks! Commoner in **children (~10–15%)** than **adults (~1–4%)**, **~5× MZ vs DZ concordance**, triggered by **sleep deprivation (SWS rebound)**, stress, or fever.",
+     "who": "ethics"
+    },
+    {
+     "id": "hyg1",
+     "start": 416.992,
+     "end": 427.339,
+     "cap": "**Dr Kerr:** Stem: **Jayden (16)** has 7:30 pm iced coffee, laptop in bed till 11:45 pm, awake till 1:30 am, Sunday lie-in. Link EVERY **sleep hygiene** rule to its **mechanism**!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "hyg2",
+     "start": 427.679,
+     "end": 440.991,
+     "cap": "**Hippo:** Pillars 1–3: **Fixed wake time** entrains the **SCN**. **No screens 60–90 min pre-bed** restores **melatonin**. **Cut caffeine 6+ h** (unblocks **adenosine**) and avoid **alcohol** (fragments REM)!",
+     "who": "hippo"
+    },
+    {
+     "id": "hyg3",
+     "start": 441.331,
+     "end": 453.192,
+     "cap": "**Tara:** Pillars 4–5: a **cool (~18 °C), dark, quiet room** aids temperature drop. **Stimulus control** (bed = sleep only, **CBT-I**) breaks **classical conditioning**!",
+     "who": "tara"
+    }
+   ]
+  },
+  {
+   "id": "dreams",
+   "title": "Dream Theories & Named Dream Studies",
+   "short": "Dreams & Studies",
+   "card": true,
+   "start": 454.092,
+   "end": 575.992,
+   "lines": [
+    {
+     "id": "freud1",
+     "start": 455.892,
+     "end": 467.071,
+     "cap": "**Dr Kerr:** **Freud (1900)** called dreams **'the royal road to the unconscious'**. **Dreamwork** disguises **latent** wishes (**L = Locked**) into **manifest** plots (**M = Movie**) to protect sleep!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "freud2",
+     "start": 467.411,
+     "end": 479.912,
+     "cap": "**Hippo:** Tools: **condensation**, **displacement**, **symbolism**, **secondary elaboration**. Limits: **unfalsifiable** (disagreement = **'resistance'**), biased clinical cases (**Dora**, **Wolf Man**), and raw **trauma nightmares**!",
+     "who": "hippo"
+    },
+    {
+     "id": "hobson1",
+     "start": 480.252,
+     "end": 493.052,
+     "cap": "**Dr Kerr:** **Hobson & McCarley (1977) Activation-Synthesis**: **1. Activation** — **pons (brainstem)** fires random REM **PGO waves** + **muscle atonia**. **2. Synthesis** — **forebrain cortex** weaves a best-fit story!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "mei",
+     "start": 493.392,
+     "end": 505.488,
+     "cap": "**Tara:** **Mei** dreams of a spaghetti violin bow and frozen legs! **Freud**: **manifest** symbols hiding a **latent** wish. **Hobson & McCarley**: **forebrain synthesis** of pons firing + **muscle atonia**!",
+     "who": "tara"
+    },
+    {
+     "id": "solms",
+     "start": 505.828,
+     "end": 519.14,
+     "cap": "**Stat:** Strength: testable via EEG/PET. Limit: **biologically reductionist**! **Solms (2000)** found **pons lesions still dreamed**, whereas **ventromedial forebrain** lesions **abolished dreaming** despite normal REM!",
+     "who": "stat"
+    },
+    {
+     "id": "wilproc",
+     "start": 519.48,
+     "end": 532.088,
+     "cap": "Compulsory study: **Williams, Merritt, Rittenhouse & Hobson (1992)** tracked **12 Harvard students** (**2M, 10F, aged 23–45**), **blind-scoring 120 reports** (**60 dream / 60 fantasy pairs**).",
+     "who": "narr"
+    },
+    {
+     "id": "wilres",
+     "start": 532.428,
+     "end": 543.159,
+     "cap": "**Stat:** Dreams were **2× more bizarre** than waking fantasies — supporting **Activation-Synthesis**! Strength: blind **inter-rater reliability** & home validity. Limit: tiny biased **N = 12** sample.",
+     "who": "stat"
+    },
+    {
+     "id": "iorproc",
+     "start": 543.499,
+     "end": 557.216,
+     "cap": "Compulsory study: **Iorio, Sommantico & Parrello (2020)**. In Italy's Spring 2020 **COVID-19 lockdown**, **796 Italians** completed an **online survey** + **Most Recent Dream** (quantitative & qualitative).",
+     "who": "narr"
+    },
+    {
+     "id": "iorres",
+     "start": 557.556,
+     "end": 575.092,
+     "cap": "**Ethics:** **Women** & COVID-exposed had **higher recall, vividness & negative emotion** — **trapped spaces, contagion, separation, mourning** (**continuity**)! Large **N = 796**, mixed methods vs self-report & female **bias**!",
+     "who": "ethics"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 575.992,
+   "end": 653.051,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 577.792,
+     "end": 582.677,
+     "cap": "**Dr Kerr:** Four memory hooks and six CIE 0266 traps — lock these in for Paper 1.",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "hooks",
+     "start": 583.017,
+     "end": 599.039,
+     "cap": "**Hippo:** **B.A.T.D.** (Beta, Alpha, Theta, Delta). **Circa-Day (24 h) vs Ultra-Many (~90 m)**. **R → S → P → M** (Retina, SCN, Pineal, Melatonin). **M = Movie / L = Locked** · **Pons = Activation / Cortex = Synthesis**!",
+     "who": "hippo"
+    },
+    {
+     "id": "t1",
+     "start": 599.379,
+     "end": 608.04,
+     "cap": "**Hippo:** Trap 1: calling the ~90-min cycle 'circadian' (it's **ultradian**!) — and into NREM 3 delta, **frequency drops**, **amplitude rises**!",
+     "who": "hippo"
+    },
+    {
+     "id": "t2",
+     "start": 608.38,
+     "end": 614.972,
+     "cap": "**Dr Kerr:** Trap 2: saying the **SCN secretes melatonin**! The **SCN** signals the **pineal gland** in **darkness**; bright light **inhibits** it!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "t3",
+     "start": 615.312,
+     "end": 624.165,
+     "cap": "**Tara:** Trap 3: saying **sleepwalking happens in REM**! REM has **muscle atonia** — sleepwalking occurs in **NREM 3 delta SWS**!",
+     "who": "tara"
+    },
+    {
+     "id": "t4",
+     "start": 624.505,
+     "end": 632.953,
+     "cap": "**Stat:** Trap 4: forgetting Oswald's split (**SWS = body/GH**, **REM = brain**) or claiming prey sleep more (giraffes **~1.9 h** vs lions **~15 h**!).",
+     "who": "stat"
+    },
+    {
+     "id": "t5",
+     "start": 633.293,
+     "end": 640.291,
+     "cap": "**Hippo:** Trap 5: flipping Freud's **manifest** (movie) and **latent** (wish), or saying the **pons synthesises** dreams (pons = **activation**; **cortex** = **synthesis**!).",
+     "who": "hippo"
+    },
+    {
+     "id": "t6",
+     "start": 640.631,
+     "end": 652.151,
+     "cap": "**Ethics:** Trap 6: calling **Iorio (2020)** a lab EEG study (it was an **online survey**, **N = 796**!) or giving hygiene tips without a mechanism!",
+     "who": "ethics"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 653.051,
+   "end": 780.972,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 654.851,
+     "end": 660.269,
+     "cap": "**Tara:** Five rapid Sleep & Dreams questions! Call out each answer before the timer closes.",
+     "who": "tara"
+    },
+    {
+     "id": "q1",
+     "start": 660.609,
+     "end": 666.391,
+     "cap": "**Hippo:** Question 1: Why is REM **paradoxical sleep**, and which wave dominates **NREM 3**?",
+     "who": "hippo"
+    },
+    {
+     "id": "a1",
+     "start": 670.731,
+     "end": 678.816,
+     "cap": "**Hippo:** Waking-like EEG + dreaming paired with **muscle atonia** — and NREM 3 is slow, high-amplitude **delta waves** (0.5–4 Hz)!",
+     "who": "hippo"
+    },
+    {
+     "id": "q2",
+     "start": 679.156,
+     "end": 684.703,
+     "cap": "**Dr Kerr:** Question 2: Trace **R → S → P → M** in darkness, and name the primary **exogenous zeitgeber**.",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "a2",
+     "start": 689.043,
+     "end": 695.933,
+     "cap": "**Tara:** **Retina** → **SCN** → **Pineal gland** → **Melatonin**! Morning **light** is the primary exogenous zeitgeber!",
+     "who": "tara"
+    },
+    {
+     "id": "q3",
+     "start": 696.273,
+     "end": 704.209,
+     "cap": "**Stat:** Question 3: What did **Robinson et al. (2018)** find with **7T fMRI** in **18 adolescents**, and which theory does it support?",
+     "who": "stat"
+    },
+    {
+     "id": "a3",
+     "start": 708.549,
+     "end": 716.336,
+     "cap": "**Stat:** Restricted sleep disrupted **bilateral amygdala** efficiency and **fronto-limbic** links — supporting **Oswald's Restoration Theory**!",
+     "who": "stat"
+    },
+    {
+     "id": "q4",
+     "start": 716.676,
+     "end": 724.036,
+     "cap": "**Ethics:** Question 4: Which NREM stage does **sleepwalking** occur in, and what mechanism explains bed = sleep only?",
+     "who": "ethics"
+    },
+    {
+     "id": "a4",
+     "start": 728.376,
+     "end": 737.379,
+     "cap": "**Hippo:** **NREM Stage 3 (SWS)** — never REM! Keeping bed for sleep only uses **stimulus control** to break conditioned wakefulness!",
+     "who": "hippo"
+    },
+    {
+     "id": "q5",
+     "start": 737.719,
+     "end": 742.241,
+     "cap": "**Dr Kerr:** Question 5: Contrast **Williams et al. (1992)** with **Iorio et al. (2020)**!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "a5",
+     "start": 746.581,
+     "end": 757.653,
+     "cap": "**Tara:** **Williams** found dreams **2× more bizarre** (**Activation-Synthesis**); **Iorio** found **796 Italians** dreamed of contagion and confinement (**continuity**)!",
+     "who": "tara"
+    },
+    {
+     "id": "outro",
+     "start": 757.993,
+     "end": 763.369,
+     "cap": "**Dr Kerr:** Sharp work. Now open **Practise** for the Quick check, flashcards, and AI-marked exam questions!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "sting1",
+     "start": 763.709,
+     "end": 770.835,
+     "cap": "**Tara:** Full marks, five out of five! Tonight I'm shutting my laptop 90 minutes pre-bed so my **pineal gland** clocks in!",
+     "who": "tara"
+    },
+    {
+     "id": "sting2",
+     "start": 771.175,
+     "end": 779.772,
+     "cap": "**Hippo:** Smart move — one more all-nighter means huge **SWS rebound**, and Ethics won't sign off on you sleepwalking into Room P2!",
+     "who": "hippo"
+    }
+   ]
+  }
+ ],
+ "total": 780.972
+}

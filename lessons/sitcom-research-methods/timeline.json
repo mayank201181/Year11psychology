@@ -1,0 +1,584 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Wait, Which One's the IV?",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 60.739,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.28,
+     "cap": "Room P2, Singapore. Season finale before CIE 0266 Psychology Papers 1 and 2.",
+     "who": "narr"
+    },
+    {
+     "id": "tara1",
+     "start": 8.62,
+     "end": 19.564,
+     "cap": "**Tara:** My proposal! Hypothesis: 'caffeine improves memory.' I'll grab random street passers-by, prove ice cream attracts sharks, and trust my bathroom scales!",
+     "who": "tara"
+    },
+    {
+     "id": "kerr1",
+     "start": 19.904,
+     "end": 27.669,
+     "cap": "**Dr Kerr:** **Zero out of two marks!** Nothing is operationalised, street chats are **opportunity sampling**, and your scales sit six kilograms off.",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "stat1",
+     "start": 28.009,
+     "end": 37.268,
+     "cap": "**Stat:** My spotlight! Research Methods bridges both papers: variables, designs, sampling, correlations, reliability, validity, and descriptive stats!",
+     "who": "stat"
+    },
+    {
+     "id": "ethics1",
+     "start": 37.608,
+     "end": 46.568,
+     "cap": "**Ethics:** Plus my **Ethics Shield**! Consent, deception, right to withdraw, protection from harm, confidentiality, privacy, and debriefing.",
+     "who": "ethics"
+    },
+    {
+     "id": "hippo1",
+     "start": 46.908,
+     "end": 54.78,
+     "cap": "**Hippo:** Even patient **H.M.** counts as a classic case study! Time to finally master your **IV** and **DV**, Tara!",
+     "who": "hippo"
+    },
+    {
+     "id": "title",
+     "start": 55.12,
+     "end": 58.939,
+     "cap": "**CONTROL GROUP** — Episode 7: Wait, Which One's the IV?",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "variables",
+   "title": "Variables, Hypotheses & Controls",
+   "short": "IV, DV & Controls",
+   "card": true,
+   "start": 60.739,
+   "end": 157.808,
+   "lines": [
+    {
+     "id": "ivdv",
+     "start": 62.539,
+     "end": 69.941,
+     "cap": "**Dr Kerr:** The **Independent Variable (IV)** is what you deliberately **manipulate**; the **Dependent Variable (DV)** is the outcome you **measure**.",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "oper",
+     "start": 70.281,
+     "end": 83.017,
+     "cap": "**Stat:** **Operationalisation** sets exact, replicable units: **150 mg caffeine vs 150 ml water** for the IV, and **words recalled out of 20 after 2 minutes** for the DV!",
+     "who": "stat"
+    },
+    {
+     "id": "hyp1",
+     "start": 83.357,
+     "end": 93.832,
+     "cap": "**Dr Kerr:** A **directional (one-tailed) hypothesis** predicts who scores higher: revising in **silence** yields a higher score out of **25** on a **15-minute** test than **70 dB pop music**.",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "hyp2",
+     "start": 94.172,
+     "end": 105.649,
+     "cap": "**Tara:** **Non-directional (two-tailed)** predicts only **a difference**. A **null hypothesis** predicts **no significant difference** — any difference is due to **chance**! Never write 'cause' or 'prove'!",
+     "who": "tara"
+    },
+    {
+     "id": "evcv",
+     "start": 105.989,
+     "end": 119.664,
+     "cap": "**Stat:** An **extraneous variable** — **situational** (noise) or **participant** (IQ, fatigue) — could affect the DV. Vary systematically with the IV and it becomes a **confounding variable**, wrecking **internal validity**!",
+     "who": "stat"
+    },
+    {
+     "id": "bias",
+     "start": 120.004,
+     "end": 132.889,
+     "cap": "**Hippo:** **Demand characteristics** happen when participants guess the aim to please or sabotage you. **Investigator effects** are unconscious researcher cues — tone, smiles, prompts — biasing results.",
+     "who": "hippo"
+    },
+    {
+     "id": "ctrl1",
+     "start": 133.229,
+     "end": 144.003,
+     "cap": "**Dr Kerr:** Block them! **Standardisation** keeps instructions, timings, and room conditions identical for everyone. **Randomisation** uses chance to order word lists or stimuli without bias.",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "ctrl2",
+     "start": 144.343,
+     "end": 156.908,
+     "cap": "**Stat:** **Single-blind** hides participants' conditions (caffeine vs placebo) to curb demand characteristics. **Double-blind** hides conditions from **both** participants and experimenter — blocking **both** biases!",
+     "who": "stat"
+    }
+   ]
+  },
+  {
+   "id": "experiments",
+   "title": "Experiments, Designs & Sampling",
+   "short": "Designs & Sampling",
+   "card": true,
+   "start": 157.808,
+   "end": 282.183,
+   "lines": [
+    {
+     "id": "lab",
+     "start": 159.608,
+     "end": 172.259,
+     "cap": "**Dr Kerr:** **Laboratory experiments** manipulate the IV under tight control — high **internal validity** and easy replication, but low **ecological validity** and **mundane realism**, plus demand characteristics.",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "fieldnat",
+     "start": 172.599,
+     "end": 189.473,
+     "cap": "**Stat:** **Field experiments** manipulate the IV in real life (**Piliavin et al., 1969** on subways) — natural, less control. **Natural (quasi) experiments** use naturally varying IVs (age, brain injury) — no random allocation, no certain causation!",
+     "who": "stat"
+    },
+    {
+     "id": "indep",
+     "start": 189.813,
+     "end": 202.165,
+     "cap": "**Dr Kerr:** **Independent measures** puts **different** people in each group via **random allocation** — no order effects, fewer demand characteristics, but **participant variables** can confound results and you need twice the sample.",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "repeat",
+     "start": 202.505,
+     "end": 216.607,
+     "cap": "**Tara:** **Repeated measures** tests the **same** people in both conditions — zero participant variables, half the sample! Yet like Dr Tan testing **30 students** morning then afternoon, fatigue and practice cause **order effects**!",
+     "who": "tara"
+    },
+    {
+     "id": "abba",
+     "start": 216.947,
+     "end": 226.44,
+     "cap": "**Stat:** Use **ABBA counterbalancing**: half do **A → B**, half **B → A**. It does **not stop** order effects — it balances them equally across both conditions!",
+     "who": "stat"
+    },
+    {
+     "id": "matched",
+     "start": 226.78,
+     "end": 240.049,
+     "cap": "**Hippo:** **Matched pairs** pre-tests and pairs people on IQ, age, or monozygotic twins — one to A, one to B. No order effects and low participant variables, but slow, imperfect, and one dropout loses the pair!",
+     "who": "hippo"
+    },
+    {
+     "id": "samp1",
+     "start": 240.389,
+     "end": 251.355,
+     "cap": "**Dr Kerr:** From your **target population**, **random sampling** gives everyone on a full register an **equal chance** — NOT street chats! **Random sampling** recruits; **random allocation** splits into conditions.",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "samp2",
+     "start": 251.695,
+     "end": 265.156,
+     "cap": "**Tara:** **Opportunity** grabs whoever is nearby — low **population validity**. **Volunteer** answers adverts — **volunteer bias**. **Systematic** picks every **nth** name — objective unless a pattern hides in the list!",
+     "who": "tara"
+    },
+    {
+     "id": "strat",
+     "start": 265.496,
+     "end": 281.283,
+     "cap": "**Stat:** **Stratified sampling** matches subgroup (**strata**) proportions, then picks randomly inside each! Of **400 students** (**240 Arts, 160 Science**), for **50**: **160 ÷ 400 = 0.4** (40%), so **0.4 × 50 = 20 Science** and **30 Arts**!",
+     "who": "stat"
+    }
+   ]
+  },
+  {
+   "id": "nonexp",
+   "title": "Non-Experimental Methods & Correlations",
+   "short": "Non-Experimental",
+   "card": true,
+   "start": 282.183,
+   "end": 399.496,
+   "lines": [
+    {
+     "id": "quest",
+     "start": 283.983,
+     "end": 298.852,
+     "cap": "**Dr Kerr:** **Non-experimental methods** work when manipulating an IV is unethical. **Questionnaires** use **closed questions** (Yes/No, **Likert scales** 1–5) for objective **quantitative** scores, or **open questions** for rich **qualitative** depth.",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "interv",
+     "start": 299.192,
+     "end": 314.659,
+     "cap": "**Tara:** **Interviews** are **structured** (fixed order — reliable, no probes), **unstructured** (informal — valid, interviewer bias), or **semi-structured**. Watch **social desirability bias** and **acquiescence bias** (agreeing with everything)!",
+     "who": "tara"
+    },
+    {
+     "id": "obs1",
+     "start": 314.999,
+     "end": 329.697,
+     "cap": "**Ethics:** **Observations** watch real actions: **naturalistic** vs **controlled** (**Strange Situation**); **covert** (no **Hawthorne effect**, privacy risk) vs **overt**; **participant** vs **non-participant**.",
+     "who": "ethics"
+    },
+    {
+     "id": "obs2",
+     "start": 330.037,
+     "end": 345.419,
+     "cap": "**Dr Kerr:** **Structured observations** use **operationalised behavioural categories** — observable actions like hitting or snatching a toy, NOT vague 'being aggressive'! **Event sampling** counts every occurrence; **time sampling** tallies fixed intervals, like every **30 seconds**.",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "case",
+     "start": 345.759,
+     "end": 361.652,
+     "cap": "**Hippo:** A **case study** investigates one rare person in depth, often **longitudinally** via **triangulation** — like **Milner et al. (1968)** on **H.M.** It can falsify universal theories, yet **n = 1** cannot generalise safely!",
+     "who": "hippo"
+    },
+    {
+     "id": "corr1",
+     "start": 361.992,
+     "end": 371.315,
+     "cap": "**Stat:** A **correlation** measures strength and direction between **two continuous co-variables** on a **scattergraph** — one dot per participant, NEVER an IV or DV!",
+     "who": "stat"
+    },
+    {
+     "id": "corr2",
+     "start": 371.655,
+     "end": 383.132,
+     "cap": "**Stat:** **Positive**: X rises, Y rises. **Negative**: X rises, Y falls — like screen time up and sleep down — a **strong inverse link**, NEVER 'no relationship'! **Zero**: random cloud, no link.",
+     "who": "stat"
+    },
+    {
+     "id": "shark",
+     "start": 383.472,
+     "end": 389.317,
+     "cap": "**Tara:** Wait — ice-cream sales strongly correlate with shark attacks! Does vanilla summon sharks?!",
+     "who": "tara"
+    },
+    {
+     "id": "caus",
+     "start": 389.657,
+     "end": 398.596,
+     "cap": "**Stat:** NO! Hot summer weather is a **third variable** driving both, plus there is the **directionality problem**! Golden rule: **correlation NEVER proves causation**!",
+     "who": "stat"
+    }
+   ]
+  },
+  {
+   "id": "ethics",
+   "title": "Ethics, Reliability & Validity",
+   "short": "Ethics & Validity",
+   "card": true,
+   "start": 399.496,
+   "end": 503.605,
+   "lines": [
+    {
+     "id": "drip1",
+     "start": 401.296,
+     "end": 413.648,
+     "cap": "**Ethics:** My spotlight — **DRIP + CC**! **Deception**: avoid misleading unless essential and harmless. **Right to withdraw**: leave any time AND withdraw data afterwards without penalty.",
+     "who": "ethics"
+    },
+    {
+     "id": "drip2",
+     "start": 413.988,
+     "end": 428.836,
+     "cap": "**Ethics:** **Informed consent**: explain procedure and risks beforehand — **under-16s** need **parental consent**, or use **presumptive** or **prior general consent**. **Protection from harm**: risk stays no greater than everyday life!",
+     "who": "ethics"
+    },
+    {
+     "id": "ccpriv",
+     "start": 429.176,
+     "end": 444.088,
+     "cap": "**Ethics:** Plus **Confidentiality** (anonymity like **H.M.**), **Privacy** (covert observation only in public places), and **Complete Debriefing** afterwards to reveal deception and restore wellbeing — never replacing consent!",
+     "who": "ethics"
+    },
+    {
+     "id": "subway",
+     "start": 444.428,
+     "end": 453.409,
+     "cap": "**Tara:** For a staged subway collapse: seek **presumptive consent**, keep trials brief under **2 minutes** to avoid distress, and record anonymous tallies!",
+     "who": "tara"
+    },
+    {
+     "id": "scales",
+     "start": 453.749,
+     "end": 466.315,
+     "cap": "**Stat:** Your scales read **68.0 kg** five times when true mass is **62.0 kg** — **reliable** (consistent), **NOT valid** (off by 6 kg)! Reliable can be invalid, never the reverse!",
+     "who": "stat"
+    },
+    {
+     "id": "rel",
+     "start": 466.655,
+     "end": 480.095,
+     "cap": "**Stat:** **Test-retest reliability** retests the same people twice, aiming for **+0.80 or higher**. **Inter-observer reliability** correlates tallies from two independent observers watching the same event!",
+     "who": "stat"
+    },
+    {
+     "id": "val",
+     "start": 480.435,
+     "end": 494.131,
+     "cap": "**Dr Kerr:** Four **validities**: **Internal** (IV truly caused DV?), **Ecological** (real-world **mundane realism**?), **Population** (representative, avoiding narrow **WEIRD** samples?), and **Temporal** (do 1960s findings still hold?).",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "grave",
+     "start": 494.471,
+     "end": 502.705,
+     "cap": "**Dr Kerr:** Evaluate any study with **GRAVE**: **G**eneralisability, **R**eliability, **A**pplication, **V**alidity (internal and ecological), and **E**thics!",
+     "who": "dr_kerr"
+    }
+   ]
+  },
+  {
+   "id": "data",
+   "title": "Data, Descriptive Stats & Graphs",
+   "short": "Data & Graphs",
+   "card": true,
+   "start": 503.605,
+   "end": 615.885,
+   "lines": [
+    {
+     "id": "types",
+     "start": 505.405,
+     "end": 520.019,
+     "cap": "**Dr Kerr:** **Quantitative data** is numerical — objective yet **reductionist**. **Qualitative** is descriptive words — rich depth, coded into counts via **content analysis**. **Primary** is first-hand; **secondary** uses archives or **meta-analyses**.",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "outlier",
+     "start": 520.359,
+     "end": 540.54,
+     "cap": "**Stat:** Seven reaction times (ms): **310, 315, 320, 320, 325, 330, 1,980** — Participant 7 sneezed and dropped the mouse! **3,900 ÷ 7** drags the **mean** to **557.1 ms**, above six of seven people!",
+     "who": "stat"
+    },
+    {
+     "id": "med",
+     "start": 540.88,
+     "end": 549.861,
+     "cap": "**Tara:** Yet the **median** — 4th ordered score — stays at **320 ms**! When an **outlier** skews data, pick the **median** over the mean!",
+     "who": "tara"
+    },
+    {
+     "id": "worked1",
+     "start": 550.201,
+     "end": 563.62,
+     "cap": "**Stat:** Eight scores: **9, 5, 12, 8, 9, 15, 6, 12**. Always **sort lowest to highest** first: **5, 6, 8, 9, 9, 12, 12, 15**! Total **76 ÷ 8 = 9.5** mean.",
+     "who": "stat"
+    },
+    {
+     "id": "worked2",
+     "start": 563.96,
+     "end": 575.864,
+     "cap": "**Stat:** Average the 4th and 5th — **(9 + 9) ÷ 2 = 9** — for the **median**. **9** and **12** appear twice (**bimodal**; **mode** fits categories). **Range** is **15 − 5 = 10**!",
+     "who": "stat"
+    },
+    {
+     "id": "spread",
+     "start": 576.204,
+     "end": 587.361,
+     "cap": "**Dr Kerr:** Interpret **both** average AND **range**! Two methods can share a **70%** mean, yet **66–74%** is consistent while **20–100%** is polarising.",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "ratio",
+     "start": 587.701,
+     "end": 600.245,
+     "cap": "**Tara:** **Percentage** is part ÷ total × 100; **percentage change** divides by **original**! Simplify **ratios** in order: **24 helpers : 16 non-helpers = 3 : 2**!",
+     "who": "tara"
+    },
+    {
+     "id": "graphs",
+     "start": 600.585,
+     "end": 614.985,
+     "cap": "**Stat:** **B-Gaps · H-Hug · S-Scatter**! **Bar charts** leave **GAPS** (discrete categories). **Histograms** **HUG** with **NO gaps** (continuous **200–299 ms**). **Scattergraphs** plot co-variables with a line of best fit!",
+     "who": "stat"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 615.885,
+   "end": 697.232,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 617.685,
+     "end": 624.768,
+     "cap": "**Dr Kerr:** Three memory hooks and six CIE 0266 examiner traps to guard marks across both papers.",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "hooks",
+     "start": 625.108,
+     "end": 632.575,
+     "cap": "**Stat:** **GRAVE** for study evaluation, **DRIP + CC** for ethics, and **B-Gaps · H-Hug · S-Scatter** for graphs!",
+     "who": "stat"
+    },
+    {
+     "id": "t1",
+     "start": 632.915,
+     "end": 644.307,
+     "cap": "**Dr Kerr:** Trap 1: vague hypotheses like 'coffee improves memory', or naming IV and DV in a correlation. **Operationalise** both variables, and use **co-variables** in correlations!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "t2",
+     "start": 644.647,
+     "end": 654.268,
+     "cap": "**Tara:** Trap 2: calling street chats 'random sampling', or confusing random sampling with random allocation. Passers-by are **opportunity sampling**!",
+     "who": "tara"
+    },
+    {
+     "id": "t3",
+     "start": 654.608,
+     "end": 664.528,
+     "cap": "**Stat:** Trap 3: saying counterbalancing **stops** order effects. Participants still tire or practise — **ABBA balances** order effects across both conditions!",
+     "who": "stat"
+    },
+    {
+     "id": "t4",
+     "start": 664.868,
+     "end": 676.239,
+     "cap": "**Hippo:** Trap 4: calling a **negative correlation** 'no relationship', or claiming causation. Negative is a strong inverse link; zero is no link; correlation never proves cause!",
+     "who": "hippo"
+    },
+    {
+     "id": "t5",
+     "start": 676.579,
+     "end": 687.949,
+     "cap": "**Ethics:** Trap 5: mixing **reliability** (consistency) with **validity** (accuracy), or claiming **debriefing** gives consent. Consent comes BEFORE; debrief comes AFTER!",
+     "who": "ethics"
+    },
+    {
+     "id": "t6",
+     "start": 688.289,
+     "end": 696.332,
+     "cap": "**Stat:** Trap 6: forgetting to **sort** scores for the median, quoting mean without **range**, or swapping bar-chart gaps and hugging histogram bars!",
+     "who": "stat"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 697.232,
+   "end": 841.473,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 699.032,
+     "end": 707.928,
+     "cap": "**Tara:** Five rapid CIE 0266 Research Methods questions! Call out your answer before the timer ring closes.",
+     "who": "tara"
+    },
+    {
+     "id": "q1",
+     "start": 708.268,
+     "end": 715.436,
+     "cap": "**Dr Kerr:** Question 1: What procedure prevents **both** participants and the experimenter from knowing who got active caffeine versus placebo?",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "a1",
+     "start": 719.776,
+     "end": 725.429,
+     "cap": "**Tara:** A **double-blind procedure** — blocking both **demand characteristics** and **investigator effects**!",
+     "who": "tara"
+    },
+    {
+     "id": "q2",
+     "start": 725.769,
+     "end": 736.137,
+     "cap": "**Stat:** Question 2: A hospital ward has **120 nurses** and **80 doctors** (**200 staff**). For a **stratified sample of 40**, how many **doctors** should be chosen?",
+     "who": "stat"
+    },
+    {
+     "id": "a2",
+     "start": 740.477,
+     "end": 748.563,
+     "cap": "**Stat:** **16 doctors**! **80 ÷ 200 = 0.4** (40%), and **0.4 × 40 = 16**, randomly selected from the doctors!",
+     "who": "stat"
+    },
+    {
+     "id": "q3",
+     "start": 748.903,
+     "end": 756.775,
+     "cap": "**Hippo:** Question 3: As screen time before bed rises, sleep hours fall. What **correlation** is this, and does it prove causation?",
+     "who": "hippo"
+    },
+    {
+     "id": "a3",
+     "start": 761.115,
+     "end": 768.133,
+     "cap": "**Tara:** **Negative correlation** — and **no**, correlation never proves causation due to third variables and directionality!",
+     "who": "tara"
+    },
+    {
+     "id": "q4",
+     "start": 768.473,
+     "end": 777.924,
+     "cap": "**Ethics:** Question 4: Two observers watch the same playground video using one tally sheet and correlate scores. Which **reliability** is this?",
+     "who": "ethics"
+    },
+    {
+     "id": "a4",
+     "start": 782.264,
+     "end": 790.499,
+     "cap": "**Ethics:** **Inter-observer (inter-rater) reliability** — checking scoring consistency across independent observers!",
+     "who": "ethics"
+    },
+    {
+     "id": "q5",
+     "start": 790.839,
+     "end": 797.388,
+     "cap": "**Stat:** Question 5: Six empathy scores: **14, 8, 11, 20, 9, 10**. What is the **median**?",
+     "who": "stat"
+    },
+    {
+     "id": "a5",
+     "start": 801.728,
+     "end": 812.501,
+     "cap": "**Tara:** **10.5**! Sort first — **8, 9, 10, 11, 14, 20** — then average middle scores: **(10 + 11) ÷ 2 = 10.5**!",
+     "who": "tara"
+    },
+    {
+     "id": "outro",
+     "start": 812.841,
+     "end": 819.967,
+     "cap": "**Dr Kerr:** Sharp work — season complete! Now open **Practise** for the Quick check, flashcards, and AI-marked Research Methods questions!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "sting1",
+     "start": 820.307,
+     "end": 828.435,
+     "cap": "**Dr Kerr:** Wait — you operationalised the IV, measured the DV, blocked confounds, and scored five out of five! Ready for both papers, Tara?",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "sting2",
+     "start": 828.775,
+     "end": 840.273,
+     "cap": "**Tara:** IV manipulated, DV measured, zero confounds! Now excuse me while I run a controlled field experiment on canteen curry puffs — with informed consent!",
+     "who": "tara"
+    }
+   ]
+  }
+ ],
+ "total": 841.473
+}

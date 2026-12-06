@@ -1,0 +1,549 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Paid to Quit",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 55.256,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 6.829,
+     "cap": "Room P2, Singapore. Five weeks before CIE 0266 Paper 2.",
+     "who": "narr"
+    },
+    {
+     "id": "tara1",
+     "start": 7.169,
+     "end": 17.964,
+     "cap": "**Tara:** Genius! I skipped breakfast, paid myself two dollars a sketch for drawing, and wrote 'Revise Psychology much harder this month!' Wait… why do I hate drawing now?",
+     "who": "tara"
+    },
+    {
+     "id": "kerr1",
+     "start": 18.304,
+     "end": 25.728,
+     "cap": "**Dr Kerr:** You triggered the **overjustification effect**, starved Tier 1 of **Maslow**, wrote a non-SMART wish, and confused **need** with **drive**.",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "hippo1",
+     "start": 26.068,
+     "end": 33.236,
+     "cap": "**Hippo:** Bribes wrecked a hobby?! Bring in **Boniecki & Moore**, **Maslow**, **Deci & Ryan**, **Hull**, **Merchant**, and **Locke & Latham**!",
+     "who": "hippo"
+    },
+    {
+     "id": "stat1",
+     "start": 33.576,
+     "end": 42.984,
+     "cap": "**Stat:** Guard your data: **63 undergrads** (A-B-A), **492 Spanish footballers**, **145 consumers**, and **SMART** metrics!",
+     "who": "stat"
+    },
+    {
+     "id": "ethics1",
+     "start": 43.324,
+     "end": 50.257,
+     "cap": "**Ethics:** **Calvo et al.** never forced kids to quit — natural surveys! Plus we debate **nostalgic ads**!",
+     "who": "ethics"
+    },
+    {
+     "id": "title",
+     "start": 50.597,
+     "end": 53.456,
+     "cap": "**CONTROL GROUP** — Episode 5: Paid to Quit.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "tokens",
+   "title": "Intrinsic, Extrinsic & Tokens",
+   "short": "Tokens & Praise",
+   "card": true,
+   "start": 55.256,
+   "end": 179.611,
+   "lines": [
+    {
+     "id": "def",
+     "start": 57.056,
+     "end": 70.219,
+     "cap": "**Dr Kerr:** **Motivation** initiates, directs, and sustains goal-directed behaviour. Its **locus of causality** splits **intrinsic** drive (joy, curiosity, mastery) from **extrinsic** drive (money, grades, or avoiding penalty).",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "operant",
+     "start": 70.559,
+     "end": 83.977,
+     "cap": "**Hippo:** In **Skinner's** **positive reinforcement**, adding a reward increases behaviour. A **token economy** awards immediate **tokens** (**secondary reinforcers**), exchanged for **backup reinforcers** like extra credit!",
+     "who": "hippo"
+    },
+    {
+     "id": "bmproc",
+     "start": 84.317,
+     "end": 100.339,
+     "cap": "Compulsory study: **Boniecki & Moore (2003)** — **63 US undergrads**, **A-B-A reversal field experiment**, **11 meetings**. A confederate logged **hands raised** and **response latency** (how fast hands rose).",
+     "who": "narr"
+    },
+    {
+     "id": "bmres",
+     "start": 100.679,
+     "end": 118.044,
+     "cap": "**Hippo:** **A1 (1–4)**: baseline. **B (5–8)**: first correct answer won a wooden token (**1 extra credit point**) — participation **more than doubled**, responses quickened, and spontaneous questions rose! **A2 (9–11)**: tokens stopped, reverting to baseline!",
+     "who": "hippo"
+    },
+    {
+     "id": "overjust",
+     "start": 118.384,
+     "end": 134.043,
+     "cap": "**Tara:** Nursery kids promised a **'Good Player Award'** drew **half as much** two weeks later (**Lepper, Greene & Nisbett, 1973; Deci, 1971**): the **overjustification effect** shifts 'because I love it' to 'because I get a certificate'!",
+     "who": "tara"
+    },
+    {
+     "id": "praise",
+     "start": 134.383,
+     "end": 147.417,
+     "cap": "**Dr Kerr:** Only **expected, tangible** prizes on enjoyed tasks cause overjustification! **Unexpected rewards** and effort-focused **verbal praise** (informational feedback) boost competence — save tokens for dull tasks!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "maths",
+     "start": 147.757,
+     "end": 166.04,
+     "cap": "**Stat:** Maths! Reading **8 books** at baseline, **12** with two-dollar vouchers, then **5**: 8 − 5 = 3; (3 ÷ 8) × 100 = **37.5% drop**! Latency **5.0 s** to **1.8 s** cuts **3.2 s**: **64%**!",
+     "who": "stat"
+    },
+    {
+     "id": "bmeval",
+     "start": 166.38,
+     "end": 178.711,
+     "cap": "**Stat:** **Boniecki & Moore** evaluation: real lecture **field experiment** proving immediate operant control. Limit: A2 exposes **reward dependency** — **extinction**, not permanent intrinsic change!",
+     "who": "stat"
+    }
+   ]
+  },
+  {
+   "id": "maslow",
+   "title": "Maslow's Hierarchy of Needs",
+   "short": "Maslow's Pyramid",
+   "card": true,
+   "start": 179.611,
+   "end": 283.677,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 181.411,
+     "end": 193.08,
+     "cap": "**Dr Kerr:** **Abraham Maslow (1943)** built a **humanistic** five-tier **Hierarchy of Needs** — rejecting rigid behaviourism and psychoanalysis. Mnemonic: **Please Stop Leaving Every Saturday**!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "tiers12",
+     "start": 193.42,
+     "end": 205.879,
+     "cap": "**Hippo:** First two tiers! **Tier 1: Physiological** — food, water, oxygen, sleep, warmth, homeostasis. **Tier 2: Safety** — shelter, routines, job security, and anti-bullying!",
+     "who": "hippo"
+    },
+    {
+     "id": "tiers34",
+     "start": 206.219,
+     "end": 217.952,
+     "cap": "**Hippo:** Middle tiers! **Tier 3: Love & belonging** — family, friendship, acceptance. **Tier 4: Esteem** — internal mastery and external status. Belonging ALWAYS precedes Esteem!",
+     "who": "hippo"
+    },
+    {
+     "id": "tier5",
+     "start": 218.292,
+     "end": 230.751,
+     "cap": "**Dr Kerr:** **Tier 5: Self-actualisation** — full potential, creativity, and **peak experiences**. Tiers 1–4 are **Deficiency (D) needs** that **fade once met**; Tier 5 is a **Growth (B) need** that **intensifies**!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "tariq",
+     "start": 231.091,
+     "end": 242.269,
+     "cap": "**Tara:** **Tariq** has a well-paid job and safe flat (**Tiers 1–2 met**), yet feels lonely (**Tier 3 unmet**), so he declines an innovative creative project (**Tier 5**)!",
+     "who": "tara"
+    },
+    {
+     "id": "strength",
+     "start": 242.609,
+     "end": 251.847,
+     "cap": "**Tara:** Strength: Maslow inspired **school breakfast clubs**, safeguarding, and factory **safety** — machine guards, fire exits, permanent contracts!",
+     "who": "tara"
+    },
+    {
+     "id": "crit1",
+     "start": 252.187,
+     "end": 266.352,
+     "cap": "**Stat:** **Non-sequential exceptions**: **Van Gogh**, **Mahatma Gandhi**, mountaineers. **Tay & Diener (2011)** surveyed **60,865 people across 123 countries**: needs work **in parallel**, not strict lockstep!",
+     "who": "stat"
+    },
+    {
+     "id": "crit2",
+     "start": 266.692,
+     "end": 282.777,
+     "cap": "**Ethics:** **Cultural ethnocentrism**: individual **self-actualisation** reflects Western bias; **Nevis (1983)** showed collectivist China prioritises **belonging and duty**. Plus 'peak experiences' resist **falsification**!",
+     "who": "ethics"
+    }
+   ]
+  },
+  {
+   "id": "sdt",
+   "title": "Self-Determination Theory & Calvo",
+   "short": "SDT & Calvo",
+   "card": true,
+   "start": 283.677,
+   "end": 377.463,
+   "lines": [
+    {
+     "id": "cont",
+     "start": 285.477,
+     "end": 298.917,
+     "cap": "**Dr Kerr:** **Deci & Ryan (1985, 2000)** built **Self-Determination Theory (SDT)** on motivation **quality**: **amotivation** (zero intention) → **controlled regulation** (rewards, guilt) → **autonomous / intrinsic**.",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "arc",
+     "start": 299.257,
+     "end": 310.415,
+     "cap": "**Hippo:** **ARC of Intrinsic Fire**! **Autonomy**: volitional choice — **NEVER 'working alone'**! **Competence**: mastery on optimal challenges. **Relatedness**: warm community belonging!",
+     "who": "hippo"
+    },
+    {
+     "id": "coach",
+     "start": 310.755,
+     "end": 321.464,
+     "cap": "**Tara:** Controlling **Coach X** dictates passes and yells — **35% quit**! Supportive **Coach Y** co-designs drills, praises progress, and builds camaraderie!",
+     "who": "tara"
+    },
+    {
+     "id": "calvop",
+     "start": 321.804,
+     "end": 337.228,
+     "cap": "Compulsory study: **Calvo et al. (2010)**. **492 Spanish male footballers** (aged **13–17**) completed SDT questionnaires, tracked **one year later**: **persisters** versus **dropouts**.",
+     "who": "narr"
+    },
+    {
+     "id": "calvor",
+     "start": 337.568,
+     "end": 348.0,
+     "cap": "**Stat:** **Dropouts** had significantly **lower autonomy and relatedness** — **competence did NOT predict** persistence! They also scored higher on **amotivation** and external regulation!",
+     "who": "stat"
+    },
+    {
+     "id": "mei",
+     "start": 348.34,
+     "end": 361.14,
+     "cap": "**Tara:** Student **Mei** quits orchestra despite top violin grades (**competence met**): conductor picks every piece (**autonomy ✗**), nobody talks to her (**relatedness ✗**) — exact **Calvo** pattern!",
+     "who": "tara"
+    },
+    {
+     "id": "sdteval",
+     "start": 361.48,
+     "end": 376.563,
+     "cap": "**Ethics:** Strengths: **12-month longitudinal** study in real leagues (high **ecological relevance**, objective dropout). Limits: **non-experimental**, **androcentric** Spanish boys sample, **social desirability bias**!",
+     "who": "ethics"
+    }
+   ]
+  },
+  {
+   "id": "drives",
+   "title": "Drive-Reduction, Arousal & Nostalgia",
+   "short": "Drives & Nostalgia",
+   "card": true,
+   "start": 377.463,
+   "end": 494.415,
+   "lines": [
+    {
+     "id": "hull",
+     "start": 379.263,
+     "end": 395.22,
+     "cap": "**Dr Kerr:** **Clark Hull (1943)** proposed **Drive-Reduction ('Push')**, rooted in **homeostasis** (balance near **37 °C**, glucose, hydration). **I-N-D-B-R**: **I**mbalance → biological **N**eed → psychological **D**rive → **B**ehaviour → **R**eduction!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "primsec",
+     "start": 395.56,
+     "end": 405.16,
+     "cap": "**Hippo:** **Primary drives** are innate survival drives (hunger, thirst, sleep). **Secondary drives** are **learned** via primary drives — like **money** or **grades**!",
+     "who": "hippo"
+    },
+    {
+     "id": "rohan",
+     "start": 405.5,
+     "end": 418.108,
+     "cap": "**Tara:** **Rohan** works overtime for cash (**secondary drive**), then goes **bungee jumping**! Thrill-seeking — skydiving, rollercoasters, or cake when full — **raises** arousal, refuting Hull!",
+     "who": "tara"
+    },
+    {
+     "id": "yerkes",
+     "start": 418.448,
+     "end": 432.528,
+     "cap": "**Stat:** **Incentive Theory ('Pull')**: bakery aroma pulls without hunger. **Yerkes-Dodson Law (1908)**: an **inverted-U** peaking at **moderate optimal arousal** — low = boredom, high = panic; simple skills tolerate more arousal!",
+     "who": "stat"
+    },
+    {
+     "id": "psych",
+     "start": 432.868,
+     "end": 442.895,
+     "cap": "**Dr Kerr:** **Freud's psychodynamic approach** links behaviour to **unconscious wishes** and ego defences — applied to **nostalgia**, warm past longing buffering anxiety and loneliness.",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "merchp",
+     "start": 443.235,
+     "end": 463.416,
+     "cap": "Compulsory study: **Merchant et al. (2013, Study 3)**. **145 adult consumers** viewed **one of three nostalgic print ads** (park, food, or TV channel), rating personal nostalgia ('I relived the event from my past'), emotions, attitudes, and **purchase intentions**.",
+     "who": "narr"
+    },
+    {
+     "id": "merchr",
+     "start": 463.756,
+     "end": 477.836,
+     "cap": "**Hippo:** **NO control ad** — correlational survey, NOT subliminal flashing! More evoked **personal nostalgia** predicted warmer **ad and brand attitudes** and stronger **purchase intentions**, while **negative emotions** lowered ad attitudes!",
+     "who": "hippo"
+    },
+    {
+     "id": "merche",
+     "start": 478.176,
+     "end": 493.515,
+     "cap": "**Ethics:** Non-student adults explain real festive ads. Limits: correlational, **intentions** are not buying, unconscious motives resist **falsification** — and nostalgic fast-food or gambling ads raise **ethical** debates!",
+     "who": "ethics"
+    }
+   ]
+  },
+  {
+   "id": "goals",
+   "title": "SMART Goals & Real-World Motivation",
+   "short": "SMART Goals",
+   "card": true,
+   "start": 494.415,
+   "end": 581.183,
+   "lines": [
+    {
+     "id": "locke",
+     "start": 496.215,
+     "end": 507.905,
+     "cap": "**Dr Kerr:** **Locke & Latham (1990)** showed **specific, challenging goals** plus **commitment** and **feedback** beat vague **'do your best'** wishes — timed 15-mark sprints aiming for **80%** crush vague notes!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "smart",
+     "start": 508.245,
+     "end": 519.808,
+     "cap": "**Hippo:** **SMART**! **S**pecific (action), **M**easurable (number), **A**chievable (optimal stretch: **competence**), **R**ealistic / Relevant (**autonomy**), **T**ime-bound (deadline)!",
+     "who": "hippo"
+    },
+    {
+     "id": "process",
+     "start": 520.148,
+     "end": 533.481,
+     "cap": "**Stat:** **Outcome goals** ('Win the championship') depend on opponents, pushing anxiety past **Yerkes-Dodson**; controllable **process goals** (30 free-throws daily for 3 weeks, aiming for 24/30) build competence!",
+     "who": "stat"
+    },
+    {
+     "id": "sprint",
+     "start": 533.821,
+     "end": 554.643,
+     "cap": "**Tara:** Upgrade 'I want to get faster at the 100 m sprint sometime soon.' (PB **13.4 s**): missing **M** and **T**! SMART rewrite: cut 100 m from **13.4 s to 13.0 s or under** (**0.4 s** drop) in **8 weeks** via two weekly block-start sessions!",
+     "who": "tara"
+    },
+    {
+     "id": "apps",
+     "start": 554.983,
+     "end": 571.175,
+     "cap": "**Dr Kerr:** Combine theories for **'Design an intervention'** stems! **Education**: SMART plus mastery praise (tokens: dull drills). **Workplace**: Maslow safety, SDT autonomy, SMART. **Sport**: autonomy coaching plus process SMART — watch **Duolingo** streak anxiety!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "geval",
+     "start": 571.515,
+     "end": 580.283,
+     "cap": "**Stat:** Strength: **highly replicable** across school, work, and sport. Limit: rigid call-centre quotas **thwart autonomy**, breed **tunnel vision**, and spark panic!",
+     "who": "stat"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 581.183,
+   "end": 659.265,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 582.983,
+     "end": 588.679,
+     "cap": "**Dr Kerr:** Four memory hooks and six exam traps for CIE 0266 Paper 2.",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "hooks",
+     "start": 589.019,
+     "end": 600.987,
+     "cap": "**Hippo:** **Please Stop Leaving Every Saturday** (Maslow). **ARC of Intrinsic Fire** (SDT). **I-N-D-B-R** (Hull). **SMART** (Specific, Measurable, Achievable, Realistic, Time-bound)!",
+     "who": "hippo"
+    },
+    {
+     "id": "t1",
+     "start": 601.327,
+     "end": 613.785,
+     "cap": "**Tara:** Trap 1: saying ALL extrinsic rewards cause **overjustification**! Only **expected, tangible** prizes on enjoyed tasks do — sincere **verbal praise** boosts intrinsic drive!",
+     "who": "tara"
+    },
+    {
+     "id": "t2",
+     "start": 614.125,
+     "end": 624.728,
+     "cap": "**Hippo:** Trap 2: calling **autonomy** 'working alone', swapping **Belonging (3)** and **Esteem (4)**, or calling **Self-Actualisation** a D-need — it's a **Growth B-need**!",
+     "who": "hippo"
+    },
+    {
+     "id": "t3",
+     "start": 625.068,
+     "end": 631.169,
+     "cap": "**Stat:** Trap 3: saying **Boniecki & Moore (2003)** permanently cured silence — **A2** reverted straight to baseline!",
+     "who": "stat"
+    },
+    {
+     "id": "t4",
+     "start": 631.509,
+     "end": 640.149,
+     "cap": "**Dr Kerr:** Trap 4: mixing **need** and **drive**, or calling **money** a primary drive! Need = bodily deficit; Drive = tension; Money = **secondary** drive!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "t5",
+     "start": 640.489,
+     "end": 650.153,
+     "cap": "**Ethics:** Trap 5: calling **Calvo et al. (2010)** a lab experiment! Real leagues, longitudinal — critique its **androcentric** Spanish boys sample!",
+     "who": "ethics"
+    },
+    {
+     "id": "t6",
+     "start": 650.493,
+     "end": 658.365,
+     "cap": "**Stat:** Trap 6: confusing **Merchant (2013)** with subliminal ads, dropping **M** or **T** in SMART, or forgetting the **named character** in Paper 2!",
+     "who": "stat"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 659.265,
+   "end": 790.749,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 661.065,
+     "end": 667.999,
+     "cap": "**Tara:** Five rapid CIE 0266 questions! Say each answer before the ring closes.",
+     "who": "tara"
+    },
+    {
+     "id": "q1",
+     "start": 668.339,
+     "end": 675.293,
+     "cap": "**Hippo:** Question 1: What effect happens when an expected, tangible prize lowers intrinsic interest once removed?",
+     "who": "hippo"
+    },
+    {
+     "id": "a1",
+     "start": 679.633,
+     "end": 685.543,
+     "cap": "**Hippo:** The **overjustification effect** (**Lepper, Greene & Nisbett, 1973**) — avoided with sincere verbal praise!",
+     "who": "hippo"
+    },
+    {
+     "id": "q2",
+     "start": 685.883,
+     "end": 690.789,
+     "cap": "**Dr Kerr:** Question 2: Order Maslow's five tiers bottom to top, and name the **Growth (B) need**!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "a2",
+     "start": 695.129,
+     "end": 702.98,
+     "cap": "**Tara:** **Physiological → Safety → Love & Belonging → Esteem → Self-Actualisation**! Tier 5 is the Growth B-need!",
+     "who": "tara"
+    },
+    {
+     "id": "q3",
+     "start": 703.32,
+     "end": 713.133,
+     "cap": "**Stat:** Question 3: In **Calvo et al. (2010)** (492 footballers), which TWO SDT needs were lower in dropouts, and what means zero intention?",
+     "who": "stat"
+    },
+    {
+     "id": "a3",
+     "start": 717.473,
+     "end": 723.511,
+     "cap": "**Stat:** Lower **autonomy** and **relatedness** (competence did not predict persistence), plus high **amotivation**!",
+     "who": "stat"
+    },
+    {
+     "id": "q4",
+     "start": 723.851,
+     "end": 727.84,
+     "cap": "**Dr Kerr:** Question 4: Why is **money** a secondary drive, and what hobby refutes Hull?",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "a4",
+     "start": 732.18,
+     "end": 741.289,
+     "cap": "**Hippo:** Money is **learned** via primary needs — and **thrill-seeking** (bungee jumping, skydiving) raises arousal, supporting **Yerkes-Dodson**!",
+     "who": "hippo"
+    },
+    {
+     "id": "q5",
+     "start": 741.629,
+     "end": 756.072,
+     "cap": "**Ethics:** Question 5: In **Merchant et al. (2013)**, what did personal nostalgia predict — and which SMART letter is missing from 'I will memorise all 24 flashcards in Topic 5 with 100% accuracy.'?",
+     "who": "ethics"
+    },
+    {
+     "id": "a5",
+     "start": 760.412,
+     "end": 767.345,
+     "cap": "**Tara:** Warmer advert and brand attitudes plus stronger **purchase intentions** — and it is missing **T — Time-bound**!",
+     "who": "tara"
+    },
+    {
+     "id": "outro",
+     "start": 767.685,
+     "end": 774.619,
+     "cap": "**Dr Kerr:** Sharp work. Now open **Practise** for the Quick check, flashcards, and AI-marked CIE 0266 questions!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "sting1",
+     "start": 774.959,
+     "end": 780.185,
+     "cap": "**Dr Kerr:** Five out of five, Tara — zero bribes needed. Sincere verbal praise for your effort!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "sting2",
+     "start": 780.525,
+     "end": 789.549,
+     "cap": "**Tara:** Beats a two-dollar voucher! Plus I ate breakfast and set a **SMART** goal: 24 Topic 5 flashcards by Friday 6 pm!",
+     "who": "tara"
+    }
+   ]
+  }
+ ],
+ "total": 790.749
+}

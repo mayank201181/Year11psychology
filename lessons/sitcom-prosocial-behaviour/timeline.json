@@ -1,0 +1,570 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Somebody Call Somebody!",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 59.885,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.747,
+     "cap": "Room P2, Singapore. Five weeks before CIE 0266 Psychology Paper 1.",
+     "who": "narr"
+    },
+    {
+     "id": "tara1",
+     "start": 8.087,
+     "end": 21.74,
+     "cap": "**Tara:** My eighty flashcards! Kettle steam! Somebody help! Why is nobody moving?! Anyway, my essay says **prosocial** equals **altruism**, crowds always freeze, and kindness is 100% genetic!",
+     "who": "tara"
+    },
+    {
+     "id": "kerr1",
+     "start": 22.08,
+     "end": 28.395,
+     "cap": "**Dr Kerr:** Nobody moved because you shouted 'Somebody help!' at calm faces — and all three essay claims are **exam traps**.",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "hippo1",
+     "start": 28.735,
+     "end": 36.884,
+     "cap": "**Hippo:** Helping is never automatic! Your brain passes five cognitive gates, stores **prosocial scripts**, and fires empathy circuits!",
+     "who": "hippo"
+    },
+    {
+     "id": "stat1",
+     "start": 37.224,
+     "end": 45.032,
+     "cap": "**Stat:** Intervention! We need **Darley & Latané**, **Piliavin**, **Levine**, **Hamilton**, **Rushton**, **Batson**, **Bandura**, **Hoffman**, and **Prot et al.**!",
+     "who": "stat"
+    },
+    {
+     "id": "ethics1",
+     "start": 45.372,
+     "end": 54.14,
+     "cap": "**Ethics:** Wait until you see Piliavin's undercover subway trials — zero **informed consent**, no withdrawal, zero **debriefing**!",
+     "who": "ethics"
+    },
+    {
+     "id": "title",
+     "start": 54.48,
+     "end": 58.085,
+     "cap": "**CONTROL GROUP** — Episode 3: Somebody Call Somebody!",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "bystander",
+   "title": "Bystander Apathy & 5-Step Model",
+   "short": "Bystander Effect",
+   "card": true,
+   "start": 59.885,
+   "end": 154.864,
+   "lines": [
+    {
+     "id": "def",
+     "start": 61.685,
+     "end": 72.331,
+     "cap": "**Dr Kerr:** **Prosocial behaviour** is any voluntary act benefiting others, regardless of motive. **Altruism** is stricter: purely unselfish helping at personal cost, with **zero expected reward**.",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "effect",
+     "start": 72.671,
+     "end": 82.953,
+     "cap": "**Tara:** After the **1964** Kitty Genovese case, **Latané & Darley** studied **bystander apathy** (the **bystander effect**): people intervene **less and slower** with passive others present.",
+     "who": "tara"
+    },
+    {
+     "id": "study",
+     "start": 83.293,
+     "end": 93.789,
+     "cap": "Core study: **Darley & Latané (1968)** Intercom Seizure lab study. **72 NYU students** (59 F, 13 M) sat in isolated cubicles (**independent measures**), hearing a recorded **confederate** fake a seizure.",
+     "who": "narr"
+    },
+    {
+     "id": "curve",
+     "start": 94.129,
+     "end": 105.735,
+     "cap": "**Stat:** Helping plunged from **85%** alone (**52 s**) to **62%** (**93 s**) and **31%** with 4 others (**166 s**, **20%** duty) — down **54 points**! Non-helpers had sweaty palms: moral conflict!",
+     "who": "stat"
+    },
+    {
+     "id": "steps1",
+     "start": 106.075,
+     "end": 119.365,
+     "cap": "**Hippo:** **5-Step Model (1970)**! 1. **Notice**. 2. **Interpret** — **pluralistic ignorance** (smoke study: **75%** alone vs **10%** with calm confederates). 3. **Responsibility** — **diffusion** (**1/n** duty).",
+     "who": "hippo"
+    },
+    {
+     "id": "steps2",
+     "start": 119.705,
+     "end": 129.988,
+     "cap": "**Hippo:** 4. **Know how** (first-aid competence). 5. **Implement** — blocked by **audience inhibition** (fear of looking foolish) or danger. Hook: **N-I-R-K-I**!",
+     "who": "hippo"
+    },
+    {
+     "id": "point",
+     "start": 130.328,
+     "end": 141.421,
+     "cap": "**Tara:** Break Steps 2 and 3: **point at one person** — 'You in blue, call 995!' Singapore's **SCDF myResponder** app alerts helpers within **400 m** with the nearest **AED**!",
+     "who": "tara"
+    },
+    {
+     "id": "eval",
+     "start": 141.761,
+     "end": 153.964,
+     "cap": "**Ethics:** Strength: high **internal validity** (isolated cubicles isolated diffusion). Limits: low **ecological validity** (headphones), student bias, plus **deception** and distress, eased by **debriefing**.",
+     "who": "ethics"
+    }
+   ]
+  },
+  {
+   "id": "costreward",
+   "title": "Cost-Reward, Piliavin & Levine",
+   "short": "Cost-Reward & Field",
+   "card": true,
+   "start": 154.864,
+   "end": 277.575,
+   "lines": [
+    {
+     "id": "arousal",
+     "start": 156.664,
+     "end": 168.76,
+     "cap": "**Dr Kerr:** **Piliavin's Arousal–Cost–Reward Model** says emergencies cause unpleasant **arousal**, driving an **egoistic** calculation weighing **costs of helping** (danger, disgust) against **costs of not helping** (guilt, empathy).",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "matrix",
+     "start": 169.1,
+     "end": 179.233,
+     "cap": "**Dr Kerr:** Low help cost + high non-help cost triggers **direct help**. Both high triggers **indirect help** or **cognitive reinterpretation** (victim undeserving). Low non-help cost leads to **leaving**!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "subway",
+     "start": 179.573,
+     "end": 194.549,
+     "cap": "Core study: **Piliavin et al. (1969)** NYC Subway **field experiment**. ~**4,450 commuters** rode **103** express trials; at **70 s**, a victim collapsed with a **cane** (**65 trials**) or **drunk** (**38 trials**).",
+     "who": "narr"
+    },
+    {
+     "id": "subres",
+     "start": 194.889,
+     "end": 208.351,
+     "cap": "**Stat:** **'Cane 95 in 5; Drunk 50 in 109!'** Help hit **62/65 (95%)** cane (**5 s**) vs **19/38 (50%)** drunk (**109 s**) — **81/103** total! **Zero diffusion**; **90%** male helpers; race bias ONLY in drunk trials.",
+     "who": "stat"
+    },
+    {
+     "id": "subeth",
+     "start": 208.691,
+     "end": 222.813,
+     "cap": "**Ethics:** Strength: high **ecological validity** and zero **demand characteristics**. Yet THREE breaches: **no informed consent**, **no right to withdraw** on a moving train, and **no debriefing**!",
+     "who": "ethics"
+    },
+    {
+     "id": "time",
+     "start": 223.153,
+     "end": 234.78,
+     "cap": "**Tara:** In **Darley & Batson (1973)**, seminary students heading to a Good Samaritan talk helped a coughing victim **63%** unhurried, **45%** moderate hurry, and **10%** late!",
+     "who": "tara"
+    },
+    {
+     "id": "cities",
+     "start": 235.12,
+     "end": 249.051,
+     "cap": "**Stat:** Across **23 cities**, **Levine et al. (2001)** found warm **simpatía** cultures led (**Rio ~93%**, **San José ~91%**, **Lilongwe ~86%**); high-GDP cities trailed (**KL ~40%**, **NYC ~45%**, **Singapore ~48%**).",
+     "who": "stat"
+    },
+    {
+     "id": "fans1",
+     "start": 249.391,
+     "end": 263.087,
+     "cap": "Compulsory study: **Levine et al. (2005)** tested **in-group social identity**. Male **Manchester United** fans passed an injured jogger in a **Man Utd**, rival **Liverpool**, or **plain shirt**.",
+     "who": "narr"
+    },
+    {
+     "id": "fans2",
+     "start": 263.427,
+     "end": 276.675,
+     "cap": "**Hippo:** Study 1: **92%** (12/13) helped Man Utd vs **30%** Liverpool and **33%** (4/12) plain! Priming a broader **'football fan'** identity lifted Liverpool from **30% to 70%** (plain **22%**).",
+     "who": "hippo"
+    }
+   ]
+  },
+  {
+   "id": "evolution",
+   "title": "Kin Selection & Twin Studies",
+   "short": "Biology & Genes",
+   "card": true,
+   "start": 277.575,
+   "end": 368.757,
+   "lines": [
+    {
+     "id": "darwin",
+     "start": 279.375,
+     "end": 287.695,
+     "cap": "**Tara:** Darwin's puzzle: a prairie dog barking an alarm call at a hawk risks being eaten! Why didn't evolution wipe out helpful genes?",
+     "who": "tara"
+    },
+    {
+     "id": "kin",
+     "start": 288.035,
+     "end": 302.712,
+     "cap": "**Dr Kerr:** **Kin Selection** (**Hamilton's Rule, 1964**): **inclusive fitness** favours kin when **r × B > C**! Cut **r** in half: **1.0** MZ twin, **0.5** sibling, **0.25** aunt, **0.125** cousin, **0** stranger. At **C = 0.30, B = 1.0**: sibling **0.50** wins; one cousin **0.125** loses!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "kinev",
+     "start": 303.052,
+     "end": 317.26,
+     "cap": "**Stat:** **Burnstein et al. (1994)** saw US and Japanese volunteers save close kin (**0.5**) over cousins (**0.125**) in house fires. **Madsen (2007)** saw painful wall-sits held longest for **0.5 > 0.25 > 0.125**!",
+     "who": "stat"
+    },
+    {
+     "id": "recip",
+     "start": 317.6,
+     "end": 328.309,
+     "cap": "**Hippo:** For strangers (**r = 0**), **Reciprocal Altruism (Trivers, 1971)** explains favour-swapping with **cheater-detection**! In the brain, **oxytocin** boosts trust, while **dopamine** sparks a 'helper's high'!",
+     "who": "hippo"
+    },
+    {
+     "id": "rush04",
+     "start": 328.649,
+     "end": 339.273,
+     "cap": "Compulsory study: **Rushton (2004)** surveyed **322 twin pairs** (**174 MZ** identical, **148 DZ** fraternal) on the **22-item Social Responsibility Questionnaire**.",
+     "who": "narr"
+    },
+    {
+     "id": "rushbars",
+     "start": 339.613,
+     "end": 355.165,
+     "cap": "**Stat:** **Rushton (2004)** found **42%** genes, **23%** shared family, **35%** unique environment! In **1986 (573 pairs)**, MZ doubled DZ on altruism (**0.53 vs 0.25**) and empathy (**0.54 vs 0.20**) — **~50% genetic**!",
+     "who": "stat"
+    },
+    {
+     "id": "bioeval",
+     "start": 355.505,
+     "end": 367.857,
+     "cap": "**Ethics:** Strength: cross-cultural kinship universals plus twin and brain data. Limits: **biological reductionism** (stranger kidney donations), **self-report bias**, and the **equal environments assumption**.",
+     "who": "ethics"
+    }
+   ]
+  },
+  {
+   "id": "empathy",
+   "title": "Empathy-Altruism & Social Learning",
+   "short": "Empathy & SLT",
+   "card": true,
+   "start": 368.757,
+   "end": 468.685,
+   "lines": [
+    {
+     "id": "batson",
+     "start": 370.557,
+     "end": 383.571,
+     "cap": "**Dr Kerr:** **Batson's Empathy–Altruism Hypothesis (1981)** splits witnessing suffering: self-focused **personal distress** drives **egoistic** escape, whereas other-focused **empathic concern** drives **true altruism** even in easy escape!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "elaine",
+     "start": 383.911,
+     "end": 395.068,
+     "cap": "Classic study: **Batson et al. (1981)** 'Elaine' Shock Study crossed **High vs Low Empathy** with **Easy Escape** (leave after Trial 2) vs **Difficult Escape** (watch Trials 3–10).",
+     "who": "narr"
+    },
+    {
+     "id": "elres",
+     "start": 395.408,
+     "end": 407.397,
+     "cap": "**Stat:** **Low Empathy** dropped from **64%** (difficult) to **18%** (easy) — down **46 points**! **High Empathy** stayed huge: **82%** (difficult) and **91%** (easy) — **73 points** above Low Empathy!",
+     "who": "stat"
+    },
+    {
+     "id": "cialdini",
+     "start": 407.737,
+     "end": 419.108,
+     "cap": "**Tara:** Counter-claim! **Cialdini et al. (1987)** proposed **Negative-State Relief**: high-empathy helpers still feel sadness, so helping may remain egoistic mood repair!",
+     "who": "tara"
+    },
+    {
+     "id": "bandura",
+     "start": 419.448,
+     "end": 430.221,
+     "cap": "**Hippo:** **Bandura's (1977) Social Learning Theory** uses four **mediational cognitive processes** — **A-R-M-M**: **Attention**, **Retention**, **Motor Reproduction**, and **Motivation**!",
+     "who": "hippo"
+    },
+    {
+     "id": "models",
+     "start": 430.561,
+     "end": 444.705,
+     "cap": "**Tara:** **Bryan & Test (1967)** saw motorists **~65% more likely** to help a flat tyre after a helpful model! Separate **direct reinforcement** (praise to helper) from **vicarious reinforcement** (model praised, 'Bobby')!",
+     "who": "tara"
+    },
+    {
+     "id": "norms",
+     "start": 445.045,
+     "end": 457.525,
+     "cap": "**Dr Kerr:** Next, two internalised **social norms**! **Reciprocity (Gouldner, 1960)**: help those who helped us (free charity gifts double donations). **Social Responsibility (Berkowitz, 1972)**: help blameless dependents.",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "empeval",
+     "start": 457.865,
+     "end": 467.785,
+     "cap": "**Stat:** Batson's lab studies have tight control but artificial shocks and Cialdini's critique; Social Learning explains cultural modelling well yet downplays genetics.",
+     "who": "stat"
+    }
+   ]
+  },
+  {
+   "id": "socialise",
+   "title": "Parenting & Prosocial Media",
+   "short": "Family & Media",
+   "card": true,
+   "start": 468.685,
+   "end": 561.701,
+   "lines": [
+    {
+     "id": "warmth",
+     "start": 470.485,
+     "end": 479.595,
+     "cap": "**Dr Kerr:** **Eisenberg et al. (2006)** showed **parental warmth and secure attachment** teach emotional self-regulation — steering children toward **empathic concern** instead of **personal distress**.",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "hoffman",
+     "start": 479.935,
+     "end": 491.988,
+     "cap": "**Tara:** **Hoffman (2000)** showed **inductive reasoning discipline** ('How hurt would he feel?') builds **internalised empathy**. **Power assertion** (threats, losing iPads) yields watched compliance; **love withdrawal** breeds anxiety!",
+     "who": "tara"
+    },
+    {
+     "id": "practice",
+     "start": 492.328,
+     "end": 505.683,
+     "cap": "**Hippo:** Parents must **preach and practise** (**Clary & Miller, 1986**)! In **Whiting & Whiting's Six Cultures**, sibling care lifted altruism above the median in **100%** Kenya, **73%** Mexico, **63%** Philippines vs **~8%** US!",
+     "who": "hippo"
+    },
+    {
+     "id": "glm",
+     "start": 506.023,
+     "end": 516.391,
+     "cap": "**Hippo:** The **General Learning Model** predicts **prosocial media** — cooperative games, Sesame Street, prosocial lyrics (**Greitemeyer, 2009**) — rehearse prosocial scripts, plus games add **positive reinforcement**!",
+     "who": "hippo"
+    },
+    {
+     "id": "prot1",
+     "start": 516.731,
+     "end": 527.141,
+     "cap": "Core study: **Prot et al. (2014)**! **Study 1** surveyed **2,202 youths across 7 countries** (East & West): prosocial media correlated positively with **trait empathy** and **helping** universally.",
+     "who": "narr"
+    },
+    {
+     "id": "prot2",
+     "start": 527.481,
+     "end": 539.492,
+     "cap": "**Stat:** **Study 2** tracked **3,034 Singaporean youths** across **3 waves over 2 years**! **Wave 1** prosocial games predicted **Wave 2 trait empathy** (the **mediator**), predicting **Wave 3 helping** beyond baseline!",
+     "who": "stat"
+    },
+    {
+     "id": "proteval",
+     "start": 539.832,
+     "end": 550.093,
+     "cap": "**Stat:** Study 2 refutes pure **reverse causation**, and Study 1 adds **cross-cultural validity**. Limit: still a **non-experimental self-report survey** (no random allocation), so third variables remain possible!",
+     "who": "stat"
+    },
+    {
+     "id": "realworld",
+     "start": 550.433,
+     "end": 560.801,
+     "cap": "**Ethics:** Schools can unite all three: **restorative circles** (Hoffman's inductive reasoning), cooperative empathy games (Prot et al.), and active bystander training!",
+     "who": "ethics"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 561.701,
+   "end": 651.731,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 563.501,
+     "end": 569.347,
+     "cap": "**Dr Kerr:** Four memory hooks and six CIE 0266 examiner traps — lock these in for Paper 1.",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "hooks",
+     "start": 569.687,
+     "end": 584.897,
+     "cap": "**Hippo:** **N-I-R-K-I** (5 steps). **'Cane 95 in 5; Drunk 50 in 109.'** **A-R-M-M** (Bandura). Cut **r** in half: **1 → 0.5 → 0.25 → 0.125**!",
+     "who": "hippo"
+    },
+    {
+     "id": "t1",
+     "start": 585.237,
+     "end": 594.709,
+     "cap": "**Dr Kerr:** Trap 1: equating **prosocial behaviour** and **altruism**! Prosocial is any helpful act; **altruism** is purely unselfish with zero expected reward.",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "t2",
+     "start": 595.049,
+     "end": 605.119,
+     "cap": "**Hippo:** Trap 2: mixing **Step 2 (pluralistic ignorance)** — calm faces in ambiguity — with **Step 3 (diffusion of responsibility)** — assuming someone else will act!",
+     "who": "hippo"
+    },
+    {
+     "id": "t3",
+     "start": 605.459,
+     "end": 616.851,
+     "cap": "**Stat:** Trap 3: saying **Piliavin (1969)** supported diffusion, calling Cost-Reward 'altruistic', or skipping **cost of not helping**! Piliavin **refuted** diffusion and is **egoistic** — weigh BOTH costs!",
+     "who": "stat"
+    },
+    {
+     "id": "t4",
+     "start": 617.191,
+     "end": 629.436,
+     "cap": "**Ethics:** Trap 4: forgetting Piliavin's **three ethical breaches** (no consent, withdrawal, debrief), OR calling **Rushton** 100% genetic — it was **42% to ~50%** via self-report twins!",
+     "who": "ethics"
+    },
+    {
+     "id": "t5",
+     "start": 629.776,
+     "end": 642.192,
+     "cap": "**Tara:** Trap 5: saying **personal distress** drives easy-escape helping (**18%** vs **91%** **empathic concern**!), OR confusing **direct** with **vicarious reinforcement**!",
+     "who": "tara"
+    },
+    {
+     "id": "t6",
+     "start": 642.532,
+     "end": 650.831,
+     "cap": "**Stat:** Trap 6: calling **Prot et al. (2014)** a lab experiment, omitting **empathy** as **mediator**, or skipping **AO2 stem links** to the named character!",
+     "who": "stat"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 651.731,
+   "end": 781.764,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 653.531,
+     "end": 663.003,
+     "cap": "**Tara:** Five rapid CIE 0266 Prosocial Behaviour questions! Call out each answer before the timer ring closes.",
+     "who": "tara"
+    },
+    {
+     "id": "q1",
+     "start": 663.343,
+     "end": 672.409,
+     "cap": "**Hippo:** Question 1: In **Darley & Latané (1968)**, helping fell from **85%** alone to **31%** with 4 others. Which step was blocked, and what is the barrier?",
+     "who": "hippo"
+    },
+    {
+     "id": "a1",
+     "start": 676.749,
+     "end": 683.512,
+     "cap": "**Hippo:** **Step 3 (Assuming responsibility)** — blocked by **diffusion of responsibility** (**20%** duty each: 100% ÷ 5)!",
+     "who": "hippo"
+    },
+    {
+     "id": "q2",
+     "start": 683.852,
+     "end": 691.063,
+     "cap": "**Stat:** Question 2: In **Piliavin et al. (1969)**, what percentage helped the **cane** vs **drunk** victim before 70 s, and did diffusion occur?",
+     "who": "stat"
+    },
+    {
+     "id": "a2",
+     "start": 695.403,
+     "end": 702.933,
+     "cap": "**Stat:** **95%** (median **5 s**) cane vs **50%** (median **109 s**) drunk — and **zero diffusion of responsibility**!",
+     "who": "stat"
+    },
+    {
+     "id": "q3",
+     "start": 703.273,
+     "end": 709.055,
+     "cap": "**Dr Kerr:** Question 3: In **Hamilton's Rule (r × B > C)**, what is relatedness **r** for a **full sibling** vs a **first cousin**?",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "a3",
+     "start": 713.395,
+     "end": 718.792,
+     "cap": "**Tara:** **r = 0.50** (50%) for a full sibling, and **r = 0.125** (12.5%) for a first cousin!",
+     "who": "tara"
+    },
+    {
+     "id": "q4",
+     "start": 719.132,
+     "end": 726.727,
+     "cap": "**Dr Kerr:** Question 4: In **Batson (1981)**, why did **91%** of high-empathy observers stay in **easy escape** vs **18%** of low-empathy observers?",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "a4",
+     "start": 731.067,
+     "end": 736.528,
+     "cap": "**Hippo:** **Empathic concern** (**true altruism**) vs self-focused **personal distress** (**egoistic escape**)!",
+     "who": "hippo"
+    },
+    {
+     "id": "q5",
+     "start": 736.868,
+     "end": 745.764,
+     "cap": "**Ethics:** Question 5: In **Prot et al. (2014)** (**3,034 Singaporean youths**), what **mediated** Wave 1 gaming and Wave 3 helping — and which **Hoffman** discipline builds it?",
+     "who": "ethics"
+    },
+    {
+     "id": "a5",
+     "start": 750.104,
+     "end": 755.651,
+     "cap": "**Tara:** **Trait empathy** mediated the link — built in families by **inductive reasoning discipline**!",
+     "who": "tara"
+    },
+    {
+     "id": "outro",
+     "start": 755.991,
+     "end": 763.308,
+     "cap": "**Dr Kerr:** Sharp work. Now open **Practise** for the Quick check, flashcards, and AI-marked CIE 0266 exam questions!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "sting1",
+     "start": 763.648,
+     "end": 770.88,
+     "cap": "**Tara:** Oops — my folders slid again! Wait — NOT 'Somebody help!' **Hippo — pink orb — pick up the Piliavin flashcards!**",
+     "who": "tara"
+    },
+    {
+     "id": "sting2",
+     "start": 771.22,
+     "end": 780.564,
+     "cap": "**Ethics:** You just assigned **100% responsibility** and shattered diffusion — now did Hippo give **informed consent** to lift cardboard?!",
+     "who": "ethics"
+    }
+   ]
+  }
+ ],
+ "total": 781.764
+}

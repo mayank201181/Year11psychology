@@ -1,0 +1,570 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Total Recall, Zero Marks",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 56.408,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.747,
+     "cap": "Room P2, Singapore. Five weeks before CIE 0266 Psychology Paper 1.",
+     "who": "narr"
+    },
+    {
+     "id": "tara1",
+     "start": 8.087,
+     "end": 17.772,
+     "cap": "**Tara:** Three hours of pastel highlighting! My memory is a video camera. Watch this twelve-word list: apple, train, cloud... blank... candle, dolphin!",
+     "who": "tara"
+    },
+    {
+     "id": "kerr1",
+     "start": 18.112,
+     "end": 25.067,
+     "cap": "**Dr Kerr:** You dropped the middle words, wrote that STM is unlimited, and claimed patient H.M. forgot how to ride a bike.",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "hippo1",
+     "start": 25.407,
+     "end": 33.236,
+     "cap": "**Hippo:** Excuse me! Memory is NOT a video camera — I consolidate **declarative** facts and events; the **cerebellum** handles bikes!",
+     "who": "hippo"
+    },
+    {
+     "id": "stat1",
+     "start": 33.576,
+     "end": 40.787,
+     "cap": "**Stat:** Intervention! We need **Atkinson & Shiffrin**, **Murdock**, **Baddeley**, **Craik & Tulving**, **Bartlett**, and five forgetting theories!",
+     "who": "stat"
+    },
+    {
+     "id": "ethics1",
+     "start": 41.127,
+     "end": 50.343,
+     "cap": "**Ethics:** And nobody touches a volunteer's hippocampus in Room P2 — **protection from harm** forbids it! We study **Milner's** case of **H.M.**",
+     "who": "ethics"
+    },
+    {
+     "id": "title",
+     "start": 50.683,
+     "end": 54.608,
+     "cap": "**CONTROL GROUP** — Episode 1: Total Recall, Zero Marks.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "msm",
+   "title": "Multi-Store Model & Murdock (1962)",
+   "short": "MSM & Murdock",
+   "card": true,
+   "start": 56.408,
+   "end": 172.911,
+   "lines": [
+    {
+     "id": "stages",
+     "start": 58.208,
+     "end": 68.747,
+     "cap": "**Dr Kerr:** Three stages: **encoding** converts input into mental code; **storage** holds it by **capacity** and **duration**; **retrieval** recovers it via free recall, cued recall, or recognition.",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "sr",
+     "start": 69.087,
+     "end": 83.359,
+     "cap": "**Hippo:** **Atkinson & Shiffrin (1968)** built the **Multi-Store Model**. The **Sensory Register** holds raw **iconic** visual (~0.5 s) and **echoic** sound (~2 s) traces; **attention** moves them to STM, or they **decay**.",
+     "who": "hippo"
+    },
+    {
+     "id": "stm",
+     "start": 83.699,
+     "end": 97.096,
+     "cap": "**Hippo:** **STM** codes **acoustically**, holds **7 ± 2 chunks** (Miller, 1956), and lasts **18–30 seconds** without rehearsal (Peterson & Peterson, 1959). **Chunking** stretches it!",
+     "who": "hippo"
+    },
+    {
+     "id": "ltm",
+     "start": 97.436,
+     "end": 109.788,
+     "cap": "**Dr Kerr:** **Maintenance rehearsal** transfers traces to **LTM**: **semantic** (meaning), **potentially unlimited**, lasting **up to a lifetime**. Unrehearsed STM traces vanish via **displacement** or **decay**.",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "murdock",
+     "start": 110.128,
+     "end": 121.627,
+     "cap": "Compulsory study: **Murdock (1962)**. **103 psychology students** heard **10–40 unrelated words** at 1–2 seconds each, then had **90 seconds** for immediate **free recall**.",
+     "who": "narr"
+    },
+    {
+     "id": "curve",
+     "start": 121.967,
+     "end": 136.047,
+     "cap": "**Hippo:** A U-shaped **serial position curve**! Early words hit **~70%+** (**primacy**: LTM); final words hit **~80%+** (**recency**: STM); middle words fell to **~20–30%**, **displaced**!",
+     "who": "hippo"
+    },
+    {
+     "id": "distract",
+     "start": 136.387,
+     "end": 146.307,
+     "cap": "**Tara:** **Glanzer & Cunitz (1966)** proved it: **30 seconds** of backwards counting empties STM and wipes out **recency**, while **primacy** survives inside LTM!",
+     "who": "tara"
+    },
+    {
+     "id": "calc",
+     "start": 146.647,
+     "end": 160.193,
+     "cap": "**Stat:** Exam maths! Out of 25 students, 19 recall Word 1 (**76%**), 6 recall Word 11 (**24%**) — a **52 percentage-point** gap! And 22 on Word 20 equals **88%**!",
+     "who": "stat"
+    },
+    {
+     "id": "eval",
+     "start": 160.533,
+     "end": 172.011,
+     "cap": "**Stat:** Strength: high **internal validity** and **standardisation**. Limits: low **ecological validity** and **mundane realism** (artificial word lists, student sample), and unitary boxes.",
+     "who": "stat"
+    }
+   ]
+  },
+  {
+   "id": "wmm",
+   "title": "Working Memory & Levels of Processing",
+   "short": "WMM & Levels",
+   "card": true,
+   "start": 172.911,
+   "end": 286.855,
+   "lines": [
+    {
+     "id": "wmm1",
+     "start": 174.711,
+     "end": 186.785,
+     "cap": "**Dr Kerr:** **Baddeley & Hitch (1974; Baddeley, 2000)** replaced unitary STM with active **Working Memory**. Its **Central Executive** is a **modality-free** boss directing attention.",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "slaves",
+     "start": 187.125,
+     "end": 201.611,
+     "cap": "**Hippo:** Three subsystems! **Phonological Loop** (~2 s speech: inner ear + inner voice). **Visuo-Spatial Sketchpad** (visual cache + inner scribe, 3–4 objects). **Episodic Buffer** (~4 chunks ↔ LTM).",
+     "who": "hippo"
+    },
+    {
+     "id": "dual",
+     "start": 201.951,
+     "end": 216.436,
+     "cap": "**Tara:** On Orchard Road, watching a map (**sketchpad**) while chatting (**phonological loop**) is easy — separate slave systems! Reading detour signs while hearing directions overloads the **phonological loop** and **central executive**!",
+     "who": "tara"
+    },
+    {
+     "id": "wmmev",
+     "start": 216.776,
+     "end": 230.152,
+     "cap": "**Stat:** Backed by **articulatory suppression** ('the, the, the'), the **word-length effect**, and patient **K.F.** (damaged verbal STM, intact visual STM). Limit: vague 'homunculus' Central Executive.",
+     "who": "stat"
+    },
+    {
+     "id": "lop",
+     "start": 230.492,
+     "end": 242.695,
+     "cap": "**Dr Kerr:** Why did highlighting flop? **Craik & Lockhart (1972)** linked durability to depth: **structural** (look), **phonemic** (sound), **semantic** (meaning via **elaborative rehearsal**). Remember **S → P → S: See, Pronounce, Sense**!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "ctproc",
+     "start": 243.035,
+     "end": 259.227,
+     "cap": "Compulsory study: **Craik & Tulving (1975)**. **24 students** saw **60 words** for **200 ms**, answering font, rhyme, or sentence questions — **incidental learning** — then an unexpected **recognition test** out of **180 words**.",
+     "who": "narr"
+    },
+    {
+     "id": "ctres",
+     "start": 259.567,
+     "end": 274.265,
+     "cap": "**Tara:** On 'Yes' trials, recognition soared: **15%** structural, **48%** phonemic, **81%** semantic (**17%, 37%, 65%** overall)! Self-quizzing in my own words crushes highlighting!",
+     "who": "tara"
+    },
+    {
+     "id": "cteval",
+     "start": 274.605,
+     "end": 285.955,
+     "cap": "**Stat:** Strength: high **internal validity** (200 ms control, incidental test). Limits: 'depth' risks **circularity**, and **Morris et al. (1977)** showed rhyme beat semantic on a rhyme test (**transfer-appropriate processing**).",
+     "who": "stat"
+    }
+   ]
+  },
+  {
+   "id": "schemas",
+   "title": "Reconstructive Memory & Schemas",
+   "short": "Schemas",
+   "card": true,
+   "start": 286.855,
+   "end": 381.088,
+   "lines": [
+    {
+     "id": "office",
+     "start": 288.655,
+     "end": 296.143,
+     "cap": "**Tara:** In **Brewer & Treyens (1981)**, **30%** of people confidently 'remembered' books in a headteacher's office with **zero** books?! How?!",
+     "who": "tara"
+    },
+    {
+     "id": "bart",
+     "start": 296.483,
+     "end": 309.347,
+     "cap": "**Hippo:** Memory is **reconstructive**, not a photograph! **Bartlett (1932)** showed we store fragments and rebuild events using **schemas** — organised mental packages of knowledge and cultural expectations.",
+     "who": "hippo"
+    },
+    {
+     "id": "ghosts",
+     "start": 309.687,
+     "end": 324.001,
+     "cap": "Classic study: **Bartlett (1932), The War of the Ghosts**. **20 British students** read a Native American folk tale twice, tested by **serial reproduction** (chain) and **repeated reproduction** (15 minutes to years).",
+     "who": "narr"
+    },
+    {
+     "id": "clas",
+     "start": 324.341,
+     "end": 340.96,
+     "cap": "**Dr Kerr:** Four distortions — **C.L.A.S.**! **Confabulation**: honestly inventing gap-fillers (NOT lying). **Levelling**: dropping ghosts (**~330 → ~180 words**). **Assimilation**: 'canoes' → 'boats', 'seals' → 'fishing'. **Sharpening**: exaggerating familiar bits!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "ewt",
+     "start": 341.3,
+     "end": 356.02,
+     "cap": "**Tara:** Huge for **Eyewitness Testimony**! In **Loftus & Palmer (1974)**, **'smashed'** vs **'contacted'** raised speed estimates from **31.8** to **40.8 mph** and doubled false broken glass!",
+     "who": "tara"
+    },
+    {
+     "id": "arjun",
+     "start": 356.36,
+     "end": 368.243,
+     "cap": "**Hippo:** Exam stem: Arjun sees a teen in a green hoodie calmly pocket an energy bar and walk out. Later, his robbery schema makes him **confabulate** sprinting and knocking the till, while **sharpening** the 'hooded thief'!",
+     "who": "hippo"
+    },
+    {
+     "id": "sceval",
+     "start": 368.583,
+     "end": 380.188,
+     "cap": "**Stat:** Strength: high **ecological validity** guiding police **Cognitive Interviews**. Limit: low **internal validity** — unstandardised intervals and qualitative scoring risking **investigator bias**.",
+     "who": "stat"
+    }
+   ]
+  },
+  {
+   "id": "forgetting",
+   "title": "Five Explanations of Forgetting",
+   "short": "Forgetting",
+   "card": true,
+   "start": 381.088,
+   "end": 493.347,
+   "lines": [
+    {
+     "id": "avail",
+     "start": 382.888,
+     "end": 391.123,
+     "cap": "**Dr Kerr:** **Tulving & Pearlstone (1966)** split forgetting in two: **availability** (trace vanished) versus **accessibility** (trace still in LTM, cue missing).",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "decay",
+     "start": 391.463,
+     "end": 406.119,
+     "cap": "**Hippo:** 1. **Trace Decay** (SR & unrehearsed STM): the physical **engram** fades without rehearsal (**Peterson & Peterson**). Hard to prove in LTM — **Jenkins & Dallenbach** showed sleep slows forgetting!",
+     "who": "hippo"
+    },
+    {
+     "id": "disp",
+     "start": 406.459,
+     "end": 419.003,
+     "cap": "**Hippo:** 2. **Displacement** — **STM ONLY**! New items push old ones out of STM's **7 ± 2** slots (**Waugh & Norman**). NEVER use displacement for unlimited LTM!",
+     "who": "hippo"
+    },
+    {
+     "id": "interf",
+     "start": 419.343,
+     "end": 435.983,
+     "cap": "**Tara:** 3. **Interference** in LTM — worst when **similar**! **Proactive (PI)**: **old** blocks **new** (**Past → Present**). **Retroactive (RI)**: **new** blocks **old** (**Recent works backwards**)!",
+     "who": "tara"
+    },
+    {
+     "id": "intev",
+     "start": 436.323,
+     "end": 449.037,
+     "cap": "**Stat:** **McGeoch & McDonald (1931)** found worst RI with **synonyms**. **Baddeley & Hitch (1977)** confirmed RI in **rugby players**: forgetting depended on **intervening games**, not calendar time!",
+     "who": "stat"
+    },
+    {
+     "id": "cues",
+     "start": 449.377,
+     "end": 462.967,
+     "cap": "**Dr Kerr:** 4. **Cue-Dependent Retrieval Failure** (**Tulving's Encoding Specificity**). External **context-dependent** cues: in **Godden & Baddeley (1975)**, divers recalled **~40% more** when land or wet settings matched!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "state",
+     "start": 463.307,
+     "end": 476.747,
+     "cap": "**Tara:** **State-dependent** cues are internal — mood or caffeine (**Carter & Cassaday**). Rohan revising with chamomile in a silent bedroom, then drinking espressos in an echoing hall, mismatches BOTH **context** and **state**!",
+     "who": "tara"
+    },
+    {
+     "id": "repress",
+     "start": 477.087,
+     "end": 492.447,
+     "cap": "**Ethics:** 5. **Motivated Forgetting — Repression** (Freud): **unconscious** ego defence pushing trauma away (unlike conscious **suppression**). **Low falsifiability** — we cannot ethically traumatise volunteers!",
+     "who": "ethics"
+    }
+   ]
+  },
+  {
+   "id": "brain",
+   "title": "Brain Localisation & Patient H.M.",
+   "short": "Brain & H.M.",
+   "card": true,
+   "start": 493.347,
+   "end": 614.629,
+   "lines": [
+    {
+     "id": "local",
+     "start": 495.147,
+     "end": 508.16,
+     "cap": "**Hippo:** My spotlight! Memory is **localised**. I — the **hippocampus** — **consolidate** new **declarative** (**episodic** events and **semantic** facts) memories from STM into the **neocortex**, plus spatial navigation!",
+     "who": "hippo"
+    },
+    {
+     "id": "other3",
+     "start": 508.5,
+     "end": 520.276,
+     "cap": "**Dr Kerr:** Three neighbours! **Cerebellum and basal ganglia** store unconscious **procedural** motor skills (cycling, piano). **Amygdala** tags **emotion** and fear. **Prefrontal cortex (PFC)** powers **Working Memory**!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "amnesia",
+     "start": 520.616,
+     "end": 534.099,
+     "cap": "**Hippo:** Remember **R-Before / A-After**! **Retrograde amnesia** loses memories **before** injury — **temporally graded**, sparing childhood. **Anterograde amnesia** prevents forming **new** LTM **after** injury!",
+     "who": "hippo"
+    },
+    {
+     "id": "hmbg",
+     "start": 534.439,
+     "end": 551.548,
+     "cap": "Compulsory study: **Scoville & Milner (1957)** and **Milner et al. (1968)** — **Patient H.M. (Henry Molaison)**. In **1953** (age 27), bilateral surgery removed **~8 cm** — two-thirds of both hippocampi — for severe **epilepsy**.",
+     "who": "narr"
+    },
+    {
+     "id": "hmmeth",
+     "start": 551.888,
+     "end": 562.896,
+     "cap": "**Stat:** Studied for **50+ years** via **methodological triangulation**: IQ tests, digit span, **Milner's (1962) star mirror-drawing**, interviews, **MRI**, and post-mortem histology.",
+     "who": "stat"
+    },
+    {
+     "id": "hmres1",
+     "start": 563.236,
+     "end": 580.025,
+     "cap": "**Hippo:** Clear **dissociation**! H.M.'s **IQ rose (104 → 118)**, **STM** worked, and **childhood memories** survived (losing **1–2 years** pre-surgery, up to ~11) — proving I consolidate LTM, not store it forever! Yet he had permanent **anterograde declarative amnesia**!",
+     "who": "hippo"
+    },
+    {
+     "id": "hmres2",
+     "start": 580.365,
+     "end": 592.696,
+     "cap": "**Tara:** Across **three days** of **star mirror-drawing**, his errors dropped steeply — his intact **cerebellum and basal ganglia** learned **procedural motor memory**, even while he swore he had never seen the star!",
+     "who": "tara"
+    },
+    {
+     "id": "hmeval",
+     "start": 593.036,
+     "end": 613.729,
+     "cap": "**Ethics:** Strength: **ethical necessity** (**protection from harm** forbids experimental lesions) plus MRI proof that **STM ≠ LTM** and **declarative ≠ procedural**. Limit: **n = 1** with epilepsy and drugs → **low population generalisability** and **researcher bias**.",
+     "who": "ethics"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 614.629,
+   "end": 698.899,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 616.429,
+     "end": 623.384,
+     "cap": "**Dr Kerr:** Three memory hooks and six CIE 0266 examiner traps to protect marks on Paper 1.",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "hooks",
+     "start": 623.724,
+     "end": 639.468,
+     "cap": "**Hippo:** **S → P → S** (See, Pronounce, Sense). **C.L.A.S.** (Confabulation, Levelling, Assimilation, Sharpening). **R-Before / A-After** — plus **Past → Present** PI, **Recent → Old** RI!",
+     "who": "hippo"
+    },
+    {
+     "id": "t1",
+     "start": 639.808,
+     "end": 650.773,
+     "cap": "**Hippo:** Trap 1: saying **rehearsal** moves info from Sensory Register to STM. **Attention** moves SR → STM (7 ± 2, 18–30 s); **rehearsal** moves STM → LTM!",
+     "who": "hippo"
+    },
+    {
+     "id": "t2",
+     "start": 651.113,
+     "end": 659.604,
+     "cap": "**Stat:** Trap 2: blaming **displacement** for LTM forgetting. Displacement applies ONLY to limited **STM** (7 ± 2) — LTM is unlimited!",
+     "who": "stat"
+    },
+    {
+     "id": "t3",
+     "start": 659.944,
+     "end": 669.587,
+     "cap": "**Tara:** Trap 3: reversing **PI** and **RI**, or mixing up **primacy** (early words in LTM) with **recency** (final words in STM)!",
+     "who": "tara"
+    },
+    {
+     "id": "t4",
+     "start": 669.927,
+     "end": 675.857,
+     "cap": "**Dr Kerr:** Trap 4: calling **confabulation** lying, or confusing unconscious **repression** with conscious **suppression**!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "t5",
+     "start": 676.197,
+     "end": 686.48,
+     "cap": "**Hippo:** Trap 5: claiming the **hippocampus stores** memories forever, or **H.M. lost all memory** — he kept STM, childhood, and cerebellar **procedural** skills!",
+     "who": "hippo"
+    },
+    {
+     "id": "t6",
+     "start": 686.82,
+     "end": 697.999,
+     "cap": "**Ethics:** Trap 6: calling Murdock or Craik & Tulving 'unethical' instead of **low mundane realism / ecological validity** — and always **apply** to the named character!",
+     "who": "ethics"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 698.899,
+   "end": 835.289,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 700.699,
+     "end": 708.912,
+     "cap": "**Tara:** Five rapid CIE 0266 questions! Say each answer out loud before the timer ring closes.",
+     "who": "tara"
+    },
+    {
+     "id": "q1",
+     "start": 709.252,
+     "end": 716.441,
+     "cap": "**Hippo:** Question 1: In the Multi-Store Model, what are the dominant coding, capacity, and duration of Short-Term Memory?",
+     "who": "hippo"
+    },
+    {
+     "id": "a1",
+     "start": 720.781,
+     "end": 726.947,
+     "cap": "**Hippo:** **Acoustic** coding, **7 ± 2 chunks** (5–9), and **18–30 seconds** without rehearsal!",
+     "who": "hippo"
+    },
+    {
+     "id": "q2",
+     "start": 727.287,
+     "end": 735.223,
+     "cap": "**Dr Kerr:** Question 2: In Craik & Tulving (1975), which level hit **~81%** recognition on 'Yes' trials, and why was the test unexpected?",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "a2",
+     "start": 739.563,
+     "end": 747.477,
+     "cap": "**Tara:** **Semantic processing** (meaning) — and the unexpected test ensured **incidental learning** so participants could not rehearse!",
+     "who": "tara"
+    },
+    {
+     "id": "q3",
+     "start": 747.817,
+     "end": 756.991,
+     "cap": "**Stat:** Question 3: Coach Lim learns 15 new Year 7 swimmers' names and forgets last year's squad. Is that **proactive** or **retroactive** interference?",
+     "who": "stat"
+    },
+    {
+     "id": "a3",
+     "start": 761.331,
+     "end": 766.152,
+     "cap": "**Stat:** **Retroactive interference** — **new** learning worked backwards to disrupt **old** memories!",
+     "who": "stat"
+    },
+    {
+     "id": "q4",
+     "start": 766.492,
+     "end": 777.031,
+     "cap": "**Dr Kerr:** Question 4: In Bartlett's War of the Ghosts (1932), 'canoes' became 'boats' and ghosts vanished (330 → 180 words). Name BOTH distortions!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "a4",
+     "start": 781.371,
+     "end": 788.368,
+     "cap": "**Hippo:** **Assimilation** (fitting cultural schemas) and **levelling** (omitting unfamiliar details so recall gets shorter)!",
+     "who": "hippo"
+    },
+    {
+     "id": "q5",
+     "start": 788.708,
+     "end": 797.519,
+     "cap": "**Ethics:** Question 5: Why could patient **H.M.** improve across three days of **star mirror-drawing** despite severe **anterograde amnesia**?",
+     "who": "ethics"
+    },
+    {
+     "id": "a5",
+     "start": 801.859,
+     "end": 812.589,
+     "cap": "**Hippo:** Mirror-drawing is unconscious **procedural motor memory** stored in his intact **cerebellum and basal ganglia**, separate from hippocampal **declarative** consolidation!",
+     "who": "hippo"
+    },
+    {
+     "id": "outro",
+     "start": 812.929,
+     "end": 820.247,
+     "cap": "**Dr Kerr:** Sharp work. Now open **Practise** for the Quick check, flashcards, and AI-marked CIE 0266 exam questions!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "sting1",
+     "start": 820.587,
+     "end": 827.179,
+     "cap": "**Tara:** Five out of five without touching a single pastel highlighter?! Deep **semantic** elaboration actually works!",
+     "who": "tara"
+    },
+    {
+     "id": "sting2",
+     "start": 827.519,
+     "end": 834.089,
+     "cap": "**Hippo:** My hippocampal circuits are glowing, Tara! Just don't ask where you left your highlighters — that's **cue-dependent**!",
+     "who": "hippo"
+    }
+   ]
+  }
+ ],
+ "total": 835.289
+}

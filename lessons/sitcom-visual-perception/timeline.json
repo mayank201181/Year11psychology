@@ -1,0 +1,542 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Seeing Is Deceiving",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 63.512,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.747,
+     "cap": "Room P2, Singapore. Five weeks before CIE 0266 Psychology Paper 2.",
+     "who": "narr"
+    },
+    {
+     "id": "tara1",
+     "start": 8.087,
+     "end": 18.028,
+     "cap": "**Tara:** My eyes are a 4K camera! Watch me shut one eye and drop this cap onto Dr Kerr's pen forty centimetres away... wait — why did I miss?!",
+     "who": "tara"
+    },
+    {
+     "id": "kerr1",
+     "start": 18.368,
+     "end": 27.84,
+     "cap": "**Dr Kerr:** Your retina gets a flat, upside-down image with a blind spot! Shutting one eye killed **binocular cues** — and your mock claimed Müller-Lyer arrowheads look longer!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "hippo1",
+     "start": 28.18,
+     "end": 37.289,
+     "cap": "**Hippo:** Eyes only handle raw **sensation**! Your visual cortex constructs 3D **perception** — sometimes from motion, sometimes via stored **schemas**!",
+     "who": "hippo"
+    },
+    {
+     "id": "stat1",
+     "start": 37.629,
+     "end": 48.723,
+     "cap": "**Stat:** Intervention! Depth cues, constancies, **Gestalt laws**, **Gibson & Walk (1960)**, **Gregory**, **Haber & Levin (2001)**, and **Bremner et al. (2016)**!",
+     "who": "stat"
+    },
+    {
+     "id": "ethics1",
+     "start": 49.063,
+     "end": 58.065,
+     "cap": "**Ethics:** And nobody builds an unconsented glass cliff or runs a twenty-hour fast in Room P2! We analyse the classic studies safely.",
+     "who": "ethics"
+    },
+    {
+     "id": "title",
+     "start": 58.405,
+     "end": 61.712,
+     "cap": "**CONTROL GROUP** — Episode 4: Seeing Is Deceiving.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "depth",
+   "title": "Sensation, Depth Cues & Constancy",
+   "short": "Depth & constancy",
+   "card": true,
+   "start": 63.512,
+   "end": 157.063,
+   "lines": [
+    {
+     "id": "sens",
+     "start": 65.312,
+     "end": 77.301,
+     "cap": "**Dr Kerr:** **Sensation** is passive **transduction** — retinal **rods and cones** turning light into nerve impulses. **Perception** is active cortical selection, organisation, and interpretation into 3D meaning.",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "mono1",
+     "start": 77.641,
+     "end": 91.764,
+     "cap": "**Hippo:** Flat photos look 3D via five **monocular depth cues** (one eye)! **Linear perspective**: rails converge. **Relative size**: smaller retinal image means further. **Occlusion**: overlapping object is closer.",
+     "who": "hippo"
+    },
+    {
+     "id": "mono2",
+     "start": 92.104,
+     "end": 103.773,
+     "cap": "**Hippo:** Next two: **height in plane** (objects closer to the horizon look further) and **texture gradient** (coarse near pebbles turn finer). Hook: **L-R-O-H-T** — Little Rabbits Often Hop Together!",
+     "who": "hippo"
+    },
+    {
+     "id": "bino",
+     "start": 104.113,
+     "end": 118.727,
+     "cap": "**Dr Kerr:** Close up under **6–10 m**, shutting one eye kills two **binocular cues**: **retinal disparity** (eyes ~**6.3 cm** apart — bigger view difference means closer) and **convergence** (extraocular muscles turning eyes inward).",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "comp",
+     "start": 119.067,
+     "end": 129.669,
+     "cap": "**Stat:** Never call linear perspective binocular! **Monocular cues** work with one eye on 2D art out to kilometres; **binocular cues** need both eyes and fail in flat photos.",
+     "who": "stat"
+    },
+    {
+     "id": "size",
+     "start": 130.009,
+     "end": 145.455,
+     "cap": "**Tara:** **Size constancy** keeps objects stable! A friend walking from **3 m** to **12 m** (4× further) shrinks her retinal image 4× — **4.8 mm** to **1.2 mm** — yet depth cues scale it back up!",
+     "who": "tara"
+    },
+    {
+     "id": "shcol",
+     "start": 145.795,
+     "end": 156.163,
+     "cap": "**Dr Kerr:** Add **shape constancy** — a swinging rectangular door casts a **trapezoid** on your retina yet still looks rectangular — and **colour constancy**, keeping a red apple red in sun or shade!",
+     "who": "dr_kerr"
+    }
+   ]
+  },
+  {
+   "id": "gestalt",
+   "title": "Gestalt Laws & Visual Illusions",
+   "short": "Gestalt & illusions",
+   "card": true,
+   "start": 157.063,
+   "end": 248.864,
+   "lines": [
+    {
+     "id": "gest1",
+     "start": 158.863,
+     "end": 171.727,
+     "cap": "**Hippo:** **Gestalt** ('whole form') follows the **Law of Prägnanz** (simplicity): 'the whole is other than the sum of its parts'. First: **Figure–Ground**, like **Rubin's Vase (1915)** flipping between goblet and faces!",
+     "who": "hippo"
+    },
+    {
+     "id": "gest2",
+     "start": 172.067,
+     "end": 184.973,
+     "cap": "**Tara:** Next three laws! **Proximity** groups close dots into pairs; **similarity** groups blue Home versus yellow Away scoreboard stats; **continuity** follows smooth unbroken paths over jagged turns!",
+     "who": "tara"
+    },
+    {
+     "id": "kanizsa",
+     "start": 185.313,
+     "end": 198.817,
+     "cap": "**Hippo:** Law five: **Closure** fills gaps — dashed LED digits or the phantom white **Kanizsa Triangle (1955)** (**illusory contours**). Hook: **F-P-S-C-C** — Five Painters Sketch Crisp Contours!",
+     "who": "hippo"
+    },
+    {
+     "id": "ambig",
+     "start": 199.157,
+     "end": 212.683,
+     "cap": "**Dr Kerr:** A **visual illusion** is perception departing systematically from physical reality. Three families: **ambiguous figures** (**Necker Cube, 1832**; **Rubin's Vase**), **fictions** (**Kanizsa Triangle**), and **geometric distortions**.",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "muller",
+     "start": 213.023,
+     "end": 225.396,
+     "cap": "**Tara:** In **Müller-Lyer (1889)**, equal red shafts look unequal — **outward feather fins** look longer than **inward arrowheads**! Even a ruler can't turn it off: **cognitive impenetrability**!",
+     "who": "tara"
+    },
+    {
+     "id": "ponzo",
+     "start": 225.736,
+     "end": 235.016,
+     "cap": "**Dr Kerr:** In the **Ponzo illusion (1911)**, two identical bars sit between converging railway lines — and the **upper bar** near the apex looks noticeably longer!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "ebbing",
+     "start": 235.356,
+     "end": 247.964,
+     "cap": "**Stat:** In **Ebbinghaus** (**Titchener circles, 1901**), an orange circle inside **tiny circles** looks larger than one inside **giant circles**! Small dinner plates make portions look **15–20% bigger**.",
+     "who": "stat"
+    }
+   ]
+  },
+  {
+   "id": "gibson",
+   "title": "Gibson's Direct Theory & Visual Cliff",
+   "short": "Gibson (1960)",
+   "card": true,
+   "start": 248.864,
+   "end": 359.332,
+   "lines": [
+    {
+     "id": "direct",
+     "start": 250.664,
+     "end": 264.403,
+     "cap": "**Dr Kerr:** **J. J. Gibson's (1966, 1979) Direct Theory** is **bottom-up** (data-driven) and **nativist**. The **ambient optic array** — light hitting moving eyes — gives rich 3D data directly, needing **zero schemas**!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "flow",
+     "start": 264.743,
+     "end": 278.375,
+     "cap": "**Tara:** Moving forward creates **optic flow** streaming radially from your **focus of expansion** (heading)! Near trees zip past while hills crawl — **motion parallax** — and narrowing slip-road stripes nudge drivers to brake!",
+     "who": "tara"
+    },
+    {
+     "id": "afford",
+     "start": 278.715,
+     "end": 290.107,
+     "cap": "**Hippo:** Add **invariants** (constant horizon ratios) and **affordances** — direct action possibilities! A boulder affords sitting, a handle affords pulling, and a cliff edge affords falling!",
+     "who": "hippo"
+    },
+    {
+     "id": "cliffp",
+     "start": 290.447,
+     "end": 307.812,
+     "cap": "Core study: **Gibson & Walk (1960), The Visual Cliff**. **36 infants** (**6–14 months**) sat on a centre board over solid glass: checkerboard directly under the **shallow** side, **1.2 m** below the **deep** side, while mothers called across.",
+     "who": "narr"
+    },
+    {
+     "id": "cliffr",
+     "start": 308.152,
+     "end": 324.451,
+     "cap": "**Hippo:** **27 of 36 (75%)** crawled off: **27/27 (100%)** crossed shallow, only **3/27 (11%)** crossed deep — **89% refused**, even patting the glass! One-day-old **chicks** and **goat kids** showed **0%** deep crossings!",
+     "who": "hippo"
+    },
+    {
+     "id": "calc",
+     "start": 324.791,
+     "end": 340.343,
+     "cap": "**Stat:** Guard your denominator! Nine infants never moved, so divide by **27 crawlers**, NOT 36: **24 ÷ 27 × 100 = 89%** refused, and **3 ÷ 27 = 11%** crossed!",
+     "who": "stat"
+    },
+    {
+     "id": "eval",
+     "start": 340.683,
+     "end": 358.432,
+     "cap": "**Ethics:** Strong motion control — yet **6–14-month** babies already had visual learning! **Campos et al. (1970)** found **2-month-olds'** heart rates slowed on deep glass. Gibson struggles on **2D illusions**, and crying babies raise **distress** ethics!",
+     "who": "ethics"
+    }
+   ]
+  },
+  {
+   "id": "gregory",
+   "title": "Gregory's Theory & Haber & Levin",
+   "short": "Gregory (1970)",
+   "card": true,
+   "start": 359.332,
+   "end": 467.112,
+   "lines": [
+    {
+     "id": "mask",
+     "start": 361.132,
+     "end": 368.897,
+     "cap": "**Tara:** Staring into this rotating **Hollow Charlie Chaplin Mask**, a 3D nose still pops stubbornly outward toward me! Why?!",
+     "who": "tara"
+    },
+    {
+     "id": "constr",
+     "start": 369.237,
+     "end": 382.848,
+     "cap": "**Dr Kerr:** **Richard Gregory's (1970) Constructivist Theory** — **top-down** and **nurture**! About **90%** of light data is lost, so your brain combines cues with **schemas** to test a **perceptual hypothesis** — 'faces are convex' wins!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "scale",
+     "start": 383.188,
+     "end": 400.02,
+     "cap": "**Hippo:** Mark-scheme gold: **misplaced size-constancy scaling**! Müller-Lyer outward fins mimic a **far inside room corner** (scaled **UP**); arrowheads mimic a **near outside corner** (scaled **DOWN**). Ponzo's **6.0 cm** top bar looks **7.2 cm** (+20%)!",
+     "who": "hippo"
+    },
+    {
+     "id": "hlmeth",
+     "start": 400.36,
+     "end": 423.443,
+     "cap": "Core study: **Haber & Levin (2001)**. Male US students judged size from memory (Exp. 1, **n = 109**) and **45 real objects** outdoors up to **100 m** (Exp. 2, **n = 9**): **15 invariant** (basketball), **15 variant** (Christmas tree), and **15 unfamiliar** cardboard shapes.",
+     "who": "narr"
+    },
+    {
+     "id": "hlres",
+     "start": 423.783,
+     "end": 440.167,
+     "cap": "**Stat:** **Familiar invariant-sized objects** gave the **most accurate** size estimates — equally accurate from memory alone, regardless of distance — while **unfamiliar shapes** scored worst! Strong outdoor validity for Gregory, though an all-male US sample limits generalisability!",
+     "who": "stat"
+    },
+    {
+     "id": "split",
+     "start": 440.507,
+     "end": 452.603,
+     "cap": "**Tara:** Hook locked! **GiBson** = **B**ottom-up data and **B**abies on the Cliff (nature); **GreGory** = **G**uessing **G**aps via top-down schemas and illusions (nurture)!",
+     "who": "tara"
+    },
+    {
+     "id": "neiss",
+     "start": 452.943,
+     "end": 466.212,
+     "cap": "**Dr Kerr:** Synthesise both via **Neisser's (1976) Perceptual Cycle**: in bright moving scenes, Gibson's bottom-up flow leads; when viewing is brief, foggy, far, or ambiguous, Gregory's top-down schemas step in!",
+     "who": "dr_kerr"
+    }
+   ]
+  },
+  {
+   "id": "set",
+   "title": "Perceptual Set & Bremner (2016)",
+   "short": "Perceptual set",
+   "card": true,
+   "start": 467.112,
+   "end": 593.429,
+   "lines": [
+    {
+     "id": "setdef",
+     "start": 468.912,
+     "end": 479.963,
+     "cap": "**Dr Kerr:** **Perceptual set** (Allport, 1955) is top-down readiness acting as **selector** and **interpreter**. Hook **M-E-E-C**: **Motivation**, **Emotion**, **Expectation**, **Culture**!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "bruner",
+     "start": 480.303,
+     "end": 498.969,
+     "cap": "**Tara:** **Expectation** — **Bruner & Minturn (1955)**! Flashing **I3** for **30–90 ms** on a **tachistoscope** (**n = 24**), letter priming made **92%** see **B**, while number priming made **83%** see **13** (17% did not)!",
+     "who": "tara"
+    },
+    {
+     "id": "hunger",
+     "start": 499.309,
+     "end": 513.603,
+     "cap": "**Hippo:** **Motivation** — **Gilchrist & Nesberg (1952)**! **26 volunteers** (a **20-hour water-only fast** vs fed controls) reset meal slides. Hungry students turned the dial **BRIGHTER** — perceiving food as more vivid!",
+     "who": "hippo"
+    },
+    {
+     "id": "emot",
+     "start": 513.943,
+     "end": 529.345,
+     "cap": "**Stat:** **Emotion** — **McGinnies (1949)**! **16 students** saw **11 neutral** and **7 taboo words**. Taboo recognition took longer, yet **Galvanic Skin Response (GSR)** spiked beforehand — **perceptual defence**, or **social embarrassment** bias!",
+     "who": "stat"
+    },
+    {
+     "id": "carp",
+     "start": 529.685,
+     "end": 544.405,
+     "cap": "**Dr Kerr:** **Culture**! In **Segall et al.'s (1966) Carpentered-World Hypothesis** (**17 societies**), urban residents amid 90-degree corners showed far stronger **Müller-Lyer** illusions than rural **Zulu** villagers in round huts.",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "bremm",
+     "start": 544.745,
+     "end": 564.991,
+     "cap": "Core study: **Bremner et al. (2016)** (**Exp. 2**). **46 rural Himba children (11–17)** and **45 Himba adults** (**Namibia**) vs matched urban **UK** groups did **24 Ebbinghaus** + **20 control trials**. Himba were **more accurate at every age**!",
+     "who": "narr"
+    },
+    {
+     "id": "bremr",
+     "start": 565.331,
+     "end": 580.733,
+     "cap": "**Stat:** NOT genetics! **3–6-year-olds** in **BOTH** UK and rural Himba showed **no significant illusion**! **UK** illusion jumped from **7–8 years** (**global** style); **rural Himba** stayed low (**local** style); **urban Namibians in Opuwo** fell in between!",
+     "who": "stat"
+    },
+    {
+     "id": "bremev",
+     "start": 581.073,
+     "end": 592.529,
+     "cap": "**Ethics:** Daily visual environment sculpts perception across childhood — so findings from one urban Western culture cannot automatically represent perceptual development worldwide!",
+     "who": "ethics"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 593.429,
+   "end": 673.283,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 595.229,
+     "end": 600.541,
+     "cap": "**Dr Kerr:** Four memory hooks and six Paper 2 traps — lock these in and no illusion steals your marks.",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "hooks",
+     "start": 600.881,
+     "end": 613.319,
+     "cap": "**Hippo:** **L-R-O-H-T** (monocular). **F-P-S-C-C** (Gestalt). **GiBson Bottom-up** vs **GreGory Guessing Top-Down**. And **M-E-E-C** (Motivation, Emotion, Expectation, Culture)!",
+     "who": "hippo"
+    },
+    {
+     "id": "t1",
+     "start": 613.659,
+     "end": 622.235,
+     "cap": "**Dr Kerr:** Trap 1: calling **sensation** 'feelings' or **perception** 'opinion'. Sensation is retinal transduction; perception is cortical interpretation!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "t2",
+     "start": 622.575,
+     "end": 631.599,
+     "cap": "**Stat:** Trap 2: calling linear perspective **binocular**. That works with ONE eye on 2D photos — ONLY **retinal disparity** and **convergence** are binocular!",
+     "who": "stat"
+    },
+    {
+     "id": "t3",
+     "start": 631.939,
+     "end": 640.899,
+     "cap": "**Tara:** Trap 3: reversing **Müller-Lyer** fins! **Outward fins (>—<)** look **longer** — and it's a **geometric distortion**, NOT an ambiguous figure!",
+     "who": "tara"
+    },
+    {
+     "id": "t4",
+     "start": 641.239,
+     "end": 650.732,
+     "cap": "**Stat:** Trap 4: quoting **Gibson & Walk** as '3 of 36'! Divide by **27 crawlers (11%)**, and innateness came strongest from **one-day-old chicks**!",
+     "who": "stat"
+    },
+    {
+     "id": "t5",
+     "start": 651.072,
+     "end": 660.267,
+     "cap": "**Hippo:** Trap 5: saying hungry students in **Gilchrist & Nesberg** set slides **dimmer**. Hunger made meal slides vivid, so they turned the dial **BRIGHTER**!",
+     "who": "hippo"
+    },
+    {
+     "id": "t6",
+     "start": 660.607,
+     "end": 672.383,
+     "cap": "**Ethics:** Trap 6: claiming **Bremner et al. (2016)** proved genetic eyes! Cite **3–6-year-olds** (no illusion in both) and **urban Namibians in Opuwo**!",
+     "who": "ethics"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 673.283,
+   "end": 802.911,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 675.083,
+     "end": 681.163,
+     "cap": "**Tara:** Five rapid Visual Perception questions! Call out each answer before the timer ring closes.",
+     "who": "tara"
+    },
+    {
+     "id": "q1",
+     "start": 681.503,
+     "end": 687.455,
+     "cap": "**Dr Kerr:** Question 1: Name the ONLY two **binocular depth cues**, and which one uses inward eye-muscle tension.",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "a1",
+     "start": 691.795,
+     "end": 697.555,
+     "cap": "**Dr Kerr:** **Retinal disparity** and **convergence** — **convergence** uses inward extraocular muscle tension!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "q2",
+     "start": 697.895,
+     "end": 704.593,
+     "cap": "**Hippo:** Question 2: Which **Gestalt law** creates the **Kanizsa** triangle — and which **Müller-Lyer** fin shape looks longer?",
+     "who": "hippo"
+    },
+    {
+     "id": "a2",
+     "start": 708.933,
+     "end": 715.056,
+     "cap": "**Tara:** **Closure** creates the Kanizsa triangle — and **outward-flaring fins** look longer than inward arrowheads!",
+     "who": "tara"
+    },
+    {
+     "id": "q3",
+     "start": 715.396,
+     "end": 724.804,
+     "cap": "**Stat:** Question 3: In **Gibson & Walk (1960)**, **27 of 36** infants crawled off and **3** crossed deep. What percentage of crawlers refused?",
+     "who": "stat"
+    },
+    {
+     "id": "a3",
+     "start": 729.144,
+     "end": 736.141,
+     "cap": "**Stat:** **89%** refused (**24 ÷ 27 × 100**), while only **11%** (**3 ÷ 27**) crossed the deep side!",
+     "who": "stat"
+    },
+    {
+     "id": "q4",
+     "start": 736.481,
+     "end": 743.372,
+     "cap": "**Dr Kerr:** Question 4: Give Gregory's mark-scheme phrase for Ponzo and Müller-Lyer, plus the most accurate **Haber & Levin** tier.",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "a4",
+     "start": 747.712,
+     "end": 755.285,
+     "cap": "**Hippo:** **Misplaced size-constancy scaling** — and **familiar invariant-sized objects** (basketball, 2-litre bottle)!",
+     "who": "hippo"
+    },
+    {
+     "id": "q5",
+     "start": 755.625,
+     "end": 764.287,
+     "cap": "**Ethics:** Question 5: Give TWO **Bremner et al. (2016)** findings refuting genetic eye differences between UK and Himba people.",
+     "who": "ethics"
+    },
+    {
+     "id": "a5",
+     "start": 768.627,
+     "end": 777.672,
+     "cap": "**Tara:** **3–6-year-olds** in BOTH cultures showed no illusion, and **urban Namibians in Opuwo** showed stronger illusions than rural Himba!",
+     "who": "tara"
+    },
+    {
+     "id": "outro",
+     "start": 778.012,
+     "end": 785.329,
+     "cap": "**Dr Kerr:** Sharp work. Now open **Practise** for the Quick check, flashcards, and AI-marked CIE 0266 exam questions!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "sting1",
+     "start": 785.669,
+     "end": 793.371,
+     "cap": "**Tara:** Full marks! And watch — BOTH eyes open, **binocular convergence** engaged... BOOM! Pen cap landed dead centre!",
+     "who": "tara"
+    },
+    {
+     "id": "sting2",
+     "start": 793.711,
+     "end": 801.711,
+     "cap": "**Hippo:** Celebratory biscuit, Tara! Served on a tiny **Ebbinghaus** saucer so it looks **20% bigger** — zero extra calories!",
+     "who": "hippo"
+    }
+   ]
+  }
+ ],
+ "total": 802.911
+}

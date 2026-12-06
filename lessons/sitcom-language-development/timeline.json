@@ -1,0 +1,535 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "One Wug, Two Wugs!",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 61.4,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.747,
+     "cap": "Room P2, Singapore. Five weeks before CIE 0266 Psychology Paper 2.",
+     "who": "narr"
+    },
+    {
+     "id": "tara1",
+     "start": 8.087,
+     "end": 18.988,
+     "cap": "**Tara:** Crisis! At two, cousin Leo said 'Daddy went' and 'two feet'. At two-and-a-half he says 'Daddy **goed**' and 'two **foots**'! Overextension! I prescribed TV cartoons!",
+     "who": "tara"
+    },
+    {
+     "id": "kerr1",
+     "start": 19.328,
+     "end": 29.184,
+     "cap": "**Dr Kerr:** Stop! 'Goed' is **grammatical overregularisation** — a leap forward! Passive TV fails without live speech, and your mock gave bees zero displacement!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "hippo1",
+     "start": 29.524,
+     "end": 38.463,
+     "cap": "**Hippo:** Within **36 months**, toddlers leap from crying to infinite grammar via universal stages, innate syntax, and cognitive **schemas**!",
+     "who": "hippo"
+    },
+    {
+     "id": "stat1",
+     "start": 38.803,
+     "end": 45.757,
+     "cap": "**Stat:** Intervention! We need **Berko**, **Chomsky**, **Senghas**, **Skinner**, **Goldstein, King & West**, **Piaget**, **Hewitt**, **Bruner**, and **Hockett**!",
+     "who": "stat"
+    },
+    {
+     "id": "ethics1",
+     "start": 46.097,
+     "end": 56.039,
+     "cap": "**Ethics:** Nobody isolates infants in Room P2 — **protection from harm** forbids it! We study natural sign creation, **Genie**, and humane playrooms!",
+     "who": "ethics"
+    },
+    {
+     "id": "title",
+     "start": 56.379,
+     "end": 59.6,
+     "cap": "**CONTROL GROUP** — Episode 6: One Wug, Two Wugs!",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "stages",
+   "title": "Stages of Early Language Acquisition",
+   "short": "4 Stages & Wug",
+   "card": true,
+   "start": 61.4,
+   "end": 169.499,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 63.2,
+     "end": 70.773,
+     "cap": "**Dr Kerr:** Worldwide, children follow **four universal stages** (ages vary slightly). Memorise **Pretty Happy Toddlers Multiply**!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "pre",
+     "start": 71.113,
+     "end": 87.156,
+     "cap": "**Hippo:** 1. **Pre-linguistic (0–12 m)**: **crying** (0–2 m) → vowel **cooing** ('oooh', 2–5 m) → **canonical babbling** ('bababa', 6–9 m) → **variegated babbling** with melody ('bamido', 9–12 m). Deaf infants **manual-babble** before 10 m!",
+     "who": "hippo"
+    },
+    {
+     "id": "holo",
+     "start": 87.496,
+     "end": 97.949,
+     "cap": "**Tara:** 2. **Holophrastic (12–18 m)**: single words (**holophrases**, one-word sentences) carry whole intentions with gesture and tone — 'Juice!' means 'Give me juice!'",
+     "who": "tara"
+    },
+    {
+     "id": "semerr",
+     "start": 98.289,
+     "end": 112.391,
+     "cap": "**Dr Kerr:** Two **semantic** (meaning) errors! **Overextension** is **too broad** (all four-legged animals = 'doggy'; moon = 'ball'). **Underextension** is **too narrow** (only family pet = 'doggy'; 15-month **Maya** calls only her sippy cup 'cup')!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "tele",
+     "start": 112.731,
+     "end": 128.517,
+     "cap": "**Hippo:** 3. **Two-word & Telegraphic (18–30 m)**: **two-word** pairs ('Mummy sock', 'More milk', 18–24 m) grow into **telegraphic speech** (24–30 m): **content words** in order, dropping **functors** ('the', 'is', '-ing'), like 26-month **Noah**: 'Doggy eat biscuit garden'!",
+     "who": "hippo"
+    },
+    {
+     "id": "multi",
+     "start": 128.857,
+     "end": 145.028,
+     "cap": "**Tara:** 4. **Multi-word (30+ m)**: questions, auxiliaries, and **morphological** endings (-ed, -s) explode! Leo's **U-shaped curve** (2.5–5 yrs) dips from 'went' into **grammatical overregularisation** ('goed', 'runned', 'foots', 'mouses')!",
+     "who": "tara"
+    },
+    {
+     "id": "wug",
+     "start": 145.368,
+     "end": 156.739,
+     "cap": "Classic proof: **Jean Berko Gleason (1958) 'Wug' Test**. **4-to-7-year-olds** saw an invented creature: 'This is a **wug**. Now there is another one. There are two ___?'",
+     "who": "narr"
+    },
+    {
+     "id": "wugres",
+     "start": 157.079,
+     "end": 168.599,
+     "cap": "**Stat:** Over **76% of preschoolers** and **97% of first-graders** instantly said **'wugs'** (voiced /z/), and turned 'rick' into **'ricked'** — proving rule-governed **morphology**, not imitation!",
+     "who": "stat"
+    }
+   ]
+  },
+  {
+   "id": "chomsky",
+   "title": "Chomsky's Nativist Theory & the LAD",
+   "short": "Chomsky & LAD",
+   "card": true,
+   "start": 169.499,
+   "end": 279.711,
+   "lines": [
+    {
+     "id": "nativist",
+     "start": 171.299,
+     "end": 185.976,
+     "cap": "**Dr Kerr:** In **1959**, **Noam Chomsky** launched **Nativist Theory** (nature): an innate **Language Acquisition Device (LAD)** encodes **Universal Grammar** — shared deep rules like noun/verb phrases and **recursion** (nesting clauses), set by native speech.",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "poverty",
+     "start": 186.316,
+     "end": 196.62,
+     "cap": "**Hippo:** **Poverty of the Stimulus**: adult speech is full of slips, fragments, and almost **zero direct grammar correction**, yet toddlers master complex syntax rapidly!",
+     "who": "hippo"
+    },
+    {
+     "id": "period",
+     "start": 196.96,
+     "end": 218.016,
+     "cap": "**Ethics:** **Lenneberg (1967)** proposed a **Critical / Sensitive Period** of brain **neuroplasticity** until puberty, strongest **<7–10 yrs**. **Genie (Curtiss, 1977)**, rescued at **13½**, learned words ('Applesauce buy store') yet lacked grammar — confounded by abuse and malnutrition!",
+     "who": "ethics"
+    },
+    {
+     "id": "senbg",
+     "start": 218.356,
+     "end": 235.977,
+     "cap": "Compulsory study: **Senghas (1995)** / **Senghas & Coppola (2001)** — **Nicaraguan Sign Language**. A **1977 Managua** school united **~50** deaf pupils (soon **400+**) using only **homesigns**: lip-reading failed, yet children signed on playgrounds and buses!",
+     "who": "narr"
+    },
+    {
+     "id": "senmeth",
+     "start": 236.317,
+     "end": 248.819,
+     "cap": "**Stat:** Quasi-experiment comparing **Cohort 1** (late 70s/early 80s) vs **Cohort 2** (mid-80s+) by **entry age** (**<7**, **7–10**, **>10**), video-coding signers retelling a **2-minute cartoon** for spatial verb grammar.",
+     "who": "stat"
+    },
+    {
+     "id": "senres",
+     "start": 249.159,
+     "end": 264.177,
+     "cap": "**Tara:** **Cohort 1** formed a rough **pidgin**. **Young Cohort 2 children (<7–10)** spontaneously invented full **ISN** spatial grammar and verb agreement nobody taught them — **>10** entrants never matched that fluency!",
+     "who": "tara"
+    },
+    {
+     "id": "seneval",
+     "start": 264.517,
+     "end": 278.811,
+     "cap": "**Dr Kerr:** Backs BOTH the **LAD** and **sensitive period** (guiding newborn hearing screening <7 yrs). **Limits**: LAD is an unproven **'black box'** on MRI, and **Bard & Sachs's 'Jim'** (TV/radio only) needed live speech!",
+     "who": "dr_kerr"
+    }
+   ]
+  },
+  {
+   "id": "learning",
+   "title": "Learning & Behaviourist Theory",
+   "short": "Skinner & Babble",
+   "card": true,
+   "start": 279.711,
+   "end": 366.265,
+   "lines": [
+    {
+     "id": "skinner",
+     "start": 281.511,
+     "end": 294.119,
+     "cap": "**Dr Kerr:** On the **nurture** wing, **Skinner (1957)** argued in Verbal Behavior that language grows via **operant conditioning** (consequences): **positive reinforcement** ('milk' earns milk or smiles) and **shaping** (**successive approximations**: 'muh' → 'mih' → 'milk')!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "bandura",
+     "start": 294.459,
+     "end": 307.109,
+     "cap": "**Tara:** Plus **Bandura's Social Learning Theory** (**imitation and modelling**): copying home words, regional **accent**, and polite routines ('please', 'bye-bye'), boosted by **vicarious reinforcement**!",
+     "who": "tara"
+    },
+    {
+     "id": "goldbg",
+     "start": 307.449,
+     "end": 321.785,
+     "cap": "Compulsory study: **Goldstein, King & West (2003)**. **30 mothers and 8-to-10-month infants** in a lab **independent-measures yoked-control** study across three **10-minute** phases: Baseline → Response → Extinction.",
+     "who": "narr"
+    },
+    {
+     "id": "goldiv",
+     "start": 322.125,
+     "end": 339.811,
+     "cap": "**Stat:** High **internal validity**! **15 contingent dyads**: headphones cued mothers to **smile, approach, and touch** immediately after babbling — **ZERO speech**, blocking vocal imitation! **15 yoked controls** got identical total smiles/touches on a paired baby's timer, ruling out warmth!",
+     "who": "stat"
+    },
+    {
+     "id": "goldres",
+     "start": 340.151,
+     "end": 351.073,
+     "cap": "**Hippo:** **Contingent** babies vocalised more AND shifted toward **mature, speech-like canonical syllables** (faster consonant-vowel transitions, fuller voicing) vs yoked controls — inspiring **'Serve and Return'** clinic coaching!",
+     "who": "hippo"
+    },
+    {
+     "id": "beheval",
+     "start": 351.413,
+     "end": 365.365,
+     "cap": "**Dr Kerr:** Explains accents, routines, and **ABA** therapy — **but** fails on syntax: novel sentences ('I hate you, spinach!'), unmodelled **'goed'**/'**wugs**', **~10 words/day**, and **Brown & Hanlon (1970)** found parents praise **truth** ('Mama isn't boy, he a girl' → 'That's right!'), not grammar!",
+     "who": "dr_kerr"
+    }
+   ]
+  },
+  {
+   "id": "cognitive",
+   "title": "Piaget's Schemas & Bruner's LASS",
+   "short": "Piaget & Bruner",
+   "card": true,
+   "start": 366.265,
+   "end": 487.891,
+   "lines": [
+    {
+     "id": "piaget",
+     "start": 368.065,
+     "end": 383.639,
+     "cap": "**Hippo:** **Jean Piaget (1926, 1952)** argued **thought precedes language**: children build **schemas** (mental templates) first! **Object permanence (~8–12 m)** in the **sensorimotor stage (0–2 yrs)** unlocks **12–18 m** words ('All gone!', 'Mummy?'); **seriation** unlocks 'bigger'; time unlocks tenses.",
+     "who": "hippo"
+    },
+    {
+     "id": "assacc",
+     "start": 383.979,
+     "end": 402.539,
+     "cap": "**Tara:** **aSSimilate = Same Schema** · **aCCommodate = Change/Create**! 16-month **Hana** calls a squirrel 'Pip!' like her rabbit (**assimilation** — explaining overextension!). Seeing it climb trees causes **disequilibrium**, so she creates a 'squirrel' schema (**accommodation**)!",
+     "who": "tara"
+    },
+    {
+     "id": "hewbg",
+     "start": 402.879,
+     "end": 417.812,
+     "cap": "Compulsory study: **Hewitt (2022)**. **Four naturalistic qualitative case studies** in a nursery (aged **1 y 11 m to 3 y 9 m**), observing speech and **action schemas** across days, plus parent and worker interviews.",
+     "who": "narr"
+    },
+    {
+     "id": "hewres",
+     "start": 418.152,
+     "end": 434.984,
+     "cap": "**Tara:** **Ethan (1 y 11 m)** said **'my heaby!'** for 'heavy' (imperfect accommodation). **Robert (2 y 2 m)** poured water saying **'more water'**. **James (3 y 8 m)** raced using number-order schemas; **Annie (3 y 9 m)** narrated closing curtains — backing Piaget!",
+     "who": "tara"
+    },
+    {
+     "id": "heweval",
+     "start": 435.324,
+     "end": 451.964,
+     "cap": "**Stat:** Rich depth and high **ecological validity** — NOT a lab! **Limits**: **n = 4** generalisability and **researcher subjectivity**. Against strict Piaget: **Williams syndrome** has fluent grammar despite low IQ; **Vygotsky** argued thought and speech merge (~age 2) into **inner speech**!",
+     "who": "stat"
+    },
+    {
+     "id": "bruner",
+     "start": 452.304,
+     "end": 471.013,
+     "cap": "**Dr Kerr:** **Jerome Bruner (1983)** bridged both: 'If there is a **LAD**, there must also be a **LASS**!' The external **Language Acquisition Support System (LASS)** uses **scaffolding**, **formats** (peek-a-boo, book reading), and **Child-Directed Speech (CDS / Motherese)**: melodic pitch and **recasting** ('Doggy bark' → 'Yes, the big doggy is barking!').",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "bruneval",
+     "start": 471.353,
+     "end": 486.991,
+     "cap": "**Ethics:** That is why screen guidelines under age 2 prioritise live talk over cartoons! **Limit**: **Ochs & Schieffelin** found the **Kaluli of Papua New Guinea** rarely use baby-talk CDS, yet children still learn language on time!",
+     "who": "ethics"
+    }
+   ]
+  },
+  {
+   "id": "animals",
+   "title": "Animal Communication vs Human Language",
+   "short": "Bees, Apes & Hockett",
+   "card": true,
+   "start": 487.891,
+   "end": 601.58,
+   "lines": [
+    {
+     "id": "hockett",
+     "start": 489.691,
+     "end": 500.976,
+     "cap": "**Dr Kerr:** Vervet monkeys sound distinct alarms for leopards, eagles, and snakes — what separates **closed animal codes** from **human language**? **Charles Hockett's (1960)** **four design features**: **Some Dogs Play Catch**!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "sdpc",
+     "start": 501.316,
+     "end": 516.121,
+     "cap": "**Hippo:** **S — Semanticity** (meaning). **D — Displacement** (absent places, past, future, imaginary). **P — Productivity** (infinite novel sentences via **recursive grammar**). **C — Cultural Transmission** (socially learned, not DNA)!",
+     "who": "hippo"
+    },
+    {
+     "id": "bees",
+     "start": 516.461,
+     "end": 533.549,
+     "cap": "**Karl von Frisch (1967)** decoded the **honeybee waggle dance**! After finding clover **1.2 km** away, bees dance a figure-of-eight: **angle** from vertical = **direction** to sun; **duration/vigour** = **distance**; **scent** = flower species!",
+     "who": "narr"
+    },
+    {
+     "id": "beeval",
+     "start": 533.889,
+     "end": 548.311,
+     "cap": "**Stat:** Bees show **semanticity** and **limited spatial displacement** — NEVER write 'zero displacement'! **But** hoist nectar straight **up** a radio mast and bees fail — no word for 'up'! Zero **productivity**, and **zero cultural transmission** (innate DNA)!",
+     "who": "stat"
+    },
+    {
+     "id": "apes",
+     "start": 548.651,
+     "end": 567.467,
+     "cap": "**Tara:** Ape vocal tracts can't speak, so studies used signs and keyboards! **Gardner & Gardner (1969)**: chimp **Washoe** learned **~130–250 ASL signs** ('water bird'). **Terrace et al. (1979)**: **Nim Chimpsky's** strings were trainer-cued **operant food requests**!",
+     "who": "tara"
+    },
+    {
+     "id": "kanzi",
+     "start": 567.807,
+     "end": 584.447,
+     "cap": "**Dr Kerr:** **Savage-Rumbaugh et al. (1993)**: bonobo **Kanzi** learned **350+ Yerkish lexigrams** (visual word-symbols) watching trainers teach his mother **Matata**, and followed **~72% of 660 novel spoken requests** ('Put the pine needles in the refrigerator')!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "human",
+     "start": 584.787,
+     "end": 600.68,
+     "cap": "**Stat:** Yet **Kanzi** plateaus at a **2-year-old's** 2–3 symbol strings — **~90%+ instrumental** requests! A 4-year-old asking, 'What would happen if dinosaurs rode buses to Mars tomorrow?' shows **full hypothetical displacement** and **infinite recursive syntax**!",
+     "who": "stat"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 601.58,
+   "end": 687.471,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 603.38,
+     "end": 609.46,
+     "cap": "**Dr Kerr:** Four memory hooks and six CIE 0266 Paper 2 traps to lock in your marks!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "hooks",
+     "start": 609.8,
+     "end": 623.837,
+     "cap": "**Hippo:** **Pretty Happy Toddlers Multiply** (stages). **aSSimilate / aCCommodate**. **Some Dogs Play Catch** (Hockett). **ExtenSion = Semantic Size · Regularisation = Rule (-ed/-s)**!",
+     "who": "hippo"
+    },
+    {
+     "id": "t1",
+     "start": 624.177,
+     "end": 634.673,
+     "cap": "**Tara:** Trap 1: calling **'goed'** or **'foots'** **overextension**! That's **overregularisation** (30+ m); **overextension** is semantic at 12–18 m!",
+     "who": "tara"
+    },
+    {
+     "id": "t2",
+     "start": 635.013,
+     "end": 643.248,
+     "cap": "**Stat:** Trap 2: omitting the **yoked control** or saying mothers spoke in **Goldstein, King & West (2003)**! Mothers were **silent**, with equal total smiles!",
+     "who": "stat"
+    },
+    {
+     "id": "t3",
+     "start": 643.588,
+     "end": 654.532,
+     "cap": "**Dr Kerr:** Trap 3: saying teachers invented **NSL**, or dropping **<10 vs >10 yrs** in **Senghas (1995)**! Contrast **Cohort 1 pidgin** with **young Cohort 2 ISN**!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "t4",
+     "start": 654.872,
+     "end": 664.344,
+     "cap": "**Hippo:** Trap 4: calling **Hewitt (2022)** a lab experiment, or flipping **Piaget**! Hewitt ran **4 qualitative nursery case studies**, and **thought precedes language**!",
+     "who": "hippo"
+    },
+    {
+     "id": "t5",
+     "start": 664.684,
+     "end": 676.503,
+     "cap": "**Ethics:** Trap 5: calling **LAD** and **LASS** rival brain regions! **LAD** is an innate brain module; **LASS** is external caregiver scaffolding!",
+     "who": "ethics"
+    },
+    {
+     "id": "t6",
+     "start": 676.843,
+     "end": 686.571,
+     "cap": "**Stat:** Trap 6: writing bees have **'zero displacement'** or **Kanzi** matched adult grammar! Bees show **limited spatial displacement**; Kanzi plateaued at **~2-year-old** strings!",
+     "who": "stat"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 687.471,
+   "end": 814.347,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 689.271,
+     "end": 696.652,
+     "cap": "**Tara:** Five rapid CIE 0266 questions! Call out each answer before the timer closes.",
+     "who": "tara"
+    },
+    {
+     "id": "q1",
+     "start": 696.992,
+     "end": 705.781,
+     "cap": "**Hippo:** Question 1: A 3-year-old says 'Daddy goed' and pluralises Berko's 'wug' into 'wugs'. Name this process and why it challenges Skinner.",
+     "who": "hippo"
+    },
+    {
+     "id": "a1",
+     "start": 710.121,
+     "end": 715.775,
+     "cap": "**Tara:** **Grammatical overregularisation** — proving productive rule extraction (-ed, -s), not imitation!",
+     "who": "tara"
+    },
+    {
+     "id": "q2",
+     "start": 716.115,
+     "end": 724.349,
+     "cap": "**Dr Kerr:** Question 2: In **Senghas (1995)**, which signers invented full **ISN** grammar, and which TWO nativist claims does this support?",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "a2",
+     "start": 728.689,
+     "end": 735.708,
+     "cap": "**Dr Kerr:** **Young Cohort 2 children (<7–10 yrs)** — supporting both the **innate LAD** and a **sensitive period (<10 yrs)**!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "q3",
+     "start": 736.048,
+     "end": 741.787,
+     "cap": "**Stat:** Question 3: In **Goldstein, King & West (2003)**, why were mothers silent, and why use a **yoked control**?",
+     "who": "stat"
+    },
+    {
+     "id": "a3",
+     "start": 746.127,
+     "end": 753.444,
+     "cap": "**Stat:** Silence blocked **vocal imitation**; yoking kept total smiles equal — isolating **contingent social reinforcement**!",
+     "who": "stat"
+    },
+    {
+     "id": "q4",
+     "start": 753.784,
+     "end": 763.64,
+     "cap": "**Hippo:** Question 4: Hana calls a squirrel 'Pip' like her rabbit, then builds a 'squirrel' schema after seeing it climb trees. Name BOTH Piagetian processes!",
+     "who": "hippo"
+    },
+    {
+     "id": "a4",
+     "start": 767.98,
+     "end": 773.207,
+     "cap": "**Hippo:** **Assimilation** (same rabbit schema) then **accommodation** (creating a new squirrel schema)!",
+     "who": "hippo"
+    },
+    {
+     "id": "q5",
+     "start": 773.547,
+     "end": 780.139,
+     "cap": "**Ethics:** Question 5: Using **Hockett's design features**, what does **von Frisch's waggle dance** show and lack?",
+     "who": "ethics"
+    },
+    {
+     "id": "a5",
+     "start": 784.479,
+     "end": 793.204,
+     "cap": "**Dr Kerr:** Shows **semanticity** and **limited spatial displacement**, **but** lacks **productivity** (no 'up') and **cultural transmission** (innate DNA)!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "outro",
+     "start": 793.544,
+     "end": 800.477,
+     "cap": "**Dr Kerr:** Sharp work. Now open **Practise** for the Quick check, flashcards, and AI-marked CIE 0266 questions!",
+     "who": "dr_kerr"
+    },
+    {
+     "id": "sting1",
+     "start": 800.817,
+     "end": 807.559,
+     "cap": "**Tara:** Five out of five! I'm cancelling Leo's cartoons and reading him a picture book with **Bruner's LASS** tonight!",
+     "who": "tara"
+    },
+    {
+     "id": "sting2",
+     "start": 807.899,
+     "end": 813.147,
+     "cap": "**Hippo:** Just don't ask a honeybee to read along — hold the book straight **up** and she'll lose the plot!",
+     "who": "hippo"
+    }
+   ]
+  }
+ ],
+ "total": 814.347
+}
