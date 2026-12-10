@@ -8,6 +8,7 @@ export interface SitcomInfo {
   dek: string;
   minutes: number;
   chapters: number;
+  youtubeId?: string;
 }
 
 export const SITCOMS: Record<string, SitcomInfo> = {
@@ -17,7 +18,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Total Recall, Zero Marks",
     "dek": "Tara claims her pastel-highlighted brain works like a video camera, until she blanks mid-list and Hippo, Stat and Ethics stage a Room P2 memory intervention — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "VwtW83F_Dxk"
   },
   "sleep-and-dreams": {
     "href": "/lessons/sitcom-sleep-and-dreams.html",
@@ -25,7 +27,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Snooze Control",
     "dek": "Tara stumbles into Room P2 after a midnight-laptop hangover claiming sleepwalkers act out REM dreams, and Dr Kerr, Hippo, Stat and Ethics launch a CIE 0266 sleep-lab intervention — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "NkMyqLTSw9g"
   },
   "prosocial-behaviour": {
     "href": "/lessons/sitcom-prosocial-behaviour.html",
@@ -33,7 +36,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Somebody Call Somebody!",
     "dek": "Tara drops eighty revision cards while kettle steam drifts across Room P2, shouts 'Somebody help!' at a frozen room, and Hippo, Stat and Ethics stage a prosocial intervention — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "UT5qqZR5KFw"
   },
   "visual-perception": {
     "href": "/lessons/sitcom-visual-perception.html",
@@ -41,7 +45,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Seeing Is Deceiving",
     "dek": "Tara claims her eyes work like a 4K camera until a one-eyed pen-cap drop, a flat Müller-Lyer ruler, and a broken B-or-13 card outsmart her live in Room P2 — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "W1x_CTV0Ois"
   },
   "motivation-and-needs": {
     "href": "/lessons/sitcom-motivation-and-needs.html",
@@ -49,7 +54,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Paid to Quit",
     "dek": "Tara skips breakfast, bribes herself with gold stars for hobbies she already loves, and sticks 'Revise Psychology much harder this month!' to the board until Dr Kerr, Hippo, Stat and Ethics launch a Room P2 motivation intervention — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "dTZJ-CfTISQ"
   },
   "language-development": {
     "href": "/lessons/sitcom-language-development.html",
@@ -57,7 +63,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "One Wug, Two Wugs!",
     "dek": "Tara panics when her toddler cousin Leo says 'Daddy goed' and 'two foots', prescribes TV cartoons and claims honeybees speak like humans, until Dr Kerr flashes a cartoon Wug and the Room P2 crew launch a language intervention — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "e-lfasDxgFI"
   },
   "research-methods": {
     "href": "/lessons/sitcom-research-methods.html",
@@ -65,6 +72,7 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Wait, Which One's the IV?",
     "dek": "In the Room P2 season finale, Tara submits a doomed coffee study claiming street chats prove ice cream attracts sharks, until Stat, Ethics, Hippo and Dr Kerr turn her into a research-methods pro — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "9B8ZyRqxgtk"
   }
 };
